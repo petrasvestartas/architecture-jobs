@@ -1983,7 +1983,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-c%2B%2B-qt-at-elleon-4482881556": {
 "first_seen": "2026-10-23",
@@ -2073,7 +2073,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "https://ch.linkedin.com/jobs/view/staff-ml-engineer-robot-learning-at-hexagon-robotics-4485830450": {
 "first_seen": "2026-11-10",
@@ -4104,8 +4104,34 @@
 },
 "last_seen": "2026-11-28"
 },
+"https://www.blumer-lehmann.com/en/careers/job-vacancies/holzbautechniker---holzbauingenieur-leimwerk-%28m-w-d%291.html": {
+"first_seen": "2026-11-28",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"timber"
+],
+"tries": 1
+},
+"last_seen": "2026-11-28"
+},
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/junior-projektleiter-%28m-w-d%29.html": {
 "first_seen": "2026-10-23",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"timber"
+],
+"tries": 1
+},
+"last_seen": "2026-11-28"
+},
+"https://www.blumer-lehmann.com/en/careers/job-vacancies/junior-projektleiter-%28m-w-d%290.html": {
+"first_seen": "2026-11-28",
 "fit": {
 "de": false,
 "desc": true,
@@ -4234,6 +4260,19 @@
 },
 "last_seen": "2026-11-28"
 },
+"https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-gu-%28m-w-d%290.html": {
+"first_seen": "2026-11-28",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"timber"
+],
+"tries": 1
+},
+"last_seen": "2026-11-28"
+},
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-gu-%28m-w-d%291.html": {
 "first_seen": "2026-11-28",
 "fit": {
@@ -4310,7 +4349,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-25"
+"last_seen": "2026-11-28"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau---avor-%28m-w-d%290.html": {
 "first_seen": "2026-11-26",
@@ -4415,6 +4454,19 @@
 "tries": 1
 },
 "last_seen": "2026-11-25"
+},
+"https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-schluesselfertig--und-modulbau-%28m-w-d%290.html": {
+"first_seen": "2026-11-28",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"timber"
+],
+"tries": 1
+},
+"last_seen": "2026-11-28"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-schluesselfertig--und-modulbau-%28m-w-d%291.html": {
 "first_seen": "2026-11-28",
@@ -4583,7 +4635,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-28"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/teamleiter-projektleitung-holzbau-%28m-w-d%29.html": {
 "first_seen": "2026-10-23",
@@ -7159,6 +7211,19 @@
 "skills": [
 "timber",
 "BIM / CAD"
+],
+"tries": 1
+},
+"last_seen": "2026-11-28"
+},
+"https://www.jobs.ch/en/vacancies/detail/f2792851-8bab-4b3e-9888-b37623a17254/": {
+"first_seen": "2026-11-28",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"timber"
 ],
 "tries": 1
 },
