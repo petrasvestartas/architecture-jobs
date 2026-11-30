@@ -14,6 +14,21 @@
 },
 "last_seen": "2026-11-30"
 },
+"https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/R-D--Senior--Scientist---Medium-Voltage-High-Power-Magnetics_JR00036947": {
+"first_seen": "2026-11-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"industrial robots",
+"simulation",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-11-30"
+},
 "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Research-Scientist-in-Operational-Technology--OT--Cybersecurity--80-100--_JR00047028": {
 "first_seen": "2026-11-05",
 "fit": {
@@ -45,6 +60,21 @@
 "tries": 1
 },
 "last_seen": "2026-11-18"
+},
+"https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Scientist---Power-Electronic-Converters--80-100----All-genders_JR00053510-1": {
+"first_seen": "2026-11-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"industrial robots",
+"simulation",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-11-30"
 },
 "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/XMLNAME--Senior--Scientist--80---100----f-m-d_JR00044644": {
 "first_seen": "2026-10-23",
@@ -312,10 +342,39 @@
 },
 "last_seen": "2026-11-30"
 },
+"https://apply.careers.microsoft.com/careers/job/1970393557074874": {
+"first_seen": "2026-11-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 11,
+"skills": [
+"C++",
+"Rust",
+"Python",
+"graphics / GPU",
+"open source / CI",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-11-30"
+},
 "https://apply.workable.com/destinusgroup/j/02E2C55C24/": {
 "first_seen": "2026-11-26",
 "fit": {
 "de": true,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-11-30"
+},
+"https://apply.workable.com/destinusgroup/j/16BB0FECFB/": {
+"first_seen": "2026-11-30",
+"fit": {
+"de": false,
 "desc": true,
 "fit": 0,
 "skills": [],
@@ -336,6 +395,17 @@
 "tries": 1
 },
 "last_seen": "2026-11-16"
+},
+"https://apply.workable.com/destinusgroup/j/3A5B7F0A86/": {
+"first_seen": "2026-11-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-11-30"
 },
 "https://apply.workable.com/destinusgroup/j/3A645F760C/": {
 "first_seen": "2026-11-25",
@@ -383,6 +453,17 @@
 "tries": 1
 },
 "last_seen": "2026-11-19"
+},
+"https://apply.workable.com/destinusgroup/j/573F7D5DB6/": {
+"first_seen": "2026-11-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-11-30"
 },
 "https://apply.workable.com/destinusgroup/j/7762C37F05/": {
 "first_seen": "2026-11-06",
@@ -929,6 +1010,22 @@
 },
 "last_seen": "2026-11-30"
 },
+"https://careers.synopsys.com/job/bengaluru/sr-staff-applications-engineer-simulation-and-debug/44408/103988909072": {
+"first_seen": "2026-11-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 9,
+"skills": [
+"C++",
+"Python",
+"structural design",
+"simulation"
+],
+"tries": 1
+},
+"last_seen": "2026-11-30"
+},
 "https://careers.synopsys.com/job/nepean/cad-software-engineer-principal-18736/44408/102054577824": {
 "first_seen": "2026-11-07",
 "fit": {
@@ -1194,7 +1291,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-29"
+"last_seen": "2026-11-30"
 },
 "https://ch.linkedin.com/jobs/view/avor-projektleiter-in-holzbau-at-kost-holzbau-und-gesamtbau-4493621597": {
 "first_seen": "2026-11-23",
@@ -1248,7 +1345,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-29"
+"last_seen": "2026-11-30"
 },
 "https://ch.linkedin.com/jobs/view/flight-guidance-motion-planning-engineer-at-harmattan-ai-4448318174": {
 "first_seen": "2026-10-23",
