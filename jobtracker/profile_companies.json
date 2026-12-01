@@ -27901,6 +27901,19 @@
 "uid": "CHE450186920",
 "website": ""
 },
+"CHE450464817": {
+"canton": "GR",
+"cat": "timber",
+"check_purpose": false,
+"ehraid": 1779088,
+"name": "GULER Holzbau & Bauleitungen",
+"probed": "2026-12-01",
+"seat": "Rhäzüns",
+"source": "zefix",
+"status": "no website",
+"uid": "CHE450464817",
+"website": ""
+},
 "CHE450681800": {
 "canton": "SZ",
 "cat": "timber",
@@ -29673,6 +29686,19 @@
 "source": "zefix",
 "status": "no website",
 "uid": "CHE493597131",
+"website": ""
+},
+"CHE493608378": {
+"canton": "AG",
+"cat": "timber",
+"check_purpose": false,
+"ehraid": 1779148,
+"name": "Wildenstein Holzbau GmbH",
+"probed": "2026-12-01",
+"seat": "Lenzburg",
+"source": "zefix",
+"status": "no website",
+"uid": "CHE493608378",
 "website": ""
 },
 "CHE494169128": {

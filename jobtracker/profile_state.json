@@ -148,6 +148,21 @@
 },
 "last_seen": "2026-11-10"
 },
+"https://apply.careers.microsoft.com/careers/job/1970393557041155": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 5,
+"skills": [
+"Python",
+"simulation",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
+},
 "https://apply.careers.microsoft.com/careers/job/1970393557041255": {
 "first_seen": "2026-11-19",
 "fit": {
@@ -2036,7 +2051,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-01"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-c%2B%2B-qt-at-elleon-4482881556": {
 "first_seen": "2026-10-23",
@@ -2522,6 +2537,20 @@
 },
 "last_seen": "2026-12-01"
 },
+"https://jobs.ashbyhq.com/flink/24c15600-6ad2-4283-ae84-2abfcdfdd4e0": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 2,
+"skills": [
+"BIM / CAD",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
+},
 "https://jobs.ashbyhq.com/flink/2f7cd7b3-8e88-438b-9f2b-d44be10584a9": {
 "first_seen": "2026-10-27",
 "fit": {
@@ -2536,6 +2565,49 @@
 "tries": 1
 },
 "last_seen": "2026-11-23"
+},
+"https://jobs.ashbyhq.com/flink/46cbf0c4-b2ad-4c22-a206-543764937731": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 4,
+"skills": [
+"C++",
+"open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
+},
+"https://jobs.ashbyhq.com/flink/4cc7f9eb-d49e-44a4-941f-e28da95d4a4f": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"industrial robots",
+"C++"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
+},
+"https://jobs.ashbyhq.com/flink/9bb125e0-b33a-43de-a3f1-8eab6612a7a3": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"industrial robots",
+"C++",
+"Python"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
 },
 "https://jobs.ashbyhq.com/flink/9cf9cffa-ace3-4d00-af3c-1e8667181b42": {
 "first_seen": "2026-11-24",
@@ -3947,7 +4019,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/junior-projektleiter-%28m-w-d%290.html": {
 "first_seen": "2026-11-28",
@@ -3986,7 +4058,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-24"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/leiter-montage-holz--und-modulbau-%28m-w-d%290.html": {
 "first_seen": "2026-10-23",
@@ -4051,7 +4123,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-26"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/netzwerk-engineer-%28m-w-d%290.html": {
 "first_seen": "2026-11-30",
@@ -4142,7 +4214,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-26"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau-%28m-w-d%290.html": {
 "first_seen": "2026-10-23",
@@ -4220,7 +4292,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-28"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau---avor-%28m-w-d%290.html": {
 "first_seen": "2026-11-26",
@@ -4324,7 +4396,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-29"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-schluesselfertig--und-modulbau-%28m-w-d%29-0.html": {
 "first_seen": "2026-11-27",
@@ -4441,7 +4513,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-26"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/system-engineer-%28m-w-d%290.html": {
 "first_seen": "2026-11-28",
@@ -4506,7 +4578,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-26"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/teamleiter-holzbau---avor-%28m-w-d%291.html": {
 "first_seen": "2026-11-29",
@@ -4571,7 +4643,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-26"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/teamleiter-projektleitung-holzbau-%28m-w-d%290.html": {
 "first_seen": "2026-11-26",
@@ -4610,7 +4682,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-29"
+"last_seen": "2026-12-01"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/zeichner-architektur-gu-%28m-w-d%290.html": {
 "first_seen": "2026-11-26",
@@ -6187,6 +6259,21 @@
 },
 "last_seen": "2026-11-22"
 },
+"https://www.jobs.ch/en/vacancies/detail/415777d0-b30c-44f8-aa2c-185356ace23c/": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 10,
+"skills": [
+"timber",
+"CNC / CAM",
+"BIM / CAD"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
+},
 "https://www.jobs.ch/en/vacancies/detail/4580add9-9f63-4d6c-b8da-f888bc59231d/": {
 "first_seen": "2026-10-27",
 "fit": {
@@ -6338,6 +6425,21 @@
 },
 "last_seen": "2026-11-20"
 },
+"https://www.jobs.ch/en/vacancies/detail/67e3c7c7-4959-4070-9c34-c8a6d34adb52/": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 12,
+"skills": [
+"timber",
+"industrial robots",
+"CNC / CAM"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
+},
 "https://www.jobs.ch/en/vacancies/detail/68bb8c14-5967-4044-9c0b-2ee262fc0050/": {
 "first_seen": "2026-11-10",
 "fit": {
@@ -6351,6 +6453,21 @@
 "ROS / kinematics",
 "research",
 "grants / funding"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
+},
+"https://www.jobs.ch/en/vacancies/detail/6dea3273-2ebe-4f1d-9768-c713bccb3632/": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 12,
+"skills": [
+"timber",
+"industrial robots",
+"CNC / CAM"
 ],
 "tries": 1
 },
@@ -6512,6 +6629,20 @@
 "ROS / kinematics",
 "computer vision",
 "research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-01"
+},
+"https://www.jobs.ch/en/vacancies/detail/84c5a596-b047-40ff-b60b-5c110ea74202/": {
+"first_seen": "2026-12-01",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 4,
+"skills": [
+"industrial robots",
+"computer vision"
 ],
 "tries": 1
 },
