@@ -619,297 +619,293 @@
 "status": "ok"
 },
 "CHE109912008": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110030428": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110039599": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110213070": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110324232": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110329442": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110345429": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110423733": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110567556": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110607581": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE111688369": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE111716037": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE111737973": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112002354": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "HTTP Error 404: Not Found",
 "status": "failed"
 },
 "CHE112057697": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112300194": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112366572": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112444373": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112668665": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112700760": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112811158": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112894776": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE112965471": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE113190181": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE113329906": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE113458320": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE113574469": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE113809247": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114026667": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "HTTP Error 404: Not Found",
 "jobs": [],
 "status": "failed"
 },
 "CHE114143971": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114287920": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114348898": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114457613": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114585725": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114630030": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "<urlopen error timed out>",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "CHE114805192": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114840136": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE115309441": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE115375656": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE115724389": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE115789638": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE115823235": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE115999868": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE116182918": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE131808613": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE132334919": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE139688123": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "HTTP Error 429: Too Many Requests",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "CHE144595349": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "'ascii' codec can't encode character '\\xfc' in position 5: ordinal not in range(128)",
 "status": "failed"
 },
 "CHE145830151": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE147700855": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE149554033": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE150235238": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "<urlopen error timed out>",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "CHE152896818": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "HTTP Error 429: Too Many Requests",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "CHE155348418": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE155359333": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE156238399": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE157342964": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE158744288": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -926,109 +922,107 @@
 "status": "ok"
 },
 "CHE158855048": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "HTTP Error 429: Too Many Requests",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "CHE161081264": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE161592180": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE162642484": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE164525317": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE166155007": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE166196584": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE169106904": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE170648388": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE172399457": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "'ascii' codec can't encode character '\\xfc' in position 5: ordinal not in range(128)",
 "status": "failed"
 },
 "CHE174532052": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE174918977": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE175202108": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE177833544": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE178334918": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE179642943": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE184359588": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE194562079": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE194829667": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "<urlopen error timed out>",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "CHE198623998": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE200669919": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1045,52 +1039,53 @@
 "status": "ok"
 },
 "CHE202122833": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE204946911": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE205644223": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE205719217": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE205743807": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE207355439": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
+"detail": "Remote end closed connection without response",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "CHE207416354": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE207845809": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE209475600": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE209957833": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1107,38 +1102,37 @@
 "status": "ok"
 },
 "CHE212040289": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE213398397": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE213704436": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE214800568": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "<urlopen error timed out>",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "CHE217853118": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE218548994": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE222098103": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1155,32 +1149,33 @@
 "status": "ok"
 },
 "CHE222623363": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
+"detail": "Remote end closed connection without response",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "CHE223863237": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE223868884": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE224025090": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE225080737": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE232491778": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1208,49 +1203,50 @@
 "status": "ok"
 },
 "CHE237229644": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
+"detail": "Remote end closed connection without response",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "CHE243130557": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE244463406": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE245929815": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
+"detail": "Remote end closed connection without response",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "CHE246988921": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "HTTP Error 404: Not Found",
 "jobs": [],
 "status": "failed"
 },
 "CHE247128358": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE252048736": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "<urlopen error timed out>",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "CHE253370324": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE253945526": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1267,7 +1263,7 @@
 "status": "ok"
 },
 "CHE254375198": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1284,7 +1280,7 @@
 "status": "ok"
 },
 "CHE254536426": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
@@ -1855,32 +1851,32 @@
 "status": "ok"
 },
 "CHE481785832": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE483250803": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE483887047": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE487887359": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE494206522": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE496149102": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1897,18 +1893,18 @@
 "status": "ok"
 },
 "CHE499636114": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:allplanschweiz": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "HTTP Error 403: Forbidden",
 "jobs": [],
 "status": "failed"
 },
 "curated:ambergtechnologies": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -1925,17 +1921,17 @@
 "status": "ok"
 },
 "curated:applezurich": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:archilogic": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:b3kolb": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -2029,17 +2025,17 @@
 "status": "ok"
 },
 "curated:bauwerkparkett": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:beckhoffautomationschweiz": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:besiswitzerland": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -2282,29 +2278,29 @@
 "title": "Electronics Engineer",
 "url": "https://www.besi.com/fileadmin/data/Jobs/Switzerland/Electronics_Engineer_April_2025.pdf",
 "workload": ""
+},
+{
+"cat": "robotics",
+"company": "Besi Switzerland",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Field Service Engineer",
+"url": "https://www.besi.com/fileadmin/data/Jobs/USA/Besi_USA__FSE.pdf",
+"workload": ""
 }
 ],
 "status": "ok"
 },
 "curated:blesshess": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:botasystems": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
-{
-"cat": "robotics",
-"company": "Bota Systems",
-"directory": true,
-"location": "Zürich, CH",
-"posted": "2026-12-01",
-"source": "breezy",
-"title": "Junior Embedded Systems & Electronic Engineer",
-"url": "https://bota-systems-ag.breezy.hr/p/4e0087cbf6b4-junior-embedded-systems-electronic-engineer",
-"workload": ""
-},
 {
 "cat": "robotics",
 "company": "Bota Systems",
@@ -2321,7 +2317,7 @@
 "company": "Bota Systems",
 "directory": true,
 "location": "Zürich, CH",
-"posted": "2026-12-01",
+"posted": "2026-12-02",
 "source": "breezy",
 "title": "Support Engineer - Robotics & Sensing",
 "url": "https://bota-systems-ag.breezy.hr/p/e3bfb182504e-support-engineer-robotics-sensing",
@@ -2331,38 +2327,37 @@
 "status": "ok"
 },
 "curated:bsfswissphoto": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:bubblerobotics": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:computerworksvectorworksschweiz": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:comsolschweiz": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:conzettbronzinipartner": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:csem": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:daedaleandestinus": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "HTTP Error 429: Too Many Requests",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -2398,46 +2393,46 @@
 "workload": ""
 }
 ],
-"status": "failed"
+"status": "ok"
 },
 "curated:dassaultsystemes": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:dufouraerospace": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "HTTP Error 404: Not Found",
 "jobs": [],
 "status": "failed"
 },
 "curated:esrirdcenterzurichcityenginearcgisurban": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:esrischweiz": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ethonai": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:fanucswitzerland": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:fixposition": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:flexionrobotics": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -2520,18 +2515,29 @@
 "cat": "robotics",
 "company": "Flexion Robotics",
 "directory": true,
-"location": "Zürich, Switzerland",
+"location": "",
 "posted": "",
 "source": "career page",
-"title": "Product Manager San Francisco, California, United States",
+"title": "Product Manager Zürich, Switzerland San Francisco, California, United States",
 "url": "https://flexion.ai/careers/5f6757",
+"workload": ""
+},
+{
+"cat": "research",
+"company": "Flexion Robotics",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Research Scientist / Engineer - World Representations AI Engineering Zürich, Switzerland San Francisco, California, United States",
+"url": "https://flexion.ai/careers/604b67",
 "workload": ""
 }
 ],
 "status": "ok"
 },
 "curated:flinkrobotics": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -2553,6 +2559,17 @@
 "source": "ashby",
 "title": "Software Engineer - Robot Platform & Fleet",
 "url": "https://jobs.ashbyhq.com/flink/46cbf0c4-b2ad-4c22-a206-543764937731",
+"workload": ""
+},
+{
+"cat": "software",
+"company": "Flink Robotics",
+"directory": true,
+"location": "Zürich",
+"posted": "2026-12-02",
+"source": "ashby",
+"title": "Software Engineer - Systems Integration",
+"url": "https://jobs.ashbyhq.com/flink/002b14ac-5404-4dce-b4b8-5180101bfccd",
 "workload": ""
 },
 {
@@ -2598,17 +2615,28 @@
 "title": "Hardware/Robotics Engineer",
 "url": "https://jobs.ashbyhq.com/flink/24c15600-6ad2-4283-ae84-2abfcdfdd4e0",
 "workload": ""
+},
+{
+"cat": "robotics",
+"company": "Flink Robotics",
+"directory": true,
+"location": "Zürich",
+"posted": "2026-12-02",
+"source": "ashby",
+"title": "Electrical Engineer",
+"url": "https://jobs.ashbyhq.com/flink/77afb4f9-92b4-4e00-a003-276074931972",
+"workload": ""
 }
 ],
 "status": "ok"
 },
 "curated:floatingrobotics": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:fotokite": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -2658,23 +2686,34 @@
 "status": "ok"
 },
 "curated:fritzstuder": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:gfmachiningsolutionsunitedmachining": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:googlezurich": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:haering": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
+{
+"cat": "timber",
+"company": "Häring",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "100% , Eiken Projektleiter Holzbau",
+"url": "https://careers.jobeagle.io/de/companies/haring/f799f507-6d58-49ab-8372-abd4484ace9c",
+"workload": "100"
+},
 {
 "cat": "timber",
 "company": "Häring",
@@ -2690,49 +2729,47 @@
 "status": "ok"
 },
 "curated:haupt": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:hectoregger": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:hocomadih": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:holzindustrieschweiz": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:holzkonstrukt": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "<urlopen error timed out>",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "curated:ibmresearchzurich": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ihtingenieurbuerofuerholztechnik": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "HTTP Error 429: Too Many Requests",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "curated:indermuehlebauingenieure": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ingenta": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -2760,19 +2797,18 @@
 "status": "ok"
 },
 "curated:inovitasinfra3d": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
 "jobs": [],
 "status": "failed"
 },
 "curated:inspireag": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:jennyscience": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "<urlopen error timed out>",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -2786,25 +2822,25 @@
 "workload": "100"
 }
 ],
-"status": "failed"
+"status": "ok"
 },
 "curated:komax": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:kuehni": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:kuendig": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:leimholzhaag": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -2821,58 +2857,58 @@
 "status": "ok"
 },
 "curated:lignumetalengineering": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:luechingermeyerpartner": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:makiolwiederkehr": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:manukai": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:maxon": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "HTTP Error 403: Forbidden",
 "jobs": [],
 "status": "failed"
 },
 "curated:menschundmaschineschweiz": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:menzimuck": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:meshroboticrebar": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:messerliinformatikelitecad": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:metarealitylabszurich": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "HTTP Error 400: Bad Request",
 "status": "failed"
 },
 "curated:microsoftspatialailabzurich": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -2911,33 +2947,32 @@
 "status": "ok"
 },
 "curated:nightnurseimages": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:num": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:nvidiazurich": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:olwo": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:piusschuler": {
-"checked": "2026-12-01T22:13+00:00",
-"detail": "<urlopen error timed out>",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
-"status": "failed"
+"status": "ok"
 },
 "curated:raiinstitutezurich": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -2979,17 +3014,6 @@
 "location": "Zurich",
 "posted": "2026-11-10",
 "source": "lever",
-"title": "Mechanical Engineer and Technician – Robotics",
-"url": "https://jobs.lever.co/rai/dc50d6cd-befb-4fc2-a26b-77141c80e134",
-"workload": ""
-},
-{
-"cat": "robotics",
-"company": "RAI Institute Zurich",
-"directory": true,
-"location": "Zurich",
-"posted": "2026-11-10",
-"source": "lever",
 "title": "Research Engineer - Robotics",
 "url": "https://jobs.lever.co/rai/da2d4ddb-0391-4ac6-bc73-1092a083bdb6",
 "workload": ""
@@ -3004,22 +3028,33 @@
 "title": "Robot Deployment Engineer",
 "url": "https://jobs.lever.co/rai/de23edf4-b3b8-4e36-bf0b-b95a154fe6c0",
 "workload": ""
+},
+{
+"cat": "robotics",
+"company": "RAI Institute Zurich",
+"directory": true,
+"location": "Zurich",
+"posted": "2026-12-02",
+"source": "lever",
+"title": "Robotics Technician",
+"url": "https://jobs.lever.co/rai/121d35df-b89c-44d3-9421-dddc40ecce41",
+"workload": ""
 }
 ],
 "status": "ok"
 },
 "curated:rapyutarobotics": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:roboa": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:saeki": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -3047,7 +3082,7 @@
 "status": "ok"
 },
 "curated:schaellibaum": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -3086,7 +3121,7 @@
 "status": "ok"
 },
 "curated:schnetzerpuskas": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -3103,17 +3138,17 @@
 "status": "ok"
 },
 "curated:sfsgrouptimberfasteners": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:siemensschweiz": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:skydio": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -3218,7 +3253,7 @@
 "status": "ok"
 },
 "curated:snapzurich": {
-"checked": "2026-12-01T22:13+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -3250,7 +3285,7 @@
 "status": "ok"
 },
 "curated:steinemanntechnology": {
-"checked": "2026-12-01T07:35+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
@@ -3388,17 +3423,17 @@
 "status": "ok"
 },
 "curated:tinamulabs": {
-"checked": "2026-12-01T07:35+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:tschoppholzbau": {
-"checked": "2026-12-01T07:35+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:uffer": {
-"checked": "2026-12-01T07:35+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -3426,12 +3461,12 @@
 "status": "ok"
 },
 "curated:uniqfeed": {
-"checked": "2026-12-01T07:35+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "detail": "HTTP Error 404: Not Found",
 "status": "failed"
 },
 "curated:unitedgrinding": {
-"checked": "2026-12-01T07:35+00:00",
+"checked": "2026-12-03T03:12+00:00",
 "jobs": [],
 "status": "ok"
 },
