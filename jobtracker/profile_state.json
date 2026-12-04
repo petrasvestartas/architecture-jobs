@@ -2173,6 +2173,21 @@
 },
 "last_seen": "2026-12-04"
 },
+"https://ch.linkedin.com/jobs/view/software-engineer-image-guidance-%E2%80%93-tracking-registration-c%2B%2B-at-cascination-4495795111": {
+"first_seen": "2026-12-04",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 10,
+"skills": [
+"geometry",
+"C++",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-04"
+},
 "https://ch.linkedin.com/jobs/view/software-engineer-robotics-at-qsc-4490040693": {
 "first_seen": "2026-11-12",
 "fit": {
@@ -3393,6 +3408,19 @@
 },
 "last_seen": "2026-11-05"
 },
+"https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531415": {
+"first_seen": "2026-12-04",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-04"
+},
 "https://krattigerholzbau.ch/firma/offene-stellen/architekt-amriswil/": {
 "first_seen": "2026-10-27",
 "fit": {
@@ -4385,7 +4413,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-03"
+"last_seen": "2026-12-04"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau---avor-%28m-w-d%292.html": {
 "first_seen": "2026-11-27",
@@ -4515,7 +4543,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-04"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-schluesselfertig--und-modulbau-%28m-w-d%290.html": {
 "first_seen": "2026-11-28",
@@ -5907,6 +5935,21 @@
 },
 "last_seen": "2026-12-04"
 },
+"https://www.job-room.ch/job-search/c1b15fdc-3f9d-4b27-8fd0-28e947cb5669": {
+"first_seen": "2026-12-04",
+"fit": {
+"de": true,
+"desc": true,
+"fit": 8,
+"skills": [
+"timber",
+"BIM / CAD",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-04"
+},
 "https://www.job-room.ch/job-search/c4908dc8-0617-4842-861e-abfb8e356c02": {
 "first_seen": "2026-10-30",
 "fit": {
@@ -6619,6 +6662,19 @@
 },
 "last_seen": "2026-12-04"
 },
+"https://www.jobs.ch/en/vacancies/detail/5d1afcb7-7df8-47df-977e-4ebb60cf63a4/": {
+"first_seen": "2026-12-04",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"teaching"
+],
+"tries": 1
+},
+"last_seen": "2026-12-04"
+},
 "https://www.jobs.ch/en/vacancies/detail/5e4d7c52-7bae-436b-8952-7038f1ce2713/": {
 "first_seen": "2026-11-23",
 "fit": {
@@ -6682,7 +6738,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-04"
 },
 "https://www.jobs.ch/en/vacancies/detail/68bb8c14-5967-4044-9c0b-2ee262fc0050/": {
 "first_seen": "2026-11-10",
@@ -7069,6 +7125,19 @@
 "tries": 1
 },
 "last_seen": "2026-11-10"
+},
+"https://www.jobs.ch/en/vacancies/detail/aa6cb56c-d445-4c86-b736-3e1dd7f2240b/": {
+"first_seen": "2026-12-04",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"timber"
+],
+"tries": 1
+},
+"last_seen": "2026-12-04"
 },
 "https://www.jobs.ch/en/vacancies/detail/aebac82c-79d8-4ffa-a1d4-108441813ef1/": {
 "first_seen": "2026-10-23",
