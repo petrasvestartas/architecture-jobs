@@ -1377,7 +1377,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-03"
+"last_seen": "2026-12-04"
 },
 "https://ch.linkedin.com/jobs/view/flight-guidance-motion-planning-engineer-at-harmattan-ai-4448318174": {
 "first_seen": "2026-10-23",
@@ -1627,6 +1627,21 @@
 "tries": 1
 },
 "last_seen": "2026-11-16"
+},
+"https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-m-w-d-at-rocken%C2%AE-4497386997": {
+"first_seen": "2026-12-04",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"timber",
+"BIM / CAD",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-04"
 },
 "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-mit-schwerpunkt-avor-60%E2%80%93100%25-m-w-d-at-mooser-partner-ag-4496705047": {
 "first_seen": "2026-12-02",
@@ -4279,7 +4294,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-03"
+"last_seen": "2026-12-04"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau-%28m-w-d%291.html": {
 "first_seen": "2026-11-26",
@@ -4526,7 +4541,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-02"
+"last_seen": "2026-12-04"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-schluesselfertig--und-modulbau-%28m-w-d%292.html": {
 "first_seen": "2026-11-26",
@@ -4643,7 +4658,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-03"
+"last_seen": "2026-12-04"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/teamleiter-holzbau---avor-%28m-w-d%291.html": {
 "first_seen": "2026-11-29",
@@ -5781,6 +5796,20 @@
 },
 "last_seen": "2026-12-04"
 },
+"https://www.job-room.ch/job-search/a79010ef-7f11-4de9-89f0-5ee189efba2f": {
+"first_seen": "2026-12-04",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"timber",
+"BIM / CAD"
+],
+"tries": 1
+},
+"last_seen": "2026-12-04"
+},
 "https://www.job-room.ch/job-search/a947f33e-9c96-48b6-8904-932148b30e1c": {
 "first_seen": "2026-10-29",
 "fit": {
@@ -6489,6 +6518,21 @@
 },
 "last_seen": "2026-12-04"
 },
+"https://www.jobs.ch/en/vacancies/detail/4b1d2137-b812-4109-b31d-eee58c6a83a7/": {
+"first_seen": "2026-12-04",
+"fit": {
+"de": true,
+"desc": true,
+"fit": 5,
+"skills": [
+"Python",
+"C#",
+"computer vision"
+],
+"tries": 1
+},
+"last_seen": "2026-12-04"
+},
 "https://www.jobs.ch/en/vacancies/detail/4f2e9604-c5ba-4a6d-85a6-3e4247e4fed0/": {
 "first_seen": "2026-11-20",
 "fit": {
@@ -6998,7 +7042,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-01"
+"last_seen": "2026-12-04"
 },
 "https://www.jobs.ch/en/vacancies/detail/a7062110-d176-4f3c-a79f-0ce96a9ba421/": {
 "first_seen": "2026-10-23",
