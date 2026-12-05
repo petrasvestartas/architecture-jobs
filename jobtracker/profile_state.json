@@ -4318,7 +4318,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-05"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau---avor-%28m-w-d%290.html": {
 "first_seen": "2026-11-26",
@@ -4474,7 +4474,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-05"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-schluesselfertig--und-modulbau-%28m-w-d%290.html": {
 "first_seen": "2026-11-28",
@@ -5652,6 +5652,20 @@
 "tries": 1
 },
 "last_seen": "2026-11-15"
+},
+"https://www.job-room.ch/job-search/906ad8ae-05bd-4021-8fe4-6d993cd43cbd": {
+"first_seen": "2026-12-05",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"timber",
+"structural design"
+],
+"tries": 1
+},
+"last_seen": "2026-12-05"
 },
 "https://www.job-room.ch/job-search/938def42-d1b9-4e5d-81e0-036d3b05d91d": {
 "first_seen": "2026-11-23",
