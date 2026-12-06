@@ -1,12 +1,12 @@
 {
 "curated:allplanschweiz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "detail": "HTTP Error 403: Forbidden",
 "jobs": [],
 "status": "failed"
 },
 "curated:ambergtechnologies": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -23,17 +23,17 @@
 "status": "ok"
 },
 "curated:applezurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:archilogic": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:b3kolb": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -127,17 +127,17 @@
 "status": "ok"
 },
 "curated:bauwerkparkett": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:beckhoffautomationschweiz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:besiswitzerland": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -396,12 +396,12 @@
 "status": "ok"
 },
 "curated:blesshess": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:botasystems": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -429,37 +429,37 @@
 "status": "ok"
 },
 "curated:bsfswissphoto": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:bubblerobotics": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:computerworksvectorworksschweiz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:comsolschweiz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:conzettbronzinipartner": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:csem": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:daedaleandestinus": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -487,43 +487,43 @@
 "status": "ok"
 },
 "curated:dassaultsystemes": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:dufouraerospace": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "detail": "HTTP Error 404: Not Found",
 "jobs": [],
 "status": "failed"
 },
 "curated:esrirdcenterzurichcityenginearcgisurban": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:esrischweiz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ethonai": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:fanucswitzerland": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:fixposition": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:flexionrobotics": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -628,7 +628,7 @@
 "status": "ok"
 },
 "curated:flinkrobotics": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -722,12 +722,12 @@
 "status": "ok"
 },
 "curated:floatingrobotics": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:fotokite": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -777,22 +777,22 @@
 "status": "ok"
 },
 "curated:fritzstuder": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:gfmachiningsolutionsunitedmachining": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:googlezurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:haering": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -820,47 +820,47 @@
 "status": "ok"
 },
 "curated:haupt": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:hectoregger": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:hocomadih": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:holzindustrieschweiz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:holzkonstrukt": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ibmresearchzurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ihtingenieurbuerofuerholztechnik": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:indermuehlebauingenieure": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ingenta": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -888,18 +888,18 @@
 "status": "ok"
 },
 "curated:inovitasinfra3d": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
 "jobs": [],
 "status": "failed"
 },
 "curated:inspireag": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:jennyscience": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -916,22 +916,22 @@
 "status": "ok"
 },
 "curated:komax": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:kuehni": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:kuendig": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:leimholzhaag": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -948,58 +948,58 @@
 "status": "ok"
 },
 "curated:lignumetalengineering": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:luechingermeyerpartner": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:makiolwiederkehr": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:manukai": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:maxon": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "detail": "HTTP Error 403: Forbidden",
 "jobs": [],
 "status": "failed"
 },
 "curated:menschundmaschineschweiz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:menzimuck": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:meshroboticrebar": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:messerliinformatikelitecad": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:metarealitylabszurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "detail": "HTTP Error 400: Bad Request",
 "status": "failed"
 },
 "curated:microsoftspatialailabzurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -1016,33 +1016,33 @@
 "status": "ok"
 },
 "curated:nightnurseimages": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:num": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:nvidiazurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "detail": "HTTP Error 429: Too Many Requests",
 "jobs": [],
 "status": "failed"
 },
 "curated:olwo": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:piusschuler": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:raiinstitutezurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1114,17 +1114,17 @@
 "status": "ok"
 },
 "curated:rapyutarobotics": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:roboa": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:saeki": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1152,7 +1152,7 @@
 "status": "ok"
 },
 "curated:schaellibaum": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1191,7 +1191,7 @@
 "status": "ok"
 },
 "curated:schnetzerpuskas": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1208,12 +1208,12 @@
 "status": "ok"
 },
 "curated:sfsgrouptimberfasteners": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:siemensschweiz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -1230,7 +1230,7 @@
 "status": "ok"
 },
 "curated:skydio": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1335,7 +1335,7 @@
 "status": "ok"
 },
 "curated:snapzurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -1352,27 +1352,27 @@
 "status": "ok"
 },
 "curated:sonyaizurich": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:spectroplast": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:starrag": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:steinemanntechnology": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:stuberholz": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1389,7 +1389,7 @@
 "status": "ok"
 },
 "curated:swissdrones": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1417,22 +1417,22 @@
 "status": "ok"
 },
 "curated:swisstopo": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:swisswoodsolutions": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:synopsysswitzerlandansys": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:tecan": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1493,17 +1493,17 @@
 "status": "ok"
 },
 "curated:tinamulabs": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:tschoppholzbau": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:uffer": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1531,37 +1531,37 @@
 "status": "ok"
 },
 "curated:uniqfeed": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "detail": "HTTP Error 404: Not Found",
 "status": "failed"
 },
 "curated:unitedgrinding": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:vaulted": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:vyzn": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:wittymachines": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:woodtecfankhauser": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:zuehlke": {
-"checked": "2026-12-06T14:16+00:00",
+"checked": "2026-12-06T22:19+00:00",
 "detail": "HTTP Error 429: Too Many Requests",
 "jobs": [],
 "status": "failed"

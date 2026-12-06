@@ -1455,7 +1455,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "https://ch.linkedin.com/jobs/view/member-of-technical-staff-diffusion-world-models-robotics-at-odyssey-4496577627": {
 "first_seen": "2026-12-01",
@@ -1470,7 +1470,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "https://ch.linkedin.com/jobs/view/produktionsleiter-in-holz-lehm-deckenelemente-at-rematter-4488870053": {
 "first_seen": "2026-11-09",
@@ -2112,7 +2112,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-image-guidance-%E2%80%93-tracking-registration-c%2B%2B-at-cascination-4495795111": {
 "first_seen": "2026-12-04",
@@ -4200,7 +4200,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau-%28m-w-d%291.html": {
 "first_seen": "2026-11-26",
@@ -4421,7 +4421,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-06"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-schluesselfertig--und-modulbau-%28m-w-d%290.html": {
 "first_seen": "2026-11-28",
@@ -4551,7 +4551,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-06"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/teamleiter-holzbau---avor-%28m-w-d%290.html": {
 "first_seen": "2026-11-11",
@@ -6986,6 +6986,17 @@
 "tries": 1
 },
 "last_seen": "2026-11-14"
+},
+"https://www.jobs.ch/en/vacancies/detail/b4f37819-aa75-44f6-b7b2-5f91caeca00b/": {
+"first_seen": "2026-12-06",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-06"
 },
 "https://www.jobs.ch/en/vacancies/detail/b94dc2b4-f947-4cf9-9de1-3e1f6130be2f/": {
 "first_seen": "2026-11-06",
