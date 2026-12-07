@@ -433,6 +433,22 @@
 },
 "last_seen": "2026-11-12"
 },
+"https://apply.workable.com/destinusgroup/j/9E75DE697F/": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"digital fabrication",
+"structural design",
+"simulation",
+"teaching"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
 "https://apply.workable.com/destinusgroup/j/A243C1965B/": {
 "first_seen": "2026-11-04",
 "fit": {
@@ -922,6 +938,387 @@
 },
 "last_seen": "2026-12-07"
 },
+"https://careers.snap.com/job?id=H226EM8": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=H226PE10": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=H226PEM10": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=Q426SWEA2": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=Q426SWEA6": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=Q426SWEA9": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=Q426SWEB6": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=Q426SWEB9": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=Q426SWEFS6": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0041203": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0042525": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0043744": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"computer vision",
+"open source / CI",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0045907": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 13,
+"skills": [
+"geometry",
+"C++",
+"Python",
+"graphics / GPU",
+"computer vision",
+"open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0046086": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"Python",
+"C#"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0046458": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0046848": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 4,
+"skills": [
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0046959": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 11,
+"skills": [
+"geometry",
+"C++",
+"Python",
+"computer vision",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0046974": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 2,
+"skills": [
+"computer vision",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0046977": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 11,
+"skills": [
+"C++",
+"Python",
+"graphics / GPU",
+"computer vision"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047005": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"C++",
+"open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047035": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 11,
+"skills": [
+"C++",
+"Python",
+"graphics / GPU",
+"computer vision"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047083": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047095": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047116": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047128": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"C++"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047141": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 2,
+"skills": [
+"computer vision",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047200": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
 "https://careers.snap.com/job?id=R0047259": {
 "first_seen": "2026-10-27",
 "fit": {
@@ -932,6 +1329,223 @@
 "C++",
 "Python",
 "open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047349": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047390": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"C#",
+"graphics / GPU"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047403": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 10,
+"skills": [
+"C++",
+"Python",
+"open source / CI",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047539": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"Rust",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047565": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 2,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047606": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 9,
+"skills": [
+"C++",
+"Python",
+"graphics / GPU",
+"computer vision",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047610": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"graphics / GPU",
+"open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047616": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"Python",
+"graphics / GPU",
+"open source / CI",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047626": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047628": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 5,
+"skills": [
+"C++",
+"graphics / GPU"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047635": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 4,
+"skills": [
+"C++",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047660": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047693": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047694": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"C++"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://careers.snap.com/job?id=R0047695": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"Python",
+"architecture / AEC"
 ],
 "tries": 1
 },
@@ -1304,6 +1918,17 @@
 "tries": 1
 },
 "last_seen": "2026-11-16"
+},
+"https://ch.linkedin.com/jobs/view/embedded-software-engineer-robotics-middleware-at-harmattan-ai-4499268812": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": false,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-07"
 },
 "https://ch.linkedin.com/jobs/view/field-service-engineer-robotics-at-st%C3%A4ubli-4457912601": {
 "first_seen": "2026-10-29",
@@ -3466,6 +4091,21 @@
 },
 "last_seen": "2026-11-23"
 },
+"https://verity-ag.breezy.hr/p/5054de4abaa9-senior-software-engineer-data-systems": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"Python",
+"C#"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
 "https://verity-ag.breezy.hr/p/ac77f27b0623-junior-mechatronics-engineer": {
 "first_seen": "2026-11-18",
 "fit": {
@@ -4118,7 +4758,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-07"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau-%28m-w-d%291.html": {
 "first_seen": "2026-11-26",
@@ -4196,7 +4836,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-07"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau---avor-%28m-w-d%291.html": {
 "first_seen": "2026-12-02",
@@ -7440,7 +8080,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
@@ -7451,7 +8091,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
@@ -7464,11 +8104,24 @@
 "skills": [
 "architecture / AEC"
 ],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-akquisition-holzbau-80-100-gs-o/": {
+"first_seen": "2026-12-07",
+"fit": {
+"de": false,
+"desc": false,
+"fit": 6,
+"skills": [
+"timber"
+],
+"tries": 1
+},
+"last_seen": "2026-12-07"
+},
+"https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-akquisition-holzbau-80-100-gs-w/": {
 "first_seen": "2026-12-07",
 "fit": {
 "de": false,
@@ -7490,7 +8143,7 @@
 "skills": [
 "timber"
 ],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
@@ -7501,7 +8154,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
@@ -7514,7 +8167,7 @@
 "skills": [
 "timber"
 ],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
@@ -7527,7 +8180,7 @@
 "skills": [
 "timber"
 ],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
@@ -7538,7 +8191,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
@@ -7549,7 +8202,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-07"
 },
