@@ -1,12 +1,542 @@
 {
+"CHE100062869": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE101028800": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE101987959": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE102299721": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE103534422": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE105965187": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE106892266": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE106900285": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE107012648": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE107053699": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE107222045": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE107236604": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE107287814": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE107804773": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE108265293": {
+"checked": "2026-12-07T14:23+00:00",
+"detail": "'ascii' codec can't encode character '\\xfc' in position 5: ordinal not in range(128)",
+"status": "failed"
+},
+"CHE109040182": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE109515995": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE109636788": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE109886411": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE110213070": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE114287920": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE114348898": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE114457613": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE114805192": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE115999868": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE149554033": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE155348418": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE156238399": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE169106904": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE180001863": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE198623998": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE205719217": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE207355439": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE223868884": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE224025090": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE225080737": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE237229644": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE243130557": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE245929815": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE246988921": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE254536426": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE255258069": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [
+{
+"cat": "timber",
+"company": "Appert Holzbau AG",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter/-in Holzbau (80-100%)",
+"url": "https://appert-holzbau.ch/wp-content/uploads/Stellenausschreibung-Projektleiter.pdf",
+"workload": "80-100"
+}
+],
+"status": "ok"
+},
+"CHE259947742": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE263963187": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE272897141": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE299951069": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE307502764": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE315925144": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE319410896": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Fachplaner",
+"url": "https://www.renggli.swiss/de/jobs/leistungen/renggli-als/fachplaner/",
+"workload": ""
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Holzbau 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-holzbau-80-100/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Bauleiter:in Generalunternehmung 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/bauleiterin-generalunternehmung-80-100/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleitende:r Architekt:in GU 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleitender-architektin-gu-80-100/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Teamleiter:in Projektplanung 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/teamleiterin-projektplanung-80-100/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Holzbau 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-holzbau-80-100-gsn/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Bau-/Projektleiter:in Generalunternehmung 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/bau-projektleiterin-generalunternehmung-80-100-gs-o-arkadium/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Akquisition Holzbau 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-akquisition-holzbau-80-100-gs-o/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Holzbau 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-holzbau-80-100-gso/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Teamleiter:in Projekt-Engineering 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/teamleiterin-projekt-engineering-80-100-gs-o/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Teamleiter:in Projektakquisition Holzbau 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/teamleiterin-projektakquisition-holzbau-80-100-gs-o/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Teamleiter:in Projektleitung Holzbau 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/teamleiterin-projektleitung-holzbau-80-100-gs-o/",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "C. Renggli Holzbau",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Akquisition Holzbau 80-100%",
+"url": "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-akquisition-holzbau-80-100-gs-w/",
+"workload": "80-100"
+}
+],
+"status": "ok"
+},
+"CHE334319487": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE342293358": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE354410820": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [
+{
+"cat": "timber",
+"company": "1a hunkeler holzbau AG",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Service 80 - 100%",
+"url": "https://www.1a-hunkeler.ch/menschen/offene-stellen/detail/projektleiterin-service",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "1a hunkeler holzbau AG",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Bauleiter:in Holzbau 80 - 100%",
+"url": "https://www.1a-hunkeler.ch/menschen/offene-stellen/detail/bauleiterin-holzbau",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "1a hunkeler holzbau AG",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Privatkunden 80 - 100%",
+"url": "https://www.1a-hunkeler.ch/menschen/offene-stellen/detail/projektleiterin-privatkunden",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "1a hunkeler holzbau AG",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Fensterbau 80 - 100%",
+"url": "https://www.1a-hunkeler.ch/menschen/offene-stellen/detail/projektleiterin-fensterbau",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "1a hunkeler holzbau AG",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Junior Projektleiter:in Fensterbau 80 - 100%",
+"url": "https://www.1a-hunkeler.ch/menschen/offene-stellen/detail/junior-projektleiterin-fensterbau",
+"workload": "80-100"
+},
+{
+"cat": "timber",
+"company": "1a hunkeler holzbau AG",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Projektleiter:in Holzbau 80 - 100%",
+"url": "https://www.1a-hunkeler.ch/menschen/offene-stellen/detail/projektleiterin-holzbau",
+"workload": "80-100"
+}
+],
+"status": "ok"
+},
+"CHE366845834": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE367698429": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE415128941": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE415738045": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE436516533": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
+"CHE471024878": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [
+{
+"cat": "timber",
+"company": "BWT Holzbau AG",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Planer:in (m/w/d) 80-100%",
+"url": "https://www.bwgruppe.ch/bewerbungsformular/bwtholzbauag-planerin",
+"workload": "80-100"
+}
+],
+"status": "ok"
+},
+"CHE483887047": {
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [],
+"status": "ok"
+},
 "curated:allplanschweiz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "detail": "HTTP Error 403: Forbidden",
 "jobs": [],
 "status": "failed"
 },
 "curated:ambergtechnologies": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -23,17 +553,17 @@
 "status": "ok"
 },
 "curated:applezurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:archilogic": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:b3kolb": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -127,17 +657,17 @@
 "status": "ok"
 },
 "curated:bauwerkparkett": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:beckhoffautomationschweiz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:besiswitzerland": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -236,17 +766,6 @@
 "source": "career page",
 "title": "Software Developer",
 "url": "https://www.besi.com/fileadmin/data/Jobs/Besi_Netherlands/260929_Vacature_Software_Developer__002_.pdf",
-"workload": ""
-},
-{
-"cat": "robotics",
-"company": "Besi Switzerland",
-"directory": true,
-"location": "",
-"posted": "",
-"source": "career page",
-"title": "Quality Engineer",
-"url": "https://www.besi.com/fileadmin/data/Jobs/Besi_Netherlands/Quality_Engineer.pdf",
 "workload": ""
 },
 {
@@ -396,12 +915,12 @@
 "status": "ok"
 },
 "curated:blesshess": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:botasystems": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -429,47 +948,47 @@
 "status": "ok"
 },
 "curated:bsfswissphoto": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:bubblerobotics": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:computerworksvectorworksschweiz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:comsolschweiz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:conzettbronzinipartner": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:csem": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:daedaleandestinus": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
 "company": "Daedalean (Destinus)",
 "directory": true,
 "location": "Zürich, Switzerland",
-"posted": "2026-11-30",
+"posted": "2026-12-07",
 "source": "workable",
-"title": "Lead Certification/Airworthiness Engineer",
-"url": "https://apply.workable.com/destinusgroup/j/3A5B7F0A86/",
+"title": "Compute Integration Engineer",
+"url": "https://apply.workable.com/destinusgroup/j/A78805F1B7/",
 "workload": ""
 },
 {
@@ -477,53 +996,65 @@
 "company": "Daedalean (Destinus)",
 "directory": true,
 "location": "Zürich, Switzerland",
-"posted": "2026-11-30",
+"posted": "2026-12-07",
 "source": "workable",
-"title": "System Engineer - Electrical (Control Node)",
-"url": "https://apply.workable.com/destinusgroup/j/16BB0FECFB/",
+"title": "Structural Design Engineer",
+"url": "https://apply.workable.com/destinusgroup/j/E94482F5A3/",
 "workload": ""
 }
 ],
 "status": "ok"
 },
 "curated:dassaultsystemes": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:dufouraerospace": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "detail": "HTTP Error 404: Not Found",
 "jobs": [],
 "status": "failed"
 },
 "curated:esrirdcenterzurichcityenginearcgisurban": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:esrischweiz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ethonai": {
-"checked": "2026-12-06T22:19+00:00",
-"jobs": [],
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [
+{
+"cat": "robotics",
+"company": "Ethon AI",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Forward Deployed Engineer Zürich · On-site · Full time Read more",
+"url": "https://www.ethon.com/careers/forward-deployed-engineer",
+"workload": ""
+}
+],
 "status": "ok"
 },
 "curated:fanucswitzerland": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:fixposition": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:flexionrobotics": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -628,7 +1159,7 @@
 "status": "ok"
 },
 "curated:flinkrobotics": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -722,12 +1253,12 @@
 "status": "ok"
 },
 "curated:floatingrobotics": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:fotokite": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -777,22 +1308,22 @@
 "status": "ok"
 },
 "curated:fritzstuder": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:gfmachiningsolutionsunitedmachining": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:googlezurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:haering": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -820,47 +1351,48 @@
 "status": "ok"
 },
 "curated:haupt": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:hectoregger": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:hocomadih": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:holzindustrieschweiz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:holzkonstrukt": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ibmresearchzurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:ihtingenieurbuerofuerholztechnik": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:indermuehlebauingenieure": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
+"detail": "<urlopen error timed out>",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "curated:ingenta": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -888,18 +1420,18 @@
 "status": "ok"
 },
 "curated:inovitasinfra3d": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
 "jobs": [],
 "status": "failed"
 },
 "curated:inspireag": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:jennyscience": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -916,22 +1448,22 @@
 "status": "ok"
 },
 "curated:komax": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:kuehni": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:kuendig": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:leimholzhaag": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -948,58 +1480,58 @@
 "status": "ok"
 },
 "curated:lignumetalengineering": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:luechingermeyerpartner": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:makiolwiederkehr": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:manukai": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:maxon": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "detail": "HTTP Error 403: Forbidden",
 "jobs": [],
 "status": "failed"
 },
 "curated:menschundmaschineschweiz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:menzimuck": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:meshroboticrebar": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:messerliinformatikelitecad": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:metarealitylabszurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "detail": "HTTP Error 400: Bad Request",
 "status": "failed"
 },
 "curated:microsoftspatialailabzurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -1016,33 +1548,33 @@
 "status": "ok"
 },
 "curated:nightnurseimages": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:num": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:nvidiazurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "detail": "HTTP Error 429: Too Many Requests",
 "jobs": [],
 "status": "failed"
 },
 "curated:olwo": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:piusschuler": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:raiinstitutezurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1114,17 +1646,17 @@
 "status": "ok"
 },
 "curated:rapyutarobotics": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:roboa": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:saeki": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1152,7 +1684,7 @@
 "status": "ok"
 },
 "curated:schaellibaum": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1191,7 +1723,7 @@
 "status": "ok"
 },
 "curated:schnetzerpuskas": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1208,12 +1740,12 @@
 "status": "ok"
 },
 "curated:sfsgrouptimberfasteners": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:siemensschweiz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -1230,7 +1762,7 @@
 "status": "ok"
 },
 "curated:skydio": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1335,7 +1867,7 @@
 "status": "ok"
 },
 "curated:snapzurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -1352,27 +1884,27 @@
 "status": "ok"
 },
 "curated:sonyaizurich": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:spectroplast": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:starrag": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:steinemanntechnology": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:stuberholz": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1389,7 +1921,7 @@
 "status": "ok"
 },
 "curated:swissdrones": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1417,22 +1949,34 @@
 "status": "ok"
 },
 "curated:swisstopo": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:swisswoodsolutions": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:synopsysswitzerlandansys": {
-"checked": "2026-12-06T22:19+00:00",
-"jobs": [],
+"checked": "2026-12-07T14:23+00:00",
+"jobs": [
+{
+"cat": "software",
+"company": "Synopsys Switzerland (Ansys)",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Staff/ Sr. Staff Engineer – CAD & Backend Design Methodology Bengaluru, India Category: Engineering Posted: 12/05/2026 Job ID: 19840",
+"url": "https://careers.synopsys.com/job/bengaluru/staff-sr-staff-engineer-cad-and-backend-design-methodology/44408/104288540496",
+"workload": ""
+}
+],
 "status": "ok"
 },
 "curated:tecan": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -1493,17 +2037,17 @@
 "status": "ok"
 },
 "curated:tinamulabs": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:tschoppholzbau": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:uffer": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1531,37 +2075,37 @@
 "status": "ok"
 },
 "curated:uniqfeed": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "detail": "HTTP Error 404: Not Found",
 "status": "failed"
 },
 "curated:unitedgrinding": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:vaulted": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:vyzn": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:wittymachines": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:woodtecfankhauser": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:zuehlke": {
-"checked": "2026-12-06T22:19+00:00",
+"checked": "2026-12-07T14:23+00:00",
 "detail": "HTTP Error 429: Too Many Requests",
 "jobs": [],
 "status": "failed"
