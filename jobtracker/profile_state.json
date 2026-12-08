@@ -913,7 +913,7 @@
 "skills": [],
 "tries": 1
 },
-"last_seen": "2026-11-09"
+"last_seen": "2026-12-08"
 },
 "https://bota-systems-ag.breezy.hr/p/dec8e7aa8502-robotics-engineer-learning-for-manipulation": {
 "first_seen": "2026-11-07",
@@ -1592,6 +1592,17 @@
 },
 "last_seen": "2026-12-08"
 },
+"https://careers.snap.com/job?id=R0047717": {
+"first_seen": "2026-12-08",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-08"
+},
 "https://careers.synopsys.com/job/bengaluru/sr-staff-applications-engineer-simulation-and-debug/44408/103988909072": {
 "first_seen": "2026-11-30",
 "fit": {
@@ -1624,6 +1635,21 @@
 "tries": 1
 },
 "last_seen": "2026-12-07"
+},
+"https://careers.synopsys.com/job/hillsboro/software-engineering-senior-engineer/44408/104129576704": {
+"first_seen": "2026-12-08",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"Python",
+"simulation"
+],
+"tries": 1
+},
+"last_seen": "2026-12-08"
 },
 "https://careers.synopsys.com/job/hillsboro/sr-software-engineer-pcie-evaluation-tools/44408/104129576704": {
 "first_seen": "2026-12-04",
@@ -1904,7 +1930,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/application-engineer-m-w-d-robotics-at-st%C3%A4ubli-4490433782": {
 "first_seen": "2026-11-17",
@@ -1980,12 +2006,16 @@
 "first_seen": "2026-12-07",
 "fit": {
 "de": false,
-"desc": false,
-"fit": 0,
-"skills": [],
-"tries": 1
+"desc": true,
+"fit": 7,
+"skills": [
+"C++",
+"Rust",
+"Python"
+],
+"tries": 2
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/field-service-engineer-robotics-at-st%C3%A4ubli-4457912601": {
 "first_seen": "2026-10-29",
@@ -2118,7 +2148,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/member-of-technical-staff-diffusion-world-models-robotics-at-odyssey-4496577627": {
 "first_seen": "2026-12-01",
@@ -2133,7 +2163,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/produktionsleiter-in-holz-lehm-deckenelemente-at-rematter-4488870053": {
 "first_seen": "2026-11-09",
@@ -2233,6 +2263,22 @@
 },
 "last_seen": "2026-12-03"
 },
+"https://ch.linkedin.com/jobs/view/projektleiter-holzbau-m-w-d-at-rocken%C2%AE-4498693222": {
+"first_seen": "2026-12-08",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 10,
+"skills": [
+"timber",
+"BIM / CAD",
+"structural design",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-08"
+},
 "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-m-w-100%25-at-kaufmann-oberholzer-ag-4499234354": {
 "first_seen": "2026-12-07",
 "fit": {
@@ -2292,7 +2338,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/projektleiter-in-innenausbau-holz-in-technik-avor-at-glaus-personal-gmbh-4488935999": {
 "first_seen": "2026-11-13",
@@ -2420,7 +2466,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/robotics-engineer-80-100%25-at-qps-engineering-ag-4490702066": {
 "first_seen": "2026-11-13",
@@ -2493,7 +2539,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/robotics-software-engineer-at-mesh-robotic-construction-4483960999": {
 "first_seen": "2026-11-01",
@@ -2610,7 +2656,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/senior-software-engineer-f-m-d-mission-control-c%2B%2B-python-at-hexagon-robotics-4482538303": {
 "first_seen": "2026-10-28",
@@ -2741,7 +2787,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-08"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-image-guidance-%E2%80%93-tracking-registration-c%2B%2B-at-cascination-4495795111": {
 "first_seen": "2026-12-04",
@@ -2836,7 +2882,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-08"
 },
 "https://flexion.ai/careers/54a148": {
 "first_seen": "2026-10-27",
@@ -3952,7 +3998,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-08"
 },
 "https://krattigerholzbau.ch/firma/offene-stellen/projektleiter-bauleiter-holzbau-amriswil/": {
 "first_seen": "2026-10-27",
@@ -3966,7 +4012,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-08"
 },
 "https://my.jobalino.ch/public/job/644135eab8df0/holzbau-konstrukteur-in-holzbauplaner-in?origin=joblist": {
 "first_seen": "2026-10-23",
@@ -4130,6 +4176,19 @@
 "tries": 1
 },
 "last_seen": "2026-11-23"
+},
+"https://verity-ag.breezy.hr/p/414a5fb366b8-manufacturing-technician": {
+"first_seen": "2026-12-08",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"C#"
+],
+"tries": 1
+},
+"last_seen": "2026-12-08"
 },
 "https://verity-ag.breezy.hr/p/5054de4abaa9-senior-software-engineer-data-systems": {
 "first_seen": "2026-12-07",
@@ -4876,7 +4935,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-holzbau---avor-%28m-w-d%291.html": {
 "first_seen": "2026-12-02",
@@ -5149,7 +5208,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-08"
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/teamleiter-holzbau---avor-%28m-w-d%290.html": {
 "first_seen": "2026-11-11",
@@ -6964,6 +7023,20 @@
 },
 "last_seen": "2026-12-02"
 },
+"https://www.jobs.ch/en/vacancies/detail/4962118a-91f3-4c08-b36c-c1b412d31756/": {
+"first_seen": "2026-12-08",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 4,
+"skills": [
+"industrial robots",
+"computer vision"
+],
+"tries": 1
+},
+"last_seen": "2026-12-08"
+},
 "https://www.jobs.ch/en/vacancies/detail/49e2536e-5839-449f-ac3a-5b96ad338014/": {
 "first_seen": "2026-12-03",
 "fit": {
@@ -7717,6 +7790,20 @@
 },
 "last_seen": "2026-12-08"
 },
+"https://www.jobs.ch/en/vacancies/detail/cc20c098-984f-4160-91f7-45302956e58b/": {
+"first_seen": "2026-12-08",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"timber",
+"BIM / CAD"
+],
+"tries": 1
+},
+"last_seen": "2026-12-08"
+},
 "https://www.jobs.ch/en/vacancies/detail/d4d77016-4259-44af-b4e2-5d5380408e0a/": {
 "first_seen": "2026-12-04",
 "fit": {
@@ -7775,6 +7862,19 @@
 "tries": 1
 },
 "last_seen": "2026-11-08"
+},
+"https://www.jobs.ch/en/vacancies/detail/e365ce66-3c3e-4428-a038-d0b53bfb6de1/": {
+"first_seen": "2026-12-08",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-08"
 },
 "https://www.jobs.ch/en/vacancies/detail/e45594d1-eb67-4a0d-a377-e1b3901da3fc/": {
 "first_seen": "2026-11-14",
@@ -8010,7 +8110,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-08"
 },
 "https://www.leimholz.ch/de/pdf/17328/preview?file=https%3A//www.leimholz.ch/sites/default/files/public/download_produkte_downloads/projektleiter-in_holzbau.pdf": {
 "first_seen": "2026-10-27",
@@ -8126,7 +8226,7 @@
 "skills": [
 "timber"
 ],
-"tries": 2
+"tries": 3
 },
 "last_seen": "2026-12-08"
 },
