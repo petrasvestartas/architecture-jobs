@@ -735,7 +735,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-09"
 },
@@ -1686,6 +1686,34 @@
 "desc": true,
 "fit": 0,
 "skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-09"
+},
+"https://careers.snap.com/job?id=R0047732": {
+"first_seen": "2026-12-09",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 4,
+"skills": [
+"C++",
+"open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-09"
+},
+"https://careers.snap.com/job?id=R0047736": {
+"first_seen": "2026-12-09",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"Python",
+"research"
+],
 "tries": 1
 },
 "last_seen": "2026-12-09"
@@ -8386,7 +8414,7 @@
 "skills": [
 "timber"
 ],
-"tries": 2
+"tries": 3
 },
 "last_seen": "2026-12-09"
 },

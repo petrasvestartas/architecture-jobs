@@ -1,71 +1,72 @@
 {
 "CHE100062869": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
+"detail": "<urlopen error timed out>",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "CHE101011716": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE101028800": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE101188272": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE101448467": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE101878690": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE101952033": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE101987959": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE102037233": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE102299721": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE102411024": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE102459433": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE102511909": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE103348859": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -93,107 +94,107 @@
 "status": "ok"
 },
 "CHE103392174": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE103436340": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE103534422": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE103646630": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE103860465": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE103888972": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE103957219": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE104949636": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE105383826": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE105598479": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE105794661": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE105954752": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE105965187": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE105965276": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106039490": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106060053": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106294852": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106304539": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106574263": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106648944": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "detail": "HTTP Error 404: Not Found",
 "status": "failed"
 },
 "CHE106807616": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -210,17 +211,17 @@
 "status": "ok"
 },
 "CHE106819430": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106892266": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106898197": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -237,147 +238,148 @@
 "status": "ok"
 },
 "CHE106900285": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106904001": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106910473": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106919474": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106923872": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106932115": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE106979140": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107012648": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107046647": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107050554": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107053699": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107058113": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107064852": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107083401": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107134441": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107135274": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107144250": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107168517": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107173458": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107183652": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107186403": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107201741": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107221258": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
+"detail": "HTTP Error 404: Not Found",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "CHE107221608": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107221873": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107222045": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107229633": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107236604": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107278494": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -394,117 +396,117 @@
 "status": "ok"
 },
 "CHE107278548": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107281556": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107282136": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107287814": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107289463": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107349125": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107383286": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107398023": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107508317": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107631159": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107803704": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107804773": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107817669": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107833071": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107914781": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107965063": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE107995727": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108170764": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108197220": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108265293": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "detail": "'ascii' codec can't encode character '\\xfc' in position 5: ordinal not in range(128)",
 "status": "failed"
 },
 "CHE108302155": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108336504": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "detail": "'ascii' codec can't encode character '\\xfc' in position 28: ordinal not in range(128)",
 "status": "failed"
 },
 "CHE108364877": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -521,242 +523,243 @@
 "status": "ok"
 },
 "CHE108427466": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108537592": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108656162": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108751719": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108777966": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE108780862": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109027715": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109040182": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109058383": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109061882": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109082080": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109395656": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109515995": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109522914": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109565585": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109625632": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109636788": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109866785": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109886411": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109905310": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109907065": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE109912008": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110030428": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110039599": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110213070": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE110324232": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114287920": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114348898": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114457613": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE114805192": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE115999868": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE149554033": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE155348418": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE156238399": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE169106904": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE180001863": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE198623998": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE205719217": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE207355439": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE223868884": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE224025090": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE225080737": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE237229644": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE243130557": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE245929815": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE246988921": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
+"detail": "HTTP Error 404: Not Found",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "CHE254536426": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE255258069": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -773,37 +776,37 @@
 "status": "ok"
 },
 "CHE259947742": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE263963187": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE272897141": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE299951069": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE307502764": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE315925144": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE319410896": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -941,17 +944,17 @@
 "status": "ok"
 },
 "CHE334319487": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE342293358": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE354410820": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -1023,17 +1026,18 @@
 "status": "ok"
 },
 "CHE366845834": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "CHE367698429": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
+"detail": "<urlopen error [Errno 101] Network is unreachable>",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "CHE415128941": {
-"checked": "2026-12-09T17:34+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
@@ -2070,17 +2074,17 @@
 "status": "ok"
 },
 "curated:kuehni": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:kuendig": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:leimholzhaag": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -2097,58 +2101,58 @@
 "status": "ok"
 },
 "curated:lignumetalengineering": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:luechingermeyerpartner": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:makiolwiederkehr": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:manukai": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:maxon": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "detail": "HTTP Error 403: Forbidden",
 "jobs": [],
 "status": "failed"
 },
 "curated:menschundmaschineschweiz": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:menzimuck": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:meshroboticrebar": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:messerliinformatikelitecad": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:metarealitylabszurich": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "detail": "HTTP Error 400: Bad Request",
 "status": "failed"
 },
 "curated:microsoftspatialailabzurich": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "research",
@@ -2187,32 +2191,33 @@
 "status": "ok"
 },
 "curated:nightnurseimages": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:num": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:nvidiazurich": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:olwo": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:piusschuler": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
+"detail": "<urlopen error timed out>",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 },
 "curated:raiinstitutezurich": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -2284,17 +2289,17 @@
 "status": "ok"
 },
 "curated:rapyutarobotics": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:roboa": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:saeki": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -2322,7 +2327,7 @@
 "status": "ok"
 },
 "curated:schaellibaum": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -2361,7 +2366,7 @@
 "status": "ok"
 },
 "curated:schnetzerpuskas": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -2378,12 +2383,12 @@
 "status": "ok"
 },
 "curated:sfsgrouptimberfasteners": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:siemensschweiz": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -2400,7 +2405,7 @@
 "status": "ok"
 },
 "curated:skydio": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -2505,7 +2510,7 @@
 "status": "ok"
 },
 "curated:snapzurich": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "software",
@@ -2703,6 +2708,17 @@
 "source": "career page",
 "title": "Software Engineer, C++, Level 4",
 "url": "https://careers.snap.com/job?id=R0046977",
+"workload": ""
+},
+{
+"cat": "software",
+"company": "Snap Zurich",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
+"title": "Software Engineer, ML Infrastructure, Level 4, ML Platform Experience",
+"url": "https://careers.snap.com/job?id=R0047736",
 "workload": ""
 },
 {
@@ -2932,6 +2948,17 @@
 "location": "",
 "posted": "",
 "source": "career page",
+"title": "Software Engineer, Specs",
+"url": "https://careers.snap.com/job?id=R0047732",
+"workload": ""
+},
+{
+"cat": "software",
+"company": "Snap Zurich",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
 "title": "Principal Software Engineer, Ads Platform",
 "url": "https://careers.snap.com/job?id=H226PEM10",
 "workload": ""
@@ -3006,27 +3033,27 @@
 "status": "ok"
 },
 "curated:sonyaizurich": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:spectroplast": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:starrag": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:steinemanntechnology": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:stuberholz": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -3043,7 +3070,7 @@
 "status": "ok"
 },
 "curated:swissdrones": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "robotics",
@@ -3071,46 +3098,23 @@
 "status": "ok"
 },
 "curated:swisstopo": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:swisswoodsolutions": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:synopsysswitzerlandansys": {
-"checked": "2026-12-08T17:40+00:00",
-"jobs": [
-{
-"cat": "software",
-"company": "Synopsys Switzerland (Ansys)",
-"directory": true,
-"location": "",
-"posted": "",
-"source": "career page",
-"title": "Software Engineering, Senior Engineer Hillsboro, Oregon Category: Engineering Posted: 12/07/2026 Job ID: 19717",
-"url": "https://careers.synopsys.com/job/hillsboro/software-engineering-senior-engineer/44408/104129576704",
-"workload": ""
-}
-],
+"checked": "2026-12-09T18:46+00:00",
+"jobs": [],
 "status": "ok"
 },
 "curated:tecan": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
-{
-"cat": "robotics",
-"company": "Tecan",
-"directory": true,
-"location": "",
-"posted": "",
-"source": "career page",
-"title": "Head of Investors Relations",
-"url": "https://careers.tecan.com/job/M%C3%A4nnedorf-Head-of-Investors-Relations/1453849833/",
-"workload": ""
-},
 {
 "cat": "robotics",
 "company": "Tecan",
@@ -3120,17 +3124,6 @@
 "source": "career page",
 "title": "Head of IT Infrastructure Services",
 "url": "https://careers.tecan.com/job/M%C3%A4nnedorf-Head-of-IT-Infrastructure-Services/1459660833/",
-"workload": ""
-},
-{
-"cat": "robotics",
-"company": "Tecan",
-"directory": true,
-"location": "",
-"posted": "",
-"source": "career page",
-"title": "Production Engineer",
-"url": "https://careers.tecan.com/job/M%C3%A4nnedorf-Production-Engineer/1459360133/",
 "workload": ""
 },
 {
@@ -3151,6 +3144,17 @@
 "location": "",
 "posted": "",
 "source": "career page",
+"title": "Production Engineer",
+"url": "https://careers.tecan.com/job/M%C3%A4nnedorf-Production-Engineer/1459360133/",
+"workload": ""
+},
+{
+"cat": "robotics",
+"company": "Tecan",
+"directory": true,
+"location": "",
+"posted": "",
+"source": "career page",
 "title": "Manufacturing Engineer",
 "url": "https://careers.tecan.com/job/M%C3%A4nnedorf-Manufacturing-Engineer/1437075333/",
 "workload": ""
@@ -3159,17 +3163,17 @@
 "status": "ok"
 },
 "curated:tinamulabs": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:tschoppholzbau": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:uffer": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [
 {
 "cat": "timber",
@@ -3197,38 +3201,39 @@
 "status": "ok"
 },
 "curated:uniqfeed": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "detail": "HTTP Error 404: Not Found",
 "status": "failed"
 },
 "curated:unitedgrinding": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:vaulted": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:vyzn": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:wittymachines": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:woodtecfankhauser": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
 "jobs": [],
 "status": "ok"
 },
 "curated:zuehlke": {
-"checked": "2026-12-08T17:40+00:00",
+"checked": "2026-12-09T18:46+00:00",
+"detail": "HTTP Error 429: Too Many Requests",
 "jobs": [],
-"status": "ok"
+"status": "failed"
 }
 }
