@@ -2530,7 +2530,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 1
+"tries": 2
 },
 "last_seen": "2026-12-10"
 },
@@ -3737,6 +3737,19 @@
 "fit": 2,
 "skills": [
 "Python"
+],
+"tries": 1
+},
+"last_seen": "2026-12-10"
+},
+"https://jobs.lever.co/anybotics/b9d79106-1af6-4ab0-9658-7343c3e21072": {
+"first_seen": "2026-12-10",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
 ],
 "tries": 1
 },
