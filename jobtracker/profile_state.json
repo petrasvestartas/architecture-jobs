@@ -1192,6 +1192,19 @@
 },
 "last_seen": "2026-12-11"
 },
+"https://careers.snap.com/job?id=R0045213": {
+"first_seen": "2026-12-11",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-11"
+},
 "https://careers.snap.com/job?id=R0045907": {
 "first_seen": "2026-12-07",
 "fit": {
@@ -1674,6 +1687,20 @@
 "fit": 3,
 "skills": [
 "Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-11"
+},
+"https://careers.snap.com/job?id=R0047762": {
+"first_seen": "2026-12-11",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 2,
+"skills": [
+"open source / CI",
 "research"
 ],
 "tries": 1
@@ -8457,6 +8484,17 @@
 "timber"
 ],
 "tries": 3
+},
+"last_seen": "2026-12-11"
+},
+"https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektplanerin-generalunternehmung-80-100/": {
+"first_seen": "2026-12-11",
+"fit": {
+"de": false,
+"desc": false,
+"fit": 0,
+"skills": [],
+"tries": 1
 },
 "last_seen": "2026-12-11"
 },
