@@ -1707,6 +1707,62 @@
 },
 "last_seen": "2026-12-12"
 },
+"https://careers.snap.com/job?id=R0047764": {
+"first_seen": "2026-12-12",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 9,
+"skills": [
+"geometry",
+"C++",
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-12"
+},
+"https://careers.snap.com/job?id=R0047765": {
+"first_seen": "2026-12-12",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 4,
+"skills": [
+"C++",
+"simulation"
+],
+"tries": 1
+},
+"last_seen": "2026-12-12"
+},
+"https://careers.snap.com/job?id=R0047766": {
+"first_seen": "2026-12-12",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"C#",
+"graphics / GPU"
+],
+"tries": 1
+},
+"last_seen": "2026-12-12"
+},
+"https://careers.snap.com/job?id=R0047767": {
+"first_seen": "2026-12-12",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-12"
+},
 "https://careers.synopsys.com/job/bengaluru/sr-staff-applications-engineer-simulation-and-debug/44408/103988909072": {
 "first_seen": "2026-11-30",
 "fit": {
@@ -8434,7 +8490,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 2
+"tries": 3
 },
 "last_seen": "2026-12-12"
 },
