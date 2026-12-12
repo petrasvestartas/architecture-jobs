@@ -19170,13 +19170,18 @@
 },
 "CHE253945526": {
 "canton": "SO",
+"careers": "https://www.nussbaum.ch/de/offene-stellen.html",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1145134,
+"feed": null,
 "name": "Nussbaum Zimmerei - Schreinerei Rund ums Holz",
+"probed": "2026-12-12",
 "seat": "Obergerlafingen",
 "source": "zefix",
-"uid": "CHE253945526"
+"status": "ok",
+"uid": "CHE253945526",
+"website": "https://www.nussbaum.ch/"
 },
 "CHE254070801": {
 "canton": "GR",
@@ -19193,23 +19198,33 @@
 },
 "CHE254253661": {
 "canton": "BE",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1430869,
+"feed": null,
 "name": "ai-robotics.ch GmbH",
+"probed": "2026-12-12",
 "seat": "Urtenen-Schönbühl",
 "source": "zefix",
-"uid": "CHE254253661"
+"status": "no careers page",
+"uid": "CHE254253661",
+"website": "https://www.ai-robotics.ch/"
 },
 "CHE254375198": {
 "canton": "LU",
+"careers": "https://staho.ch/jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1543216,
+"feed": null,
 "name": "stadelmann HOLZBAU AG",
+"probed": "2026-12-12",
 "seat": "Aesch (LU)",
 "source": "zefix",
-"uid": "CHE254375198"
+"status": "ok",
+"uid": "CHE254375198",
+"website": "https://staho.ch/"
 },
 "CHE254536426": {
 "canton": "BL",
@@ -19229,11 +19244,13 @@
 "CHE254762833": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1532280,
 "name": "toneatti automation ag",
+"probed": "2026-12-12",
 "seat": "Bern",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE254762833"
 },
 "CHE255258069": {
@@ -19257,19 +19274,27 @@
 "check_purpose": false,
 "ehraid": 1286564,
 "name": "STRUB GEKO Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Winterthur",
 "source": "zefix",
-"uid": "CHE255331648"
+"status": "no website",
+"uid": "CHE255331648",
+"website": ""
 },
 "CHE255646000": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1206207,
+"feed": null,
 "name": "Mock Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Gossau (SG)",
 "source": "zefix",
-"uid": "CHE255646000"
+"status": "no careers page",
+"uid": "CHE255646000",
+"website": "https://www.mock-holzbau.ch/"
 },
 "CHE256066503": {
 "canton": "LU",
@@ -19277,9 +19302,12 @@
 "check_purpose": false,
 "ehraid": 1640662,
 "name": "Holzbaudesign Jost GmbH",
+"probed": "2026-12-12",
 "seat": "Beromünster",
 "source": "zefix",
-"uid": "CHE256066503"
+"status": "no website",
+"uid": "CHE256066503",
+"website": ""
 },
 "CHE256515464": {
 "canton": "ZH",
@@ -19287,9 +19315,12 @@
 "check_purpose": false,
 "ehraid": 1747056,
 "name": "TIMBER Raum & Bau GmbH",
+"probed": "2026-12-12",
 "seat": "Lindau",
 "source": "zefix",
-"uid": "CHE256515464"
+"status": "no website",
+"uid": "CHE256515464",
+"website": ""
 },
 "CHE257662151": {
 "canton": "SG",
@@ -19297,19 +19328,27 @@
 "check_purpose": false,
 "ehraid": 1004464,
 "name": "Mazenauer Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Berneck",
 "source": "zefix",
-"uid": "CHE257662151"
+"status": "no website",
+"uid": "CHE257662151",
+"website": ""
 },
 "CHE258027477": {
 "canton": "AG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1181412,
+"feed": null,
 "name": "Holzbau Täuscher",
+"probed": "2026-12-12",
 "seat": "Windisch",
 "source": "zefix",
-"uid": "CHE258027477"
+"status": "no careers page",
+"uid": "CHE258027477",
+"website": "https://holzbau-taeuscher.ch/"
 },
 "CHE258048083": {
 "canton": "SG",
@@ -19317,38 +19356,50 @@
 "check_purpose": false,
 "ehraid": 1048128,
 "name": "Andreas Rutz Holztechnik",
+"probed": "2026-12-12",
 "seat": "Andwil (SG)",
 "source": "zefix",
-"uid": "CHE258048083"
+"status": "no website",
+"uid": "CHE258048083",
+"website": ""
 },
 "CHE258077759": {
 "canton": "TI",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1052602,
 "name": "KP2 Automation Sagl",
+"probed": "2026-12-12",
 "seat": "Bissone",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE258077759"
 },
 "CHE258157625": {
 "canton": "BL",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1043677,
+"feed": null,
 "name": "NM Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Titterten",
 "source": "zefix",
-"uid": "CHE258157625"
+"status": "no careers page",
+"uid": "CHE258157625",
+"website": "https://www.nmholzbau.ch/"
 },
 "CHE258854291": {
 "canton": "BS",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1572492,
 "name": "Syspro Automation AG",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE258854291"
 },
 "CHE259296910": {
@@ -19367,21 +19418,25 @@
 "CHE259461652": {
 "canton": "ZG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1728185,
 "name": "Alpine Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Zug",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE259461652"
 },
 "CHE259503546": {
 "canton": "SO",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1673359,
 "name": "qp Automation AG",
+"probed": "2026-12-12",
 "seat": "Zuchwil",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE259503546"
 },
 "CHE259764466": {
@@ -19416,33 +19471,45 @@
 },
 "CHE260209740": {
 "canton": "VS",
+"careers": "https://www.mabeo.ch/jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1675556,
+"feed": null,
 "name": "Mabeo Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Naters",
 "source": "zefix",
-"uid": "CHE260209740"
+"status": "ok",
+"uid": "CHE260209740",
+"website": "https://www.mabeo.ch/"
 },
 "CHE260299884": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1378195,
 "name": "ADZ-Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Pfäffikon",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE260299884"
 },
 "CHE260342623": {
 "canton": "TG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1262348,
+"feed": null,
 "name": "TP Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Uesslingen-Buch",
 "source": "zefix",
-"uid": "CHE260342623"
+"status": "no careers page",
+"uid": "CHE260342623",
+"website": "https://www.tp-holzbau.ch/"
 },
 "CHE261142156": {
 "canton": "BE",
@@ -19463,19 +19530,27 @@
 "check_purpose": false,
 "ehraid": 1672025,
 "name": "Antik Zimmerei Wirth",
+"probed": "2026-12-12",
 "seat": "Mettauertal",
 "source": "zefix",
-"uid": "CHE261435552"
+"status": "no website",
+"uid": "CHE261435552",
+"website": ""
 },
 "CHE261478395": {
 "canton": "ZH",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1642753,
+"feed": null,
 "name": "Open Autonomy Advisors GmbH",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE261478395"
+"status": "no careers page",
+"uid": "CHE261478395",
+"website": "https://openautonomy.ch/"
 },
 "CHE261611317": {
 "canton": "BE",
@@ -19492,13 +19567,18 @@
 },
 "CHE261717329": {
 "canton": "BE",
+"careers": "https://www.hosner-holzbau.ch/ueber-uns/offene-stellen.html",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1056176,
+"feed": null,
 "name": "Hosner Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Heimenhausen",
 "source": "zefix",
-"uid": "CHE261717329"
+"status": "ok",
+"uid": "CHE261717329",
+"website": "https://www.hosner-holzbau.ch/"
 },
 "CHE261901695": {
 "canton": "LU",
@@ -19506,29 +19586,39 @@
 "check_purpose": false,
 "ehraid": 1662438,
 "name": "Kottmann & Rogger Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Hitzkirch",
 "source": "zefix",
-"uid": "CHE261901695"
+"status": "no website",
+"uid": "CHE261901695",
+"website": ""
 },
 "CHE262112198": {
 "canton": "LU",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1131943,
 "name": "BSR Automation Holding AG",
+"probed": "2026-12-12",
 "seat": "Ruswil",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE262112198"
 },
 "CHE262245505": {
 "canton": "TG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1268635,
+"feed": null,
 "name": "Huber Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Kreuzlingen",
 "source": "zefix",
-"uid": "CHE262245505"
+"status": "no careers page",
+"uid": "CHE262245505",
+"website": "https://www.huber-holzbau.ch/"
 },
 "CHE262579107": {
 "canton": "SG",
@@ -19562,23 +19652,33 @@
 },
 "CHE262969193": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1203388,
+"feed": null,
 "name": "Zimmerei Diethelm GmbH",
+"probed": "2026-12-12",
 "seat": "Meilen",
 "source": "zefix",
-"uid": "CHE262969193"
+"status": "no careers page",
+"uid": "CHE262969193",
+"website": "https://www.zimmerei-diethelm.ch/"
 },
 "CHE263050393": {
 "canton": "SO",
+"careers": "https://www.sfholzbau.ch/freie-stellen",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1023199,
+"feed": null,
 "name": "S & F Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Zuchwil",
 "source": "zefix",
-"uid": "CHE263050393"
+"status": "ok",
+"uid": "CHE263050393",
+"website": "https://www.sfholzbau.ch/"
 },
 "CHE263376191": {
 "canton": "BE",
@@ -19625,22 +19725,29 @@
 },
 "CHE264389641": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1392110,
+"feed": null,
 "name": "Heimat Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Jegenstorf",
 "source": "zefix",
-"uid": "CHE264389641"
+"status": "no careers page",
+"uid": "CHE264389641",
+"website": "https://www.heimatholzbau.ch/"
 },
 "CHE264446902": {
 "canton": "GL",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1616696,
 "name": "marti automation ag",
+"probed": "2026-12-12",
 "seat": "Glarus Süd",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE264446902"
 },
 "CHE265589102": {
@@ -19649,19 +19756,27 @@
 "check_purpose": false,
 "ehraid": 834171,
 "name": "KHG Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Uzwil",
 "source": "zefix",
-"uid": "CHE265589102"
+"status": "no website",
+"uid": "CHE265589102",
+"website": ""
 },
 "CHE266307648": {
 "canton": "GR",
+"careers": "https://www.markholzbau.ch/stellenbeschrieb.html",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1144941,
+"feed": null,
 "name": "Mark Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Scharans",
 "source": "zefix",
-"uid": "CHE266307648"
+"status": "ok",
+"uid": "CHE266307648",
+"website": "https://www.markholzbau.ch/"
 },
 "CHE267134304": {
 "canton": "SG",
@@ -19669,29 +19784,40 @@
 "check_purpose": false,
 "ehraid": 1718579,
 "name": "H. Zweifel Zimmerei GmbH",
+"probed": "2026-12-12",
 "seat": "Schänis",
 "source": "zefix",
-"uid": "CHE267134304"
+"status": "no website",
+"uid": "CHE267134304",
+"website": ""
 },
 "CHE267603291": {
 "canton": "TG",
+"careers": "https://www.zaugg-timber.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1599137,
+"feed": null,
 "name": "Zaugg Timber GmbH",
+"probed": "2026-12-12",
 "seat": "Bischofszell",
 "source": "zefix",
-"uid": "CHE267603291"
+"status": "ok",
+"uid": "CHE267603291",
+"website": "https://www.zaugg-timber.ch/"
 },
 "CHE267737218": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1755767,
 "name": "Avitrone L. Simon Drone Service und Inspektion",
+"probed": "2026-12-12",
 "seat": "Oberglatt",
 "source": "zefix",
-"uid": "CHE267737218"
+"status": "no website",
+"uid": "CHE267737218",
+"website": ""
 },
 "CHE267767082": {
 "canton": "LU",
@@ -19710,52 +19836,71 @@
 },
 "CHE268028194": {
 "canton": "LU",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1260013,
+"feed": null,
 "name": "M.M Holzbau und Montagen GmbH",
+"probed": "2026-12-12",
 "seat": "Rain",
 "source": "zefix",
-"uid": "CHE268028194"
+"status": "no careers page",
+"uid": "CHE268028194",
+"website": "https://www.holzbau-montagen.ch/"
 },
 "CHE268034533": {
 "canton": "BE",
+"careers": "https://www.zuercher-holzbau.ch/ausbildung-stellen/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1491183,
+"feed": null,
 "name": "Zürcher Holzbau Bern AG",
+"probed": "2026-12-12",
 "seat": "Bern",
 "source": "zefix",
-"uid": "CHE268034533"
+"status": "ok",
+"uid": "CHE268034533",
+"website": "https://www.zuercher-holzbau.ch/"
 },
 "CHE268813804": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1220025,
 "name": "TwinAutomation GmbH",
+"probed": "2026-12-12",
 "seat": "Langnau im Emmental",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE268813804"
 },
 "CHE269440781": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1024423,
+"feed": null,
 "name": "Waser Zimmerei AG",
+"probed": "2026-12-12",
 "seat": "Wädenswil",
 "source": "zefix",
-"uid": "CHE269440781"
+"status": "no careers page",
+"uid": "CHE269440781",
+"website": "https://waser-zimmerei.ch/"
 },
 "CHE270024685": {
 "canton": "GR",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1774743,
 "name": "Grischa Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Untervaz",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE270024685"
 },
 "CHE270053600": {
@@ -19764,9 +19909,12 @@
 "check_purpose": false,
 "ehraid": 1138051,
 "name": "Kipp Holzbau und Bedachungen GmbH",
+"probed": "2026-12-12",
 "seat": "Allschwil",
 "source": "zefix",
-"uid": "CHE270053600"
+"status": "no website",
+"uid": "CHE270053600",
+"website": ""
 },
 "CHE270435829": {
 "canton": "VS",
@@ -19774,18 +19922,23 @@
 "check_purpose": false,
 "ehraid": 1118937,
 "name": "Montani Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Salgesch",
 "source": "zefix",
-"uid": "CHE270435829"
+"status": "no website",
+"uid": "CHE270435829",
+"website": ""
 },
 "CHE270806788": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1239162,
 "name": "Thevatec Industrial Automation Thevathas",
+"probed": "2026-12-12",
 "seat": "Sumiswald",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE270806788"
 },
 "CHE271830766": {
@@ -19816,13 +19969,18 @@
 },
 "CHE272276803": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1418418,
+"feed": null,
 "name": "Wehrli Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Schwarzenburg",
 "source": "zefix",
-"uid": "CHE272276803"
+"status": "no careers page",
+"uid": "CHE272276803",
+"website": "https://www.holzbau-wehrli.ch/"
 },
 "CHE272897141": {
 "canton": "LU",
@@ -19841,32 +19999,41 @@
 },
 "CHE273345737": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1024698,
+"feed": null,
 "name": "Guggisberg Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Urtenen-Schönbühl",
 "source": "zefix",
-"uid": "CHE273345737"
+"status": "no careers page",
+"uid": "CHE273345737",
+"website": "https://www.guggisberg-holzbau.ch/"
 },
 "CHE273626627": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1458653,
 "name": "Sena Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Safenwil",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE273626627"
 },
 "CHE274047194": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1530014,
 "name": "asb-automation GmbH",
+"probed": "2026-12-12",
 "seat": "Zeiningen",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE274047194"
 },
 "CHE274662330": {
@@ -19875,18 +20042,23 @@
 "check_purpose": false,
 "ehraid": 1394717,
 "name": "Hengartner Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Widnau",
 "source": "zefix",
-"uid": "CHE274662330"
+"status": "no website",
+"uid": "CHE274662330",
+"website": ""
 },
 "CHE274937573": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1171438,
 "name": "AC Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Rheinfelden",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE274937573"
 },
 "CHE274969917": {
@@ -19895,9 +20067,12 @@
 "check_purpose": false,
 "ehraid": 1186491,
 "name": "Holzbau Sporbeck AG",
+"probed": "2026-12-12",
 "seat": "Büren an der Aare",
 "source": "zefix",
-"uid": "CHE274969917"
+"status": "no website",
+"uid": "CHE274969917",
+"website": ""
 },
 "CHE275041857": {
 "canton": "TG",
@@ -19905,9 +20080,12 @@
 "check_purpose": false,
 "ehraid": 1657877,
 "name": "L&S Zimmerei GmbH",
+"probed": "2026-12-12",
 "seat": "Arbon",
 "source": "zefix",
-"uid": "CHE275041857"
+"status": "no website",
+"uid": "CHE275041857",
+"website": ""
 },
 "CHE275343301": {
 "canton": "SG",
@@ -19915,19 +20093,27 @@
 "check_purpose": false,
 "ehraid": 1741814,
 "name": "M-Robot Suisse GmbH",
+"probed": "2026-12-12",
 "seat": "Gossau (SG)",
 "source": "zefix",
-"uid": "CHE275343301"
+"status": "no website",
+"uid": "CHE275343301",
+"website": ""
 },
 "CHE275839039": {
 "canton": "TG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1769898,
+"feed": null,
 "name": "Holzbau Aachtal GmbH",
+"probed": "2026-12-12",
 "seat": "Erlen",
 "source": "zefix",
-"uid": "CHE275839039"
+"status": "no careers page",
+"uid": "CHE275839039",
+"website": "https://www.holzbauaachtal.ch/"
 },
 "CHE275930852": {
 "canton": "AG",
@@ -19959,23 +20145,33 @@
 },
 "CHE276144715": {
 "canton": "NW",
+"careers": "https://waserholzbau.ch/deine-expert/-innen-aus-oberrickenbach/jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1008788,
+"feed": null,
 "name": "Waser Holzbau Planung GmbH",
+"probed": "2026-12-12",
 "seat": "Wolfenschiessen",
 "source": "zefix",
-"uid": "CHE276144715"
+"status": "ok",
+"uid": "CHE276144715",
+"website": "https://waserholzbau.ch/"
 },
 "CHE276310534": {
 "canton": "BE",
+"careers": "https://www.roethlisberger-zimmerei.ch/firma/offene-stellen.html",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1592866,
+"feed": null,
 "name": "Röthlisberger Zimmerei AG",
+"probed": "2026-12-12",
 "seat": "Bowil",
 "source": "zefix",
-"uid": "CHE276310534"
+"status": "ok",
+"uid": "CHE276310534",
+"website": "https://www.roethlisberger-zimmerei.ch/"
 },
 "CHE276347649": {
 "canton": "GR",
@@ -19998,99 +20194,144 @@
 "check_purpose": false,
 "ehraid": 1350958,
 "name": "PSR Robotics Holding II AG",
+"probed": "2026-12-12",
 "seat": "Burgdorf",
 "source": "zefix",
-"uid": "CHE276737341"
+"status": "no website",
+"uid": "CHE276737341",
+"website": ""
 },
 "CHE277216079": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1425115,
+"feed": null,
 "name": "Weiss Holzbau",
+"probed": "2026-12-12",
 "seat": "Riggisberg",
 "source": "zefix",
-"uid": "CHE277216079"
+"status": "no careers page",
+"uid": "CHE277216079",
+"website": "https://weiss-holzbau.ch/"
 },
 "CHE278157723": {
 "canton": "AG",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1660812,
+"feed": null,
 "name": "Urech RobotX AG",
+"probed": "2026-12-12",
 "seat": "Dintikon",
 "source": "zefix",
-"uid": "CHE278157723"
+"status": "no careers page",
+"uid": "CHE278157723",
+"website": "https://www.urech-robotx.ch/"
 },
 "CHE278240867": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1038250,
+"feed": null,
 "name": "Schertenleib Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Wynigen",
 "source": "zefix",
-"uid": "CHE278240867"
+"status": "no careers page",
+"uid": "CHE278240867",
+"website": "https://www.schertenleib-holzbau.ch/"
 },
 "CHE279576904": {
 "canton": "ZH",
+"careers": "https://exclaimrobotics.com/careers/",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1754510,
+"feed": [
+"ashby",
+"exclaim"
+],
 "name": "Exclaim Robotics GmbH",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE279576904"
+"status": "ok",
+"uid": "CHE279576904",
+"website": "https://exclaimrobotics.com/"
 },
 "CHE279621611": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1743355,
 "name": "Stellar Automation Senn",
+"probed": "2026-12-12",
 "seat": "Dübendorf",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE279621611"
 },
 "CHE280549127": {
 "canton": "ZH",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1286021,
+"feed": null,
 "name": "Fusion.Robot GmbH",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE280549127"
+"status": "no careers page",
+"uid": "CHE280549127",
+"website": "https://fusion-robot.ch/"
 },
 "CHE281024241": {
 "canton": "BE",
+"careers": "https://holzbau-haldimann.ch/jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1697165,
+"feed": null,
 "name": "holzbau HALDIMANN GmbH",
+"probed": "2026-12-12",
 "seat": "Horrenbach-Buchen",
 "source": "zefix",
-"uid": "CHE281024241"
+"status": "ok",
+"uid": "CHE281024241",
+"website": "https://holzbau-haldimann.ch/"
 },
 "CHE281233419": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1501441,
 "name": "So Kheng Pin Automation System Solution",
+"probed": "2026-12-12",
 "seat": "Oberentfelden",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE281233419"
 },
 "CHE281612308": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1668939,
+"feed": null,
 "name": "Romero Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Zell (ZH)",
 "source": "zefix",
-"uid": "CHE281612308"
+"status": "no careers page",
+"uid": "CHE281612308",
+"website": "https://www.romeroholzbau.ch/"
 },
 "CHE281700792": {
 "canton": "SG",
@@ -20122,13 +20363,18 @@
 },
 "CHE282602761": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1270547,
+"feed": null,
 "name": "Heusser Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Hinwil",
 "source": "zefix",
-"uid": "CHE282602761"
+"status": "no careers page",
+"uid": "CHE282602761",
+"website": "https://www.heusser-holzbau.ch/"
 },
 "CHE282641933": {
 "canton": "NW",
@@ -20149,29 +20395,42 @@
 "check_purpose": false,
 "ehraid": 1183545,
 "name": "Zimmerei - Innenausbau und Montagen Martin Tschirky",
+"probed": "2026-12-12",
 "seat": "Schiers",
 "source": "zefix",
-"uid": "CHE282654947"
+"status": "no website",
+"uid": "CHE282654947",
+"website": ""
 },
 "CHE282939485": {
 "canton": "AG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1648437,
+"feed": null,
 "name": "Holzbau Ott GmbH",
+"probed": "2026-12-12",
 "seat": "Bünzen",
 "source": "zefix",
-"uid": "CHE282939485"
+"status": "no careers page",
+"uid": "CHE282939485",
+"website": "https://www.holzbau-ott.ch/"
 },
 "CHE283007058": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1528604,
+"feed": null,
 "name": "Zimmerei Wymann GmbH",
+"probed": "2026-12-12",
 "seat": "Burgdorf",
 "source": "zefix",
-"uid": "CHE283007058"
+"status": "no careers page",
+"uid": "CHE283007058",
+"website": "https://www.zimmerei-wymann.ch/"
 },
 "CHE283054744": {
 "canton": "GR",
@@ -20179,9 +20438,12 @@
 "check_purpose": false,
 "ehraid": 1241489,
 "name": "Rupf - Calanda Holzbau + Montagen",
+"probed": "2026-12-12",
 "seat": "Schiers",
 "source": "zefix",
-"uid": "CHE283054744"
+"status": "no website",
+"uid": "CHE283054744",
+"website": ""
 },
 "CHE283170600": {
 "canton": "ZH",
@@ -20189,29 +20451,42 @@
 "check_purpose": false,
 "ehraid": 1417165,
 "name": "Scheppler Holzbau",
+"probed": "2026-12-12",
 "seat": "Dürnten",
 "source": "zefix",
-"uid": "CHE283170600"
+"status": "no website",
+"uid": "CHE283170600",
+"website": ""
 },
 "CHE283483507": {
 "canton": "ZH",
+"careers": "https://zueriholzbau.ch/karriere/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1191858,
+"feed": null,
 "name": "Züri Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Regensdorf",
 "source": "zefix",
-"uid": "CHE283483507"
+"status": "ok",
+"uid": "CHE283483507",
+"website": "https://zueriholzbau.ch/"
 },
 "CHE283660927": {
 "canton": "AG",
+"careers": "https://www.voegeli-holzbau.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1206363,
+"feed": null,
 "name": "Vögeli Holzbau AG Mellingen",
+"probed": "2026-12-12",
 "seat": "Mellingen",
 "source": "zefix",
-"uid": "CHE283660927"
+"status": "ok",
+"uid": "CHE283660927",
+"website": "https://www.voegeli-holzbau.ch/"
 },
 "CHE283673700": {
 "canton": "ZH",
@@ -20219,19 +20494,27 @@
 "check_purpose": false,
 "ehraid": 1599412,
 "name": "Kappeler Stein- & Holzbau",
+"probed": "2026-12-12",
 "seat": "Meilen",
 "source": "zefix",
-"uid": "CHE283673700"
+"status": "no website",
+"uid": "CHE283673700",
+"website": ""
 },
 "CHE283762031": {
 "canton": "BS",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1742589,
+"feed": null,
 "name": "Holzbau & Zimmerei Knörndel AG",
+"probed": "2026-12-12",
 "seat": "Riehen",
 "source": "zefix",
-"uid": "CHE283762031"
+"status": "no careers page",
+"uid": "CHE283762031",
+"website": "https://www.knoerndel.ch/"
 },
 "CHE283836020": {
 "canton": "SG",
@@ -20239,19 +20522,25 @@
 "check_purpose": false,
 "ehraid": 1722423,
 "name": "Timberworks AG",
+"probed": "2026-12-12",
 "seat": "Gossau (SG)",
 "source": "zefix",
-"uid": "CHE283836020"
+"status": "no website",
+"uid": "CHE283836020",
+"website": ""
 },
 "CHE284032923": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1767246,
 "name": "Drone Tech Feldmann",
+"probed": "2026-12-12",
 "seat": "Full-Reuenthal",
 "source": "zefix",
-"uid": "CHE284032923"
+"status": "no website",
+"uid": "CHE284032923",
+"website": ""
 },
 "CHE284174641": {
 "canton": "BE",
@@ -20259,18 +20548,23 @@
 "check_purpose": false,
 "ehraid": 1180729,
 "name": "Hauswirth Zimmerei AG",
+"probed": "2026-12-12",
 "seat": "Gsteig",
 "source": "zefix",
-"uid": "CHE284174641"
+"status": "no website",
+"uid": "CHE284174641",
+"website": ""
 },
 "CHE284207097": {
 "canton": "SO",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1643706,
 "name": "STRUB, Elektro & Automation AG",
+"probed": "2026-12-12",
 "seat": "Bettlach",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE284207097"
 },
 "CHE284786241": {
@@ -20279,9 +20573,12 @@
 "check_purpose": false,
 "ehraid": 1732248,
 "name": "melian kompetenz holz&bau GmbH",
+"probed": "2026-12-12",
 "seat": "Oberhof",
 "source": "zefix",
-"uid": "CHE284786241"
+"status": "no website",
+"uid": "CHE284786241",
+"website": ""
 },
 "CHE285868108": {
 "canton": "SG",
@@ -20289,19 +20586,27 @@
 "check_purpose": false,
 "ehraid": 1729394,
 "name": "Harzenmoos Holzbau Sonderegger",
+"probed": "2026-12-12",
 "seat": "Neckertal",
 "source": "zefix",
-"uid": "CHE285868108"
+"status": "no website",
+"uid": "CHE285868108",
+"website": ""
 },
 "CHE285894488": {
 "canton": "SO",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1742620,
+"feed": null,
 "name": "XL-Drone GmbH",
+"probed": "2026-12-12",
 "seat": "Kriegstetten",
 "source": "zefix",
-"uid": "CHE285894488"
+"status": "no careers page",
+"uid": "CHE285894488",
+"website": "https://www.xl-drone.ch/"
 },
 "CHE286069297": {
 "canton": "SG",
@@ -20309,29 +20614,42 @@
 "check_purpose": false,
 "ehraid": 1639266,
 "name": "Othmar Heeb Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Altstätten",
 "source": "zefix",
-"uid": "CHE286069297"
+"status": "no website",
+"uid": "CHE286069297",
+"website": ""
 },
 "CHE286186767": {
 "canton": "NW",
+"careers": "https://www.kayser-holzbau.ch/stellen/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1377504,
+"feed": null,
 "name": "Kayser Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Oberdorf (NW)",
 "source": "zefix",
-"uid": "CHE286186767"
+"status": "ok",
+"uid": "CHE286186767",
+"website": "https://www.kayser-holzbau.ch/"
 },
 "CHE286309797": {
 "canton": "SO",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1668300,
+"feed": null,
 "name": "Holzbau Stegmüller GmbH",
+"probed": "2026-12-12",
 "seat": "Erschwil",
 "source": "zefix",
-"uid": "CHE286309797"
+"status": "no careers page",
+"uid": "CHE286309797",
+"website": "https://www.holzbau-stegmueller.ch/"
 },
 "CHE286473184": {
 "canton": "BE",
@@ -20339,9 +20657,12 @@
 "check_purpose": false,
 "ehraid": 1464000,
 "name": "RINDLISBACHER HOLZBAU",
+"probed": "2026-12-12",
 "seat": "Frauenkappelen",
 "source": "zefix",
-"uid": "CHE286473184"
+"status": "no website",
+"uid": "CHE286473184",
+"website": ""
 },
 "CHE286618287": {
 "canton": "ZH",
@@ -20362,9 +20683,12 @@
 "check_purpose": false,
 "ehraid": 1521732,
 "name": "WITTWER Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Eggiwil",
 "source": "zefix",
-"uid": "CHE286844530"
+"status": "no website",
+"uid": "CHE286844530",
+"website": ""
 },
 "CHE286932915": {
 "canton": "BE",
@@ -20381,63 +20705,90 @@
 },
 "CHE287036432": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1421502,
+"feed": null,
 "name": "Reutlinger Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Langnau im Emmental",
 "source": "zefix",
-"uid": "CHE287036432"
+"status": "no careers page",
+"uid": "CHE287036432",
+"website": "https://reutlinger-holzbau.ch/"
 },
 "CHE287423473": {
 "canton": "BE",
+"careers": "https://holzbau-affolter.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1494302,
+"feed": null,
 "name": "Holzbau Affolter GmbH",
+"probed": "2026-12-12",
 "seat": "Hagneck",
 "source": "zefix",
-"uid": "CHE287423473"
+"status": "ok",
+"uid": "CHE287423473",
+"website": "https://holzbau-affolter.ch/"
 },
 "CHE287618597": {
 "canton": "LU",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1204278,
+"feed": null,
 "name": "Kleeb Zimmerei GmbH",
+"probed": "2026-12-12",
 "seat": "Schötz",
 "source": "zefix",
-"uid": "CHE287618597"
+"status": "no careers page",
+"uid": "CHE287618597",
+"website": "https://www.kleebzimmerei.ch/"
 },
 "CHE287856837": {
 "canton": "TG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1314059,
 "name": "Wagner Automation for Life Sciences Industries GmbH",
+"probed": "2026-12-12",
 "seat": "Kreuzlingen",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE287856837"
 },
 "CHE288478927": {
 "canton": "BS",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1574539,
+"feed": null,
 "name": "Fables for Robots GmbH",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
-"uid": "CHE288478927"
+"status": "no careers page",
+"uid": "CHE288478927",
+"website": "https://www.fables-for-robots.ch/"
 },
 "CHE288562255": {
 "canton": "ZH",
+"careers": "https://www.timbatec.com/chde/karriere/offene-stellen/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 841885,
+"feed": null,
 "name": "Timbatec Holzbauingenieure (Schweiz) AG",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE288562255"
+"status": "ok",
+"uid": "CHE288562255",
+"website": "https://www.timbatec.com/"
 },
 "CHE288904835": {
 "canton": "ZH",
@@ -20445,38 +20796,50 @@
 "check_purpose": false,
 "ehraid": 1758621,
 "name": "Baseline Robotics AG",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE288904835"
+"status": "no website",
+"uid": "CHE288904835",
+"website": ""
 },
 "CHE289355262": {
 "canton": "TI",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1667934,
 "name": "Vision Automation SA",
+"probed": "2026-12-12",
 "seat": "Lugano",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE289355262"
 },
 "CHE289953078": {
 "canton": "ZH",
+"careers": "https://www.schwendimannholzbau.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1724783,
+"feed": null,
 "name": "Schwendimann Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Stammheim",
 "source": "zefix",
-"uid": "CHE289953078"
+"status": "ok",
+"uid": "CHE289953078",
+"website": "https://www.schwendimannholzbau.ch/"
 },
 "CHE290353063": {
 "canton": "AI",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1262814,
 "name": "Sonderegger Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Oberegg",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE290353063"
 },
 "CHE290511787": {
@@ -20513,49 +20876,67 @@
 "check_purpose": false,
 "ehraid": 1483428,
 "name": "Müller Holzbau Wengen GmbH",
+"probed": "2026-12-12",
 "seat": "Lauterbrunnen",
 "source": "zefix",
-"uid": "CHE291976545"
+"status": "no website",
+"uid": "CHE291976545",
+"website": ""
 },
 "CHE293414689": {
 "canton": "TI",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1426111,
 "name": "Associazione Swiss Drone Competence Center",
+"probed": "2026-12-12",
 "seat": "Riviera",
 "source": "zefix",
-"uid": "CHE293414689"
+"status": "no website",
+"uid": "CHE293414689",
+"website": ""
 },
 "CHE293731279": {
 "canton": "TI",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1138128,
 "name": "ATF Automation Technic Firm Sagl",
+"probed": "2026-12-12",
 "seat": "Balerna",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE293731279"
 },
 "CHE293760944": {
 "canton": "ZH",
+"careers": "https://www.locher-kurt.ch/Jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1531350,
+"feed": null,
 "name": "Locher Kurt GmbH Bedachungen / Holzbau",
+"probed": "2026-12-12",
 "seat": "Wädenswil",
 "source": "zefix",
-"uid": "CHE293760944"
+"status": "ok",
+"uid": "CHE293760944",
+"website": "https://www.locher-kurt.ch/"
 },
 "CHE294022406": {
 "canton": "BE",
+"careers": "https://www.natura-holzbau.ch/karriere",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1433796,
+"feed": null,
 "name": "Natura-Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Ringgenberg (BE)",
 "source": "zefix",
-"uid": "CHE294022406"
+"status": "ok",
+"uid": "CHE294022406",
+"website": "https://www.natura-holzbau.ch/"
 },
 "CHE294214963": {
 "canton": "ZH",
@@ -20576,9 +20957,12 @@
 "check_purpose": false,
 "ehraid": 1268415,
 "name": "Holzbau Pollinger AG",
+"probed": "2026-12-12",
 "seat": "St. Niklaus",
 "source": "zefix",
-"uid": "CHE294372993"
+"status": "no website",
+"uid": "CHE294372993",
+"website": ""
 },
 "CHE295196960": {
 "canton": "TG",
@@ -20586,39 +20970,54 @@
 "check_purpose": false,
 "ehraid": 1733937,
 "name": "von Niederhäusern Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Roggwil (TG)",
 "source": "zefix",
-"uid": "CHE295196960"
+"status": "no website",
+"uid": "CHE295196960",
+"website": ""
 },
 "CHE295277038": {
 "canton": "SZ",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1445328,
+"feed": null,
 "name": "Ziegler Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Galgenen",
 "source": "zefix",
-"uid": "CHE295277038"
+"status": "no careers page",
+"uid": "CHE295277038",
+"website": "https://www.ziegler-holzbau.ch/"
 },
 "CHE295496971": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1600434,
 "name": "Haflinger Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Winterthur",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE295496971"
 },
 "CHE295821858": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1668292,
+"feed": null,
 "name": "Holzbau Linth AG",
+"probed": "2026-12-12",
 "seat": "Gommiswald",
 "source": "zefix",
-"uid": "CHE295821858"
+"status": "no careers page",
+"uid": "CHE295821858",
+"website": "https://holzbau-linth.ch/"
 },
 "CHE296017445": {
 "canton": "AR",
@@ -20626,49 +21025,67 @@
 "check_purpose": false,
 "ehraid": 1484862,
 "name": "Rechsteiner Holzbauarbeiten GmbH",
+"probed": "2026-12-12",
 "seat": "Herisau",
 "source": "zefix",
-"uid": "CHE296017445"
+"status": "no website",
+"uid": "CHE296017445",
+"website": ""
 },
 "CHE296270062": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1653305,
 "name": "SEBE AUTOMATION GMBH",
+"probed": "2026-12-12",
 "seat": "Hinwil",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE296270062"
 },
 "CHE296566568": {
 "canton": "SO",
+"careers": "https://www.ryf-holzbau.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1431849,
+"feed": null,
 "name": "Ryf Holzbau Bedachungen AG",
+"probed": "2026-12-12",
 "seat": "Oensingen",
 "source": "zefix",
-"uid": "CHE296566568"
+"status": "ok",
+"uid": "CHE296566568",
+"website": "https://www.ryf-holzbau.ch/"
 },
 "CHE296620251": {
 "canton": "BL",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1441692,
+"feed": null,
 "name": "Gabel Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Biel-Benken",
 "source": "zefix",
-"uid": "CHE296620251"
+"status": "no careers page",
+"uid": "CHE296620251",
+"website": "https://www.gabel-holzbau.ch/"
 },
 "CHE296632165": {
 "canton": "SO",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1733532,
 "name": "Greif Drohnen AG",
+"probed": "2026-12-12",
 "seat": "Deitingen",
 "source": "zefix",
-"uid": "CHE296632165"
+"status": "no website",
+"uid": "CHE296632165",
+"website": ""
 },
 "CHE296814074": {
 "canton": "ZH",
@@ -20676,69 +21093,99 @@
 "check_purpose": false,
 "ehraid": 1707112,
 "name": "Bubble Robotics GmbH",
+"probed": "2026-12-12",
 "seat": "Horgen",
 "source": "zefix",
-"uid": "CHE296814074"
+"status": "no website",
+"uid": "CHE296814074",
+"website": ""
 },
 "CHE297266821": {
 "canton": "LU",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1469472,
+"feed": null,
 "name": "Holzbau Schachen AG",
+"probed": "2026-12-12",
 "seat": "Werthenstein",
 "source": "zefix",
-"uid": "CHE297266821"
+"status": "no careers page",
+"uid": "CHE297266821",
+"website": "https://holzbauschachen.ch/"
 },
 "CHE297418522": {
 "canton": "TG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1463441,
+"feed": null,
 "name": "Niffeler Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Schönholzerswilen",
 "source": "zefix",
-"uid": "CHE297418522"
+"status": "no careers page",
+"uid": "CHE297418522",
+"website": "https://www.niffeler-holzbau.ch/"
 },
 "CHE297450000": {
 "canton": "AG",
+"careers": "https://www.huerbinag.ch/de/stellen/index.php",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1567641,
+"feed": null,
 "name": "Holzbau Hürbin AG",
+"probed": "2026-12-12",
 "seat": "Rheinfelden",
 "source": "zefix",
-"uid": "CHE297450000"
+"status": "ok",
+"uid": "CHE297450000",
+"website": "https://www.huerbinag.ch/"
 },
 "CHE297821473": {
 "canton": "AI",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1719657,
 "name": "Rechsteiner Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Appenzell",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE297821473"
 },
 "CHE298065159": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1676506,
+"feed": null,
 "name": "Wandfluh Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Kandergrund",
 "source": "zefix",
-"uid": "CHE298065159"
+"status": "no careers page",
+"uid": "CHE298065159",
+"website": "https://www.wandfluh-holzbau.ch/"
 },
 "CHE298095746": {
 "canton": "TG",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1699274,
+"feed": null,
 "name": "Dronesolutions Schweiz GmbH",
+"probed": "2026-12-12",
 "seat": "Horn",
 "source": "zefix",
-"uid": "CHE298095746"
+"status": "no careers page",
+"uid": "CHE298095746",
+"website": "https://dronesolutions.ch/"
 },
 "CHE298132838": {
 "canton": "BE",
@@ -20746,9 +21193,12 @@
 "check_purpose": false,
 "ehraid": 1112367,
 "name": "Steffen Schreinerei-Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Sumiswald",
 "source": "zefix",
-"uid": "CHE298132838"
+"status": "no website",
+"uid": "CHE298132838",
+"website": ""
 },
 "CHE298888540": {
 "canton": "BE",
@@ -20756,9 +21206,12 @@
 "check_purpose": false,
 "ehraid": 1188080,
 "name": "Häni Holzbau",
+"probed": "2026-12-12",
 "seat": "Kriechenwil",
 "source": "zefix",
-"uid": "CHE298888540"
+"status": "no website",
+"uid": "CHE298888540",
+"website": ""
 },
 "CHE298974872": {
 "canton": "BE",
@@ -20766,9 +21219,12 @@
 "check_purpose": false,
 "ehraid": 1668071,
 "name": "Habegger Holzbau",
+"probed": "2026-12-12",
 "seat": "Zielebach",
 "source": "zefix",
-"uid": "CHE298974872"
+"status": "no website",
+"uid": "CHE298974872",
+"website": ""
 },
 "CHE299319641": {
 "canton": "TG",
@@ -20776,28 +21232,38 @@
 "check_purpose": false,
 "ehraid": 1716744,
 "name": "P. Keller Holzbauarbeiten GmbH",
+"probed": "2026-12-12",
 "seat": "Roggwil (TG)",
 "source": "zefix",
-"uid": "CHE299319641"
+"status": "no website",
+"uid": "CHE299319641",
+"website": ""
 },
 "CHE299416586": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1689650,
+"feed": null,
 "name": "Meier Holzbau",
+"probed": "2026-12-12",
 "seat": "Uetendorf",
 "source": "zefix",
-"uid": "CHE299416586"
+"status": "no careers page",
+"uid": "CHE299416586",
+"website": "https://www.meierbau.ch/"
 },
 "CHE299808704": {
 "canton": "AR",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1439683,
 "name": "VAR3 Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Wolfhalden",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE299808704"
 },
 "CHE299951069": {
@@ -20817,33 +21283,48 @@
 },
 "CHE301503618": {
 "canton": "ZH",
+"careers": "https://www.houseofdrones.ch/jobs",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1596459,
+"feed": null,
 "name": "House of Drones AG",
+"probed": "2026-12-12",
 "seat": "Oberengstringen",
 "source": "zefix",
-"uid": "CHE301503618"
+"status": "ok",
+"uid": "CHE301503618",
+"website": "https://www.houseofdrones.ch/"
 },
 "CHE301602918": {
 "canton": "BS",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1192845,
+"feed": null,
 "name": "Susanne Timbers",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
-"uid": "CHE301602918"
+"status": "no careers page",
+"uid": "CHE301602918",
+"website": "https://www.susannetimbers.ch/"
 },
 "CHE301825393": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1524472,
+"feed": null,
 "name": "Holzbau Ostschweiz GmbH",
+"probed": "2026-12-12",
 "seat": "Wildhaus-Alt St. Johann",
 "source": "zefix",
-"uid": "CHE301825393"
+"status": "no careers page",
+"uid": "CHE301825393",
+"website": "https://holzbau-ostschweiz.ch/"
 },
 "CHE301832714": {
 "canton": "SG",
@@ -20851,29 +21332,42 @@
 "check_purpose": false,
 "ehraid": 1309731,
 "name": "ROWI Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Flums",
 "source": "zefix",
-"uid": "CHE301832714"
+"status": "no website",
+"uid": "CHE301832714",
+"website": ""
 },
 "CHE302313291": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1150010,
+"feed": null,
 "name": "Wagner Saunabau Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Neckertal",
 "source": "zefix",
-"uid": "CHE302313291"
+"status": "no careers page",
+"uid": "CHE302313291",
+"website": "https://www.wagner-saunabau.ch/"
 },
 "CHE302487258": {
 "canton": "BE",
+"careers": "https://www.holzbau-fabio.ch/stellen",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1367506,
+"feed": null,
 "name": "Holzbau Fabio GmbH",
+"probed": "2026-12-12",
 "seat": "Walkringen",
 "source": "zefix",
-"uid": "CHE302487258"
+"status": "ok",
+"uid": "CHE302487258",
+"website": "https://www.holzbau-fabio.ch/"
 },
 "CHE302801981": {
 "canton": "LU",
@@ -20881,9 +21375,12 @@
 "check_purpose": false,
 "ehraid": 1308981,
 "name": "Getzmann-Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Dagmersellen",
 "source": "zefix",
-"uid": "CHE302801981"
+"status": "no website",
+"uid": "CHE302801981",
+"website": ""
 },
 "CHE304403396": {
 "canton": "AR",
@@ -20891,19 +21388,27 @@
 "check_purpose": false,
 "ehraid": 1368542,
 "name": "HOLZBAU GmbH STEPHAN GRAF",
+"probed": "2026-12-12",
 "seat": "Speicher",
 "source": "zefix",
-"uid": "CHE304403396"
+"status": "no website",
+"uid": "CHE304403396",
+"website": ""
 },
 "CHE304476975": {
 "canton": "AG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1603276,
+"feed": null,
 "name": "Fricktal Zimmerei GmbH",
+"probed": "2026-12-12",
 "seat": "Obermumpf",
 "source": "zefix",
-"uid": "CHE304476975"
+"status": "no careers page",
+"uid": "CHE304476975",
+"website": "https://www.fricktalzimmerei.ch/"
 },
 "CHE305539035": {
 "canton": "SG",
@@ -20911,19 +21416,27 @@
 "check_purpose": false,
 "ehraid": 1279031,
 "name": "Giger Marcel Holzbau",
+"probed": "2026-12-12",
 "seat": "Walenstadt",
 "source": "zefix",
-"uid": "CHE305539035"
+"status": "no website",
+"uid": "CHE305539035",
+"website": ""
 },
 "CHE305565050": {
 "canton": "ZG",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1557021,
+"feed": null,
 "name": "green Robotics Schweiz AG",
+"probed": "2026-12-12",
 "seat": "Steinhausen",
 "source": "zefix",
-"uid": "CHE305565050"
+"status": "no careers page",
+"uid": "CHE305565050",
+"website": "https://www.greenrobotics.ch/"
 },
 "CHE305995686": {
 "canton": "ZH",
@@ -20931,19 +21444,27 @@
 "check_purpose": false,
 "ehraid": 1454083,
 "name": "Zimmerei Werner Keller GmbH",
+"probed": "2026-12-12",
 "seat": "Marthalen",
 "source": "zefix",
-"uid": "CHE305995686"
+"status": "no website",
+"uid": "CHE305995686",
+"website": ""
 },
 "CHE306081754": {
 "canton": "LU",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1143061,
+"feed": null,
 "name": "Wicki Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Escholzmatt-Marbach",
 "source": "zefix",
-"uid": "CHE306081754"
+"status": "no careers page",
+"uid": "CHE306081754",
+"website": "https://www.wicki-holzbau.ch/"
 },
 "CHE306466580": {
 "canton": "ZH",
@@ -20951,9 +21472,12 @@
 "check_purpose": false,
 "ehraid": 1432548,
 "name": "Schreinerei Zimmerei Zabransky",
+"probed": "2026-12-12",
 "seat": "Rüschlikon",
 "source": "zefix",
-"uid": "CHE306466580"
+"status": "no website",
+"uid": "CHE306466580",
+"website": ""
 },
 "CHE306962293": {
 "canton": "ZH",
@@ -20961,39 +21485,54 @@
 "check_purpose": false,
 "ehraid": 1606569,
 "name": "Swiss Timber Engineers Association of Construction",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE306962293"
+"status": "no website",
+"uid": "CHE306962293",
+"website": ""
 },
 "CHE307127910": {
 "canton": "TG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1163618,
 "name": "h-automation GmbH",
+"probed": "2026-12-12",
 "seat": "Egnach",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE307127910"
 },
 "CHE307324505": {
 "canton": "BL",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1653820,
+"feed": null,
 "name": "Timbercut Forsttechnik GmbH",
+"probed": "2026-12-12",
 "seat": "Reigoldswil",
 "source": "zefix",
-"uid": "CHE307324505"
+"status": "no careers page",
+"uid": "CHE307324505",
+"website": "https://www.timbercut.ch/"
 },
 "CHE307387440": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1541933,
+"feed": null,
 "name": "Meier Holzbau AG, Dreien",
+"probed": "2026-12-12",
 "seat": "Mosnang",
 "source": "zefix",
-"uid": "CHE307387440"
+"status": "no careers page",
+"uid": "CHE307387440",
+"website": "https://meierholzbau.ch/"
 },
 "CHE307419821": {
 "canton": "GR",
@@ -21028,22 +21567,29 @@
 "CHE307630008": {
 "canton": "TI",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1614334,
 "name": "K&V Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Lugano",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE307630008"
 },
 "CHE307788342": {
 "canton": "BS",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1722053,
+"feed": null,
 "name": "Kiefer Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
-"uid": "CHE307788342"
+"status": "no careers page",
+"uid": "CHE307788342",
+"website": "https://www.kiefer-holzbau.ch/"
 },
 "CHE307791539": {
 "canton": "LU",
@@ -21051,9 +21597,12 @@
 "check_purpose": false,
 "ehraid": 1348390,
 "name": "Werder Holzbauplanung GmbH",
+"probed": "2026-12-12",
 "seat": "Udligenswil",
 "source": "zefix",
-"uid": "CHE307791539"
+"status": "no website",
+"uid": "CHE307791539",
+"website": ""
 },
 "CHE308276435": {
 "canton": "ZH",
@@ -21061,29 +21610,42 @@
 "check_purpose": false,
 "ehraid": 1680896,
 "name": "Loki Robotics GmbH",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE308276435"
+"status": "no website",
+"uid": "CHE308276435",
+"website": ""
 },
 "CHE309108361": {
 "canton": "VS",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1674802,
+"feed": null,
 "name": "Mountain Timber Imboden",
+"probed": "2026-12-12",
 "seat": "St. Niklaus",
 "source": "zefix",
-"uid": "CHE309108361"
+"status": "no careers page",
+"uid": "CHE309108361",
+"website": "https://www.mountain-timber.ch/"
 },
 "CHE309395491": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1185223,
+"feed": null,
 "name": "Holzbautechnik AG innovative holzbauten",
+"probed": "2026-12-12",
 "seat": "Goldach",
 "source": "zefix",
-"uid": "CHE309395491"
+"status": "no careers page",
+"uid": "CHE309395491",
+"website": "https://www.holzbautechnik-ag.ch/"
 },
 "CHE309436836": {
 "canton": "BS",
@@ -21091,9 +21653,12 @@
 "check_purpose": false,
 "ehraid": 1435310,
 "name": "Grelo holz bau GmbH",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
-"uid": "CHE309436836"
+"status": "no website",
+"uid": "CHE309436836",
+"website": ""
 },
 "CHE309658271": {
 "canton": "AR",
@@ -21112,13 +21677,18 @@
 },
 "CHE309904926": {
 "canton": "BS",
+"careers": "https://www.husner.ch/de/karriere-jobs/stellenangebote/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1152827,
+"feed": null,
 "name": "HUSNER AG Holzbau",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
-"uid": "CHE309904926"
+"status": "ok",
+"uid": "CHE309904926",
+"website": "https://www.husner.ch/"
 },
 "CHE310026988": {
 "canton": "LU",
@@ -21152,18 +21722,23 @@
 "check_purpose": false,
 "ehraid": 1419129,
 "name": "Timberline AG",
+"probed": "2026-12-12",
 "seat": "Aadorf",
 "source": "zefix",
-"uid": "CHE310729541"
+"status": "no website",
+"uid": "CHE310729541",
+"website": ""
 },
 "CHE311367831": {
 "canton": "GR",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1619261,
 "name": "TW Homeautomation GmbH",
+"probed": "2026-12-12",
 "seat": "Val Müstair",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE311367831"
 },
 "CHE311707097": {
@@ -21172,28 +21747,35 @@
 "check_purpose": false,
 "ehraid": 1611118,
 "name": "Zimmerei und Schreinerei Krienbühl",
+"probed": "2026-12-12",
 "seat": "Schlieren",
 "source": "zefix",
-"uid": "CHE311707097"
+"status": "no website",
+"uid": "CHE311707097",
+"website": ""
 },
 "CHE311893077": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1386302,
 "name": "Fässler AG Elektro, Kommunikation, Sicherheit, Automation",
+"probed": "2026-12-12",
 "seat": "Affoltern am Albis",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE311893077"
 },
 "CHE312207578": {
 "canton": "AR",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1522492,
 "name": "Visual Process Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Speicher",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE312207578"
 },
 "CHE312658923": {
@@ -21202,9 +21784,12 @@
 "check_purpose": false,
 "ehraid": 1353345,
 "name": "Robotina ROX AG",
+"probed": "2026-12-12",
 "seat": "Zug",
 "source": "zefix",
-"uid": "CHE312658923"
+"status": "no website",
+"uid": "CHE312658923",
+"website": ""
 },
 "CHE312681980": {
 "canton": "BE",
@@ -21212,19 +21797,27 @@
 "check_purpose": false,
 "ehraid": 1398417,
 "name": "Künsch Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Wynigen",
 "source": "zefix",
-"uid": "CHE312681980"
+"status": "no website",
+"uid": "CHE312681980",
+"website": ""
 },
 "CHE312718904": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1314010,
+"feed": null,
 "name": "Kambium Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Bassersdorf",
 "source": "zefix",
-"uid": "CHE312718904"
+"status": "no careers page",
+"uid": "CHE312718904",
+"website": "https://kambium-holz.ch/"
 },
 "CHE312971739": {
 "canton": "SO",
@@ -21232,19 +21825,27 @@
 "check_purpose": false,
 "ehraid": 1312493,
 "name": "Zimmerei Gaugler",
+"probed": "2026-12-12",
 "seat": "Fulenbach",
 "source": "zefix",
-"uid": "CHE312971739"
+"status": "no website",
+"uid": "CHE312971739",
+"website": ""
 },
 "CHE313002458": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1269013,
+"feed": null,
 "name": "Greil AG Baugeschäft + Zimmerei",
+"probed": "2026-12-12",
 "seat": "Wädenswil",
 "source": "zefix",
-"uid": "CHE313002458"
+"status": "no careers page",
+"uid": "CHE313002458",
+"website": "https://www.greil-ag.ch/"
 },
 "CHE313127344": {
 "canton": "BE",
@@ -21252,19 +21853,25 @@
 "check_purpose": false,
 "ehraid": 1332412,
 "name": "Holzbaumann GmbH",
+"probed": "2026-12-12",
 "seat": "Bern",
 "source": "zefix",
-"uid": "CHE313127344"
+"status": "no website",
+"uid": "CHE313127344",
+"website": ""
 },
 "CHE313250631": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1766901,
 "name": "Zehnder DroneScan",
+"probed": "2026-12-12",
 "seat": "Niederrohrdorf",
 "source": "zefix",
-"uid": "CHE313250631"
+"status": "no website",
+"uid": "CHE313250631",
+"website": ""
 },
 "CHE314128174": {
 "canton": "LU",
@@ -21272,48 +21879,65 @@
 "check_purpose": false,
 "ehraid": 1742966,
 "name": "Haussener Dach & Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Reiden",
 "source": "zefix",
-"uid": "CHE314128174"
+"status": "no website",
+"uid": "CHE314128174",
+"website": ""
 },
 "CHE314173619": {
 "canton": "AR",
+"careers": "https://langenegger-holzbau.ch/jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1728511,
+"feed": null,
 "name": "Langenegger Holzbau + Bedachungen AG",
+"probed": "2026-12-12",
 "seat": "Lutzenberg",
 "source": "zefix",
-"uid": "CHE314173619"
+"status": "ok",
+"uid": "CHE314173619",
+"website": "https://langenegger-holzbau.ch/"
 },
 "CHE314392481": {
 "canton": "SG",
+"careers": "https://www.raessag.ch/stellenangebote.html",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1034766,
+"feed": null,
 "name": "Räss Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Altstätten",
 "source": "zefix",
-"uid": "CHE314392481"
+"status": "ok",
+"uid": "CHE314392481",
+"website": "https://www.raessag.ch/"
 },
 "CHE314403593": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1320107,
 "name": "automation support gmbh",
+"probed": "2026-12-12",
 "seat": "Utzenstorf",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE314403593"
 },
 "CHE314763784": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1385027,
 "name": "MARO Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Lyssach",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE314763784"
 },
 "CHE315212239": {
@@ -21322,18 +21946,23 @@
 "check_purpose": false,
 "ehraid": 1613871,
 "name": "Zimmerei Häni GmbH",
+"probed": "2026-12-12",
 "seat": "Wengi",
 "source": "zefix",
-"uid": "CHE315212239"
+"status": "no website",
+"uid": "CHE315212239",
+"website": ""
 },
 "CHE315544724": {
 "canton": "ZG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1533144,
 "name": "SaNe Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Hünenberg",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE315544724"
 },
 "CHE315726805": {
@@ -21342,19 +21971,27 @@
 "check_purpose": false,
 "ehraid": 1716109,
 "name": "Trinkler Holzbauingenieur GmbH",
+"probed": "2026-12-12",
 "seat": "Freienbach",
 "source": "zefix",
-"uid": "CHE315726805"
+"status": "no website",
+"uid": "CHE315726805",
+"website": ""
 },
 "CHE315750933": {
 "canton": "ZH",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1723059,
+"feed": null,
 "name": "Kleiner Robotics AG",
+"probed": "2026-12-12",
 "seat": "Wädenswil",
 "source": "zefix",
-"uid": "CHE315750933"
+"status": "no careers page",
+"uid": "CHE315750933",
+"website": "https://kleiner-robotics.ch/"
 },
 "CHE315871011": {
 "canton": "ZH",
@@ -21362,9 +21999,12 @@
 "check_purpose": false,
 "ehraid": 1668656,
 "name": "RobotiFAI AG",
+"probed": "2026-12-12",
 "seat": "Opfikon",
 "source": "zefix",
-"uid": "CHE315871011"
+"status": "no website",
+"uid": "CHE315871011",
+"website": ""
 },
 "CHE315925144": {
 "canton": "SG",
@@ -21383,22 +22023,29 @@
 },
 "CHE316129546": {
 "canton": "GR",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1517352,
+"feed": null,
 "name": "Holzbau Gasparini GmbH",
+"probed": "2026-12-12",
 "seat": "Andeer",
 "source": "zefix",
-"uid": "CHE316129546"
+"status": "no careers page",
+"uid": "CHE316129546",
+"website": "https://www.holzbau-gasparini.ch/"
 },
 "CHE316663030": {
 "canton": "SG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1653237,
 "name": "Proengsys Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Altstätten",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE316663030"
 },
 "CHE316695337": {
@@ -21407,19 +22054,25 @@
 "check_purpose": false,
 "ehraid": 1362817,
 "name": "Schüpbach Holzbau Planung GmbH",
+"probed": "2026-12-12",
 "seat": "Linden",
 "source": "zefix",
-"uid": "CHE316695337"
+"status": "no website",
+"uid": "CHE316695337",
+"website": ""
 },
 "CHE316803667": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1372786,
 "name": "BE-terna Automation AG",
+"probed": "2026-12-12",
 "seat": "Kloten",
 "source": "zefix",
-"uid": "CHE316803667"
+"status": "no website",
+"uid": "CHE316803667",
+"website": ""
 },
 "CHE317138393": {
 "canton": "AG",
@@ -21427,49 +22080,72 @@
 "check_purpose": false,
 "ehraid": 1607953,
 "name": "Spark & Hale Robotic Industries, Inh. Svan",
+"probed": "2026-12-12",
 "seat": "Aarau",
 "source": "zefix",
-"uid": "CHE317138393"
+"status": "no website",
+"uid": "CHE317138393",
+"website": ""
 },
 "CHE317307164": {
 "canton": "TG",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1229952,
+"feed": null,
 "name": "Droneflight GmbH",
+"probed": "2026-12-12",
 "seat": "Frauenfeld",
 "source": "zefix",
-"uid": "CHE317307164"
+"status": "no careers page",
+"uid": "CHE317307164",
+"website": "https://www.droneflight.ch/"
 },
 "CHE317318104": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1167107,
+"feed": null,
 "name": "PR Holzbau & Umbau GmbH",
+"probed": "2026-12-12",
 "seat": "Gommiswald",
 "source": "zefix",
-"uid": "CHE317318104"
+"status": "no careers page",
+"uid": "CHE317318104",
+"website": "https://pr-holzbau.ch/"
 },
 "CHE318232149": {
 "canton": "ZH",
+"careers": "https://herrmann-ag.ch/karriere/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1392973,
+"feed": null,
 "name": "Herrmann AG - Holzbau (ZH)",
+"probed": "2026-12-12",
 "seat": "Mönchaltorf",
 "source": "zefix",
-"uid": "CHE318232149"
+"status": "ok",
+"uid": "CHE318232149",
+"website": "https://herrmann-ag.ch/"
 },
 "CHE318265597": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1480226,
+"feed": null,
 "name": "Timber Carbon Solutions AG",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE318265597"
+"status": "no careers page",
+"uid": "CHE318265597",
+"website": "https://timbercarbon.ch/"
 },
 "CHE318266579": {
 "canton": "ZH",
@@ -21477,18 +22153,23 @@
 "check_purpose": false,
 "ehraid": 1767331,
 "name": "Mähli Holzbau",
+"probed": "2026-12-12",
 "seat": "Oberweningen",
 "source": "zefix",
-"uid": "CHE318266579"
+"status": "no website",
+"uid": "CHE318266579",
+"website": ""
 },
 "CHE318297806": {
 "canton": "TG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1374509,
 "name": "schrepfer automation",
+"probed": "2026-12-12",
 "seat": "Matzingen",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE318297806"
 },
 "CHE318749352": {
@@ -21497,9 +22178,12 @@
 "check_purpose": false,
 "ehraid": 1129820,
 "name": "Stefan Keller Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Stammheim",
 "source": "zefix",
-"uid": "CHE318749352"
+"status": "no website",
+"uid": "CHE318749352",
+"website": ""
 },
 "CHE319410896": {
 "canton": "SO",
@@ -21518,13 +22202,18 @@
 },
 "CHE319541860": {
 "canton": "LU",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1301018,
+"feed": null,
 "name": "D. Wicki Zimmerei GmbH",
+"probed": "2026-12-12",
 "seat": "Escholzmatt-Marbach",
 "source": "zefix",
-"uid": "CHE319541860"
+"status": "no careers page",
+"uid": "CHE319541860",
+"website": "https://www.wicki-holzbau.ch/"
 },
 "CHE319556502": {
 "canton": "ZH",
@@ -21532,19 +22221,27 @@
 "check_purpose": false,
 "ehraid": 1541685,
 "name": "WADA Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Horgen",
 "source": "zefix",
-"uid": "CHE319556502"
+"status": "no website",
+"uid": "CHE319556502",
+"website": ""
 },
 "CHE319868798": {
 "canton": "LU",
+"careers": "https://www.zimmerei-team.ch/jobs--karriere",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1561901,
+"feed": null,
 "name": "Zimmerei Team Egolzwil AG",
+"probed": "2026-12-12",
 "seat": "Egolzwil",
 "source": "zefix",
-"uid": "CHE319868798"
+"status": "ok",
+"uid": "CHE319868798",
+"website": "https://www.zimmerei-team.ch/"
 },
 "CHE320028598": {
 "canton": "SO",
@@ -21552,49 +22249,72 @@
 "check_purpose": false,
 "ehraid": 1044780,
 "name": "Zimmerei Schreinerei Beat Donauer",
+"probed": "2026-12-12",
 "seat": "Welschenrohr-Gänsbrunnen",
 "source": "zefix",
-"uid": "CHE320028598"
+"status": "no website",
+"uid": "CHE320028598",
+"website": ""
 },
 "CHE320206026": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1502918,
+"feed": null,
 "name": "Timbershop.ch GmbH",
+"probed": "2026-12-12",
 "seat": "Eschenbach (SG)",
 "source": "zefix",
-"uid": "CHE320206026"
+"status": "no careers page",
+"uid": "CHE320206026",
+"website": "https://timbershop.ch/"
 },
 "CHE320639891": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1158897,
+"feed": null,
 "name": "FÜRER HOLZBAU AG",
+"probed": "2026-12-12",
 "seat": "Flawil",
 "source": "zefix",
-"uid": "CHE320639891"
+"status": "no careers page",
+"uid": "CHE320639891",
+"website": "https://www.fuerer-holzbau.ch/"
 },
 "CHE320832258": {
 "canton": "LU",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1227167,
+"feed": null,
 "name": "Holzbau Häfliger AG",
+"probed": "2026-12-12",
 "seat": "Büron",
 "source": "zefix",
-"uid": "CHE320832258"
+"status": "no careers page",
+"uid": "CHE320832258",
+"website": "https://holzbau-haefliger.ch/"
 },
 "CHE321379540": {
 "canton": "SO",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1739329,
+"feed": null,
 "name": "Drone Helvetia GmbH",
+"probed": "2026-12-12",
 "seat": "Kappel (SO)",
 "source": "zefix",
-"uid": "CHE321379540"
+"status": "no careers page",
+"uid": "CHE321379540",
+"website": "https://drone-helvetia.ch/"
 },
 "CHE321855581": {
 "canton": "ZH",
@@ -21602,28 +22322,38 @@
 "check_purpose": false,
 "ehraid": 1306736,
 "name": "Glauser Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Steinmaur",
 "source": "zefix",
-"uid": "CHE321855581"
+"status": "no website",
+"uid": "CHE321855581",
+"website": ""
 },
 "CHE321869169": {
 "canton": "AG",
+"careers": "https://gartenroboter.ch/stellen",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1456538,
+"feed": null,
 "name": "Garten Roboter Center GARTENRAJ GmbH",
+"probed": "2026-12-12",
 "seat": "Gränichen",
 "source": "zefix",
-"uid": "CHE321869169"
+"status": "ok",
+"uid": "CHE321869169",
+"website": "https://gartenroboter.ch/"
 },
 "CHE321908177": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1668787,
 "name": "PPC Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Brugg",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE321908177"
 },
 "CHE322755953": {
@@ -21632,9 +22362,12 @@
 "check_purpose": false,
 "ehraid": 1696419,
 "name": "Mettler und Kägi Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Dürnten",
 "source": "zefix",
-"uid": "CHE322755953"
+"status": "no website",
+"uid": "CHE322755953",
+"website": ""
 },
 "CHE322758041": {
 "canton": "BE",
@@ -21651,23 +22384,33 @@
 },
 "CHE323987058": {
 "canton": "BL",
+"careers": "https://www.pbs-ag.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1609892,
+"feed": null,
 "name": "PBS Zimmerei Schreinerei AG",
+"probed": "2026-12-12",
 "seat": "Seltisberg",
 "source": "zefix",
-"uid": "CHE323987058"
+"status": "ok",
+"uid": "CHE323987058",
+"website": "https://www.pbs-ag.ch/"
 },
 "CHE324258720": {
 "canton": "BS",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1480668,
+"feed": null,
 "name": "Opus Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
-"uid": "CHE324258720"
+"status": "no careers page",
+"uid": "CHE324258720",
+"website": "https://www.opusholzbau.ch/"
 },
 "CHE324443542": {
 "canton": "ZH",
@@ -21675,9 +22418,12 @@
 "check_purpose": false,
 "ehraid": 1678473,
 "name": "Industrial Robotics Zurich GmbH",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE324443542"
+"status": "no website",
+"uid": "CHE324443542",
+"website": ""
 },
 "CHE325072856": {
 "canton": "TG",
@@ -21697,11 +22443,13 @@
 "CHE325253085": {
 "canton": "SG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1598041,
 "name": "Söldi Automation",
+"probed": "2026-12-12",
 "seat": "Altstätten",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE325253085"
 },
 "CHE325950008": {
@@ -21710,9 +22458,12 @@
 "check_purpose": false,
 "ehraid": 1209873,
 "name": "Zimmerei Lorenz Zahnd GmbH",
+"probed": "2026-12-12",
 "seat": "Seftigen",
 "source": "zefix",
-"uid": "CHE325950008"
+"status": "no website",
+"uid": "CHE325950008",
+"website": ""
 },
 "CHE326187410": {
 "canton": "BE",
@@ -21732,62 +22483,89 @@
 "CHE326306353": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1054628,
 "name": "Gisin Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Zeiningen",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE326306353"
 },
 "CHE326552863": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1578232,
+"feed": null,
 "name": "Nufer Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Köniz",
 "source": "zefix",
-"uid": "CHE326552863"
+"status": "no careers page",
+"uid": "CHE326552863",
+"website": "https://www.nuferholzbau.ch/"
 },
 "CHE326657278": {
 "canton": "SG",
+"careers": "https://www.frei-holzbau.ch/lehrstellen",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1712005,
+"feed": null,
 "name": "M. Frei Zimmerei GmbH",
+"probed": "2026-12-12",
 "seat": "Neckertal",
 "source": "zefix",
-"uid": "CHE326657278"
+"status": "ok",
+"uid": "CHE326657278",
+"website": "https://www.frei-holzbau.ch/"
 },
 "CHE326694813": {
 "canton": "SZ",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1691457,
+"feed": null,
 "name": "Kundenzimmerei Fassbind",
+"probed": "2026-12-12",
 "seat": "Rothenthurm",
 "source": "zefix",
-"uid": "CHE326694813"
+"status": "no careers page",
+"uid": "CHE326694813",
+"website": "https://www.kundenzimmerei-fassbind.ch/"
 },
 "CHE326883449": {
 "canton": "VS",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1591092,
+"feed": null,
 "name": "Holzbau Weger AG",
+"probed": "2026-12-12",
 "seat": "Goms",
 "source": "zefix",
-"uid": "CHE326883449"
+"status": "no careers page",
+"uid": "CHE326883449",
+"website": "https://www.holzbauweger.ch/"
 },
 "CHE327008898": {
 "canton": "BE",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1362724,
+"feed": null,
 "name": "\"3HLE\" Automation et Robotique SA",
+"probed": "2026-12-12",
 "seat": "Biel/Bienne",
 "source": "zefix",
-"uid": "CHE327008898"
+"status": "no careers page",
+"uid": "CHE327008898",
+"website": "https://3hle.ch/"
 },
 "CHE327060947": {
 "canton": "BE",
@@ -21795,19 +22573,27 @@
 "check_purpose": false,
 "ehraid": 1332802,
 "name": "EB Gafner Zimmerei",
+"probed": "2026-12-12",
 "seat": "Erlenbach im Simmental",
 "source": "zefix",
-"uid": "CHE327060947"
+"status": "no website",
+"uid": "CHE327060947",
+"website": ""
 },
 "CHE327688181": {
 "canton": "BL",
+"careers": "https://www.fuchs-holztechnik.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1773662,
+"feed": null,
 "name": "Fuchs Holztechnik AG",
+"probed": "2026-12-12",
 "seat": "Eptingen",
 "source": "zefix",
-"uid": "CHE327688181"
+"status": "ok",
+"uid": "CHE327688181",
+"website": "https://www.fuchs-holztechnik.ch/"
 },
 "CHE328115947": {
 "canton": "ZH",
@@ -21824,22 +22610,29 @@
 },
 "CHE328673012": {
 "canton": "SZ",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1485244,
+"feed": null,
 "name": "Recher Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Feusisberg",
 "source": "zefix",
-"uid": "CHE328673012"
+"status": "no careers page",
+"uid": "CHE328673012",
+"website": "https://recher-holzbau.ch/"
 },
 "CHE329068486": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1769241,
 "name": "Sierra Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Menziken",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE329068486"
 },
 "CHE329191810": {
@@ -21848,19 +22641,25 @@
 "check_purpose": false,
 "ehraid": 1522663,
 "name": "Holzbau Boscheri GmbH",
+"probed": "2026-12-12",
 "seat": "Homburg",
 "source": "zefix",
-"uid": "CHE329191810"
+"status": "no website",
+"uid": "CHE329191810",
+"website": ""
 },
 "CHE329520322": {
 "canton": "SG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1721920,
 "name": "SK MECHATRONIK GMBH",
+"probed": "2026-12-12",
 "seat": "Widnau",
 "source": "zefix",
-"uid": "CHE329520322"
+"status": "no website",
+"uid": "CHE329520322",
+"website": ""
 },
 "CHE329736483": {
 "canton": "ZH",
@@ -21877,23 +22676,33 @@
 },
 "CHE330498356": {
 "canton": "ZH",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1753561,
+"feed": null,
 "name": "LW-Drones GmbH",
+"probed": "2026-12-12",
 "seat": "Rafz",
 "source": "zefix",
-"uid": "CHE330498356"
+"status": "no careers page",
+"uid": "CHE330498356",
+"website": "https://lw-drones.ch/"
 },
 "CHE330771977": {
 "canton": "LU",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1267147,
+"feed": null,
 "name": "Krummenacher Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Escholzmatt-Marbach",
 "source": "zefix",
-"uid": "CHE330771977"
+"status": "no careers page",
+"uid": "CHE330771977",
+"website": "https://www.krummenacher-holzbau.ch/"
 },
 "CHE330840957": {
 "canton": "TI",
@@ -21901,9 +22710,12 @@
 "check_purpose": false,
 "ehraid": 1288083,
 "name": "IZOMO Robotics SA",
+"probed": "2026-12-12",
 "seat": "Monteceneri",
 "source": "zefix",
-"uid": "CHE330840957"
+"status": "no website",
+"uid": "CHE330840957",
+"website": ""
 },
 "CHE331031558": {
 "canton": "TG",
@@ -21911,19 +22723,27 @@
 "check_purpose": false,
 "ehraid": 1140947,
 "name": "Künzle Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Schönholzerswilen",
 "source": "zefix",
-"uid": "CHE331031558"
+"status": "no website",
+"uid": "CHE331031558",
+"website": ""
 },
 "CHE331110198": {
 "canton": "ZH",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1644104,
+"feed": null,
 "name": "Drone-Air-Media GmbH",
+"probed": "2026-12-12",
 "seat": "Meilen",
 "source": "zefix",
-"uid": "CHE331110198"
+"status": "no careers page",
+"uid": "CHE331110198",
+"website": "https://drone-air-media.com/"
 },
 "CHE331546118": {
 "canton": "BE",
@@ -21931,19 +22751,27 @@
 "check_purpose": false,
 "ehraid": 1767203,
 "name": "ASTER ASSISTANCE TECHNIQUE ROBOTIQUE SA",
+"probed": "2026-12-12",
 "seat": "Biel/Bienne",
 "source": "zefix",
-"uid": "CHE331546118"
+"status": "no website",
+"uid": "CHE331546118",
+"website": ""
 },
 "CHE331603472": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1246489,
+"feed": null,
 "name": "Thama Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Reichenbach im Kandertal",
 "source": "zefix",
-"uid": "CHE331603472"
+"status": "no careers page",
+"uid": "CHE331603472",
+"website": "https://thama-holzbau.ch/"
 },
 "CHE331777882": {
 "canton": "BL",
@@ -21951,18 +22779,23 @@
 "check_purpose": false,
 "ehraid": 1061488,
 "name": "Stöcklin Zimmerei AG",
+"probed": "2026-12-12",
 "seat": "Ettingen",
 "source": "zefix",
-"uid": "CHE331777882"
+"status": "no website",
+"uid": "CHE331777882",
+"website": ""
 },
 "CHE331946535": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1244615,
 "name": "sinnotec Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Untersiggenthal",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE331946535"
 },
 "CHE332228508": {
@@ -21980,13 +22813,18 @@
 },
 "CHE332255913": {
 "canton": "BE",
+"careers": "https://peter-holzbau.ch/jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1634443,
+"feed": null,
 "name": "Holz & Bau Peter GmbH",
+"probed": "2026-12-12",
 "seat": "Grossaffoltern",
 "source": "zefix",
-"uid": "CHE332255913"
+"status": "ok",
+"uid": "CHE332255913",
+"website": "https://peter-holzbau.ch/"
 },
 "CHE332459396": {
 "canton": "ZH",
@@ -21994,9 +22832,12 @@
 "check_purpose": false,
 "ehraid": 1182213,
 "name": "Hofer Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Stadel",
 "source": "zefix",
-"uid": "CHE332459396"
+"status": "no website",
+"uid": "CHE332459396",
+"website": ""
 },
 "CHE332846770": {
 "canton": "SZ",
@@ -22015,13 +22856,18 @@
 },
 "CHE333053631": {
 "canton": "BS",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1702703,
+"feed": null,
 "name": "Robotergeschichten GmbH",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
-"uid": "CHE333053631"
+"status": "no careers page",
+"uid": "CHE333053631",
+"website": "https://robotergeschichten.ch/"
 },
 "CHE333412486": {
 "canton": "BE",
@@ -22029,9 +22875,12 @@
 "check_purpose": false,
 "ehraid": 1269870,
 "name": "Hossmann Holzbau & Architektur AG",
+"probed": "2026-12-12",
 "seat": "Belp",
 "source": "zefix",
-"uid": "CHE333412486"
+"status": "no website",
+"uid": "CHE333412486",
+"website": ""
 },
 "CHE333767682": {
 "canton": "LU",
@@ -22052,29 +22901,42 @@
 "check_purpose": false,
 "ehraid": 1341724,
 "name": "Roman Egli Holzbau und Montage GmbH",
+"probed": "2026-12-12",
 "seat": "Gaiserwald",
 "source": "zefix",
-"uid": "CHE333879022"
+"status": "no website",
+"uid": "CHE333879022",
+"website": ""
 },
 "CHE334014504": {
 "canton": "BE",
+"careers": "https://www.ryf-holzbau.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1098763,
+"feed": null,
 "name": "Ryf Holzbau Bedachungen AG",
+"probed": "2026-12-12",
 "seat": "Niederbipp",
 "source": "zefix",
-"uid": "CHE334014504"
+"status": "ok",
+"uid": "CHE334014504",
+"website": "https://www.ryf-holzbau.ch/"
 },
 "CHE334284512": {
 "canton": "LU",
+"careers": "",
 "cat": "robotics",
 "check_purpose": false,
 "ehraid": 1631491,
+"feed": null,
 "name": "mRobotics AG",
+"probed": "2026-12-12",
 "seat": "Root",
 "source": "zefix",
-"uid": "CHE334284512"
+"status": "no careers page",
+"uid": "CHE334284512",
+"website": "https://www.mrobotics.ch/"
 },
 "CHE334319487": {
 "canton": "AG",
@@ -22093,32 +22955,41 @@
 },
 "CHE334353604": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1541967,
+"feed": null,
 "name": "Sieff Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Fahrni",
 "source": "zefix",
-"uid": "CHE334353604"
+"status": "no careers page",
+"uid": "CHE334353604",
+"website": "https://sieff-holzbau.ch/"
 },
 "CHE335108639": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1409393,
 "name": "Schmid Automationstechnik",
+"probed": "2026-12-12",
 "seat": "Steffisburg",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE335108639"
 },
 "CHE336190342": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1016789,
 "name": "Will Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Seeberg",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE336190342"
 },
 "CHE336697552": {
@@ -22137,22 +23008,29 @@
 "CHE336703520": {
 "canton": "GR",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1688539,
 "name": "Pace Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Chur",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE336703520"
 },
 "CHE336816437": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1375243,
+"feed": null,
 "name": "Mändli Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Hinwil",
 "source": "zefix",
-"uid": "CHE336816437"
+"status": "no careers page",
+"uid": "CHE336816437",
+"website": "https://maendli-holzbau.ch/"
 },
 "CHE337687763": {
 "canton": "BL",
@@ -22160,9 +23038,12 @@
 "check_purpose": false,
 "ehraid": 1227828,
 "name": "Köfer Holztechnik GmbH",
+"probed": "2026-12-12",
 "seat": "Rünenberg",
 "source": "zefix",
-"uid": "CHE337687763"
+"status": "no website",
+"uid": "CHE337687763",
+"website": ""
 },
 "CHE337769993": {
 "canton": "TI",
@@ -22170,9 +23051,12 @@
 "check_purpose": false,
 "ehraid": 1524100,
 "name": "Kurt Gafner Zimmerei - Schreinerei",
+"probed": "2026-12-12",
 "seat": "Gambarogno",
 "source": "zefix",
-"uid": "CHE337769993"
+"status": "no website",
+"uid": "CHE337769993",
+"website": ""
 },
 "CHE338053288": {
 "canton": "BS",
@@ -22191,13 +23075,18 @@
 },
 "CHE338075410": {
 "canton": "AG",
+"careers": "https://kocher-holzbau.ch/jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1734754,
+"feed": null,
 "name": "Kocher Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Hunzenschwil",
 "source": "zefix",
-"uid": "CHE338075410"
+"status": "ok",
+"uid": "CHE338075410",
+"website": "https://kocher-holzbau.ch/"
 },
 "CHE338203613": {
 "canton": "ZH",
@@ -22205,9 +23094,12 @@
 "check_purpose": false,
 "ehraid": 1631028,
 "name": "Robotics and AI Institute (Zurich) GmbH",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE338203613"
+"status": "no website",
+"uid": "CHE338203613",
+"website": ""
 },
 "CHE338416899": {
 "canton": "AG",
@@ -22224,13 +23116,18 @@
 },
 "CHE339253424": {
 "canton": "UR",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1059876,
+"feed": null,
 "name": "INDERKUM HOLZBAU",
+"probed": "2026-12-12",
 "seat": "Schattdorf",
 "source": "zefix",
-"uid": "CHE339253424"
+"status": "no careers page",
+"uid": "CHE339253424",
+"website": "https://inderkum-holzbau.ch/"
 },
 "CHE339400346": {
 "canton": "ZH",
@@ -22238,38 +23135,53 @@
 "check_purpose": false,
 "ehraid": 1699835,
 "name": "ABB Robotics HoldCo 2 AG",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE339400346"
+"status": "no website",
+"uid": "CHE339400346",
+"website": ""
 },
 "CHE339684505": {
 "canton": "SG",
+"careers": "https://junginger-holzbau.ch/jobs/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1694754,
+"feed": null,
 "name": "Junginger Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Walenstadt",
 "source": "zefix",
-"uid": "CHE339684505"
+"status": "ok",
+"uid": "CHE339684505",
+"website": "https://junginger-holzbau.ch/"
 },
 "CHE340130774": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1585480,
+"feed": null,
 "name": "STREICH HOLZBAU AG",
+"probed": "2026-12-12",
 "seat": "Unterseen",
 "source": "zefix",
-"uid": "CHE340130774"
+"status": "no careers page",
+"uid": "CHE340130774",
+"website": "https://streich-holzbau.ch/"
 },
 "CHE340728256": {
 "canton": "BL",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1688828,
 "name": "Solutec automation AG",
+"probed": "2026-12-12",
 "seat": "Pratteln",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE340728256"
 },
 "CHE341435710": {
@@ -22278,9 +23190,12 @@
 "check_purpose": false,
 "ehraid": 1058154,
 "name": "Zimmerei Hörmann",
+"probed": "2026-12-12",
 "seat": "Gams",
 "source": "zefix",
-"uid": "CHE341435710"
+"status": "no website",
+"uid": "CHE341435710",
+"website": ""
 },
 "CHE341541594": {
 "canton": "ZH",
@@ -22288,9 +23203,12 @@
 "check_purpose": false,
 "ehraid": 1358290,
 "name": "Kühni Zimmerei",
+"probed": "2026-12-12",
 "seat": "Langnau am Albis",
 "source": "zefix",
-"uid": "CHE341541594"
+"status": "no website",
+"uid": "CHE341541594",
+"website": ""
 },
 "CHE341700869": {
 "canton": "BE",
@@ -22313,9 +23231,12 @@
 "check_purpose": false,
 "ehraid": 1485824,
 "name": "Holzbau Marzell Camenzind AG",
+"probed": "2026-12-12",
 "seat": "Gersau",
 "source": "zefix",
-"uid": "CHE341719001"
+"status": "no website",
+"uid": "CHE341719001",
+"website": ""
 },
 "CHE341943283": {
 "canton": "SG",
@@ -22323,19 +23244,27 @@
 "check_purpose": false,
 "ehraid": 1594486,
 "name": "Edwin Stieger Zimmerei GmbH",
+"probed": "2026-12-12",
 "seat": "Oberriet (SG)",
 "source": "zefix",
-"uid": "CHE341943283"
+"status": "no website",
+"uid": "CHE341943283",
+"website": ""
 },
 "CHE342139964": {
 "canton": "SG",
+"careers": "https://www.holzbau-wagen.ch/jobs",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1352340,
+"feed": null,
 "name": "Holzbau Wagen AG",
+"probed": "2026-12-12",
 "seat": "Rapperswil-Jona",
 "source": "zefix",
-"uid": "CHE342139964"
+"status": "ok",
+"uid": "CHE342139964",
+"website": "https://www.holzbau-wagen.ch/"
 },
 "CHE342287464": {
 "canton": "TG",
@@ -22343,9 +23272,12 @@
 "check_purpose": false,
 "ehraid": 1603817,
 "name": "Guido Signer, Holzbau",
+"probed": "2026-12-12",
 "seat": "Frauenfeld",
 "source": "zefix",
-"uid": "CHE342287464"
+"status": "no website",
+"uid": "CHE342287464",
+"website": ""
 },
 "CHE342293358": {
 "canton": "SG",
@@ -22368,19 +23300,27 @@
 "check_purpose": false,
 "ehraid": 1708025,
 "name": "roda ag Holzbauplanung Baumanagement",
+"probed": "2026-12-12",
 "seat": "Güttingen",
 "source": "zefix",
-"uid": "CHE342615605"
+"status": "no website",
+"uid": "CHE342615605",
+"website": ""
 },
 "CHE342871663": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1674434,
+"feed": null,
 "name": "Maurer Holz.Bau.Planung GmbH",
+"probed": "2026-12-12",
 "seat": "Reichenbach im Kandertal",
 "source": "zefix",
-"uid": "CHE342871663"
+"status": "no careers page",
+"uid": "CHE342871663",
+"website": "https://maurer-holz-bau-planung.ch/"
 },
 "CHE343501714": {
 "canton": "ZH",
@@ -22400,22 +23340,30 @@
 "CHE343687263": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1661129,
 "name": "LW-Drones Adank",
+"probed": "2026-12-12",
 "seat": "Rafz",
 "source": "zefix",
-"uid": "CHE343687263"
+"status": "no website",
+"uid": "CHE343687263",
+"website": ""
 },
 "CHE344479885": {
 "canton": "AG",
+"careers": "https://www.matter-bedachungen.ch/stellen",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1496145,
+"feed": null,
 "name": "matter bedachungen/holzbau gmbh",
+"probed": "2026-12-12",
 "seat": "Uerkheim",
 "source": "zefix",
-"uid": "CHE344479885"
+"status": "ok",
+"uid": "CHE344479885",
+"website": "https://www.matter-bedachungen.ch/"
 },
 "CHE344530405": {
 "canton": "BE",
@@ -22423,18 +23371,23 @@
 "check_purpose": false,
 "ehraid": 1179620,
 "name": "Gerber Luginbühl Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Alchenstorf",
 "source": "zefix",
-"uid": "CHE344530405"
+"status": "no website",
+"uid": "CHE344530405",
+"website": ""
 },
 "CHE344945485": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1407964,
 "name": "The Automation Alliance GmbH",
+"probed": "2026-12-12",
 "seat": "Aegerten",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE344945485"
 },
 "CHE345184866": {
@@ -22443,9 +23396,12 @@
 "check_purpose": false,
 "ehraid": 702906,
 "name": "Projer AG, Holzbauunternehmung",
+"probed": "2026-12-12",
 "seat": "Vaz/Obervaz",
 "source": "zefix",
-"uid": "CHE345184866"
+"status": "no website",
+"uid": "CHE345184866",
+"website": ""
 },
 "CHE345496538": {
 "canton": "BS",
@@ -22453,9 +23409,12 @@
 "check_purpose": false,
 "ehraid": 1663141,
 "name": "Holzbau Moesch",
+"probed": "2026-12-12",
 "seat": "Basel",
 "source": "zefix",
-"uid": "CHE345496538"
+"status": "no website",
+"uid": "CHE345496538",
+"website": ""
 },
 "CHE345856660": {
 "canton": "SG",
@@ -22463,18 +23422,23 @@
 "check_purpose": false,
 "ehraid": 1274778,
 "name": "R&R Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Kaltbrunn",
 "source": "zefix",
-"uid": "CHE345856660"
+"status": "no website",
+"uid": "CHE345856660",
+"website": ""
 },
 "CHE346077925": {
 "canton": "GL",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1390641,
 "name": "automational GmbH",
+"probed": "2026-12-12",
 "seat": "Glarus",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE346077925"
 },
 "CHE346143634": {
@@ -22495,32 +23459,44 @@
 "CHE346262049": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1320971,
 "name": "Darwin Automations KlG",
+"probed": "2026-12-12",
 "seat": "Uster",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE346262049"
 },
 "CHE346654751": {
 "canton": "OW",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1690858,
+"feed": null,
 "name": "Drone-Tech-Clean GmbH",
+"probed": "2026-12-12",
 "seat": "Alpnach",
 "source": "zefix",
-"uid": "CHE346654751"
+"status": "no careers page",
+"uid": "CHE346654751",
+"website": "https://drone-tech-clean.ch/"
 },
 "CHE347038684": {
 "canton": "TI",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1502459,
+"feed": null,
 "name": "DroneAir Sagl",
+"probed": "2026-12-12",
 "seat": "Riviera",
 "source": "zefix",
-"uid": "CHE347038684"
+"status": "no careers page",
+"uid": "CHE347038684",
+"website": "https://droneair.ch/"
 },
 "CHE347571760": {
 "canton": "AG",
@@ -22539,13 +23515,18 @@
 },
 "CHE348183969": {
 "canton": "SG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1352547,
+"feed": null,
 "name": "Kühne Ruedi Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Eschenbach (SG)",
 "source": "zefix",
-"uid": "CHE348183969"
+"status": "no careers page",
+"uid": "CHE348183969",
+"website": "https://www.kuehne-holzbau.ch/"
 },
 "CHE348655276": {
 "canton": "SG",
@@ -22566,9 +23547,12 @@
 "check_purpose": false,
 "ehraid": 1542989,
 "name": "KLS pharma robotics AG",
+"probed": "2026-12-12",
 "seat": "Geuensee",
 "source": "zefix",
-"uid": "CHE348876908"
+"status": "no website",
+"uid": "CHE348876908",
+"website": ""
 },
 "CHE350407463": {
 "canton": "BE",
@@ -22576,9 +23560,12 @@
 "check_purpose": false,
 "ehraid": 1454243,
 "name": "Timbersounds GmbH",
+"probed": "2026-12-12",
 "seat": "Port",
 "source": "zefix",
-"uid": "CHE350407463"
+"status": "no website",
+"uid": "CHE350407463",
+"website": ""
 },
 "CHE350789377": {
 "canton": "ZG",
@@ -22586,29 +23573,39 @@
 "check_purpose": false,
 "ehraid": 1620061,
 "name": "Holzbau und Schreinerei Löhrer GmbH",
+"probed": "2026-12-12",
 "seat": "Baar",
 "source": "zefix",
-"uid": "CHE350789377"
+"status": "no website",
+"uid": "CHE350789377",
+"website": ""
 },
 "CHE350795030": {
 "canton": "SG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1616840,
 "name": "Koehlmeier Automation KmG",
+"probed": "2026-12-12",
 "seat": "Au (SG)",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE350795030"
 },
 "CHE350942118": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1022103,
+"feed": null,
 "name": "W. Steiner Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Bauma",
 "source": "zefix",
-"uid": "CHE350942118"
+"status": "no careers page",
+"uid": "CHE350942118",
+"website": "https://www.steiner-holzbau.ch/"
 },
 "CHE351440227": {
 "canton": "ZH",
@@ -22616,18 +23613,23 @@
 "check_purpose": false,
 "ehraid": 1776711,
 "name": "Robotaxi GmbH",
+"probed": "2026-12-12",
 "seat": "Oberrieden",
 "source": "zefix",
-"uid": "CHE351440227"
+"status": "no website",
+"uid": "CHE351440227",
+"website": ""
 },
 "CHE351774450": {
 "canton": "VS",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1674221,
 "name": "Peak Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Visp",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE351774450"
 },
 "CHE351834477": {
@@ -22636,69 +23638,93 @@
 "check_purpose": false,
 "ehraid": 1382677,
 "name": "CRB Robotics AG",
+"probed": "2026-12-12",
 "seat": "Meggen",
 "source": "zefix",
-"uid": "CHE351834477"
+"status": "no website",
+"uid": "CHE351834477",
+"website": ""
 },
 "CHE352218654": {
 "canton": "BL",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1483409,
 "name": "Kreiss Elektro & Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Röschenz",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE352218654"
 },
 "CHE352355104": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1603039,
+"feed": null,
 "name": "Stucki Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Diemtigen",
 "source": "zefix",
-"uid": "CHE352355104"
+"status": "no careers page",
+"uid": "CHE352355104",
+"website": "https://www.stucki-holzbau.ch/"
 },
 "CHE352649907": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1402818,
 "name": "J-AS Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Möhlin",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE352649907"
 },
 "CHE352651407": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1442986,
 "name": "swisspro Automation AG",
+"probed": "2026-12-12",
 "seat": "Urdorf",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE352651407"
 },
 "CHE352919662": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1416728,
+"feed": null,
 "name": "Wyss Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Habkern",
 "source": "zefix",
-"uid": "CHE352919662"
+"status": "no careers page",
+"uid": "CHE352919662",
+"website": "https://www.wyss-holzbau.ch/"
 },
 "CHE353189794": {
 "canton": "ZH",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1564496,
+"feed": null,
 "name": "Swiss Drone Services AG",
+"probed": "2026-12-12",
 "seat": "Niederglatt",
 "source": "zefix",
-"uid": "CHE353189794"
+"status": "no careers page",
+"uid": "CHE353189794",
+"website": "https://swiss-drone-services.ch/"
 },
 "CHE353287244": {
 "canton": "GR",
@@ -22716,22 +23742,29 @@
 "CHE353678596": {
 "canton": "BE",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1735580,
 "name": "Khare Automations GmbH",
+"probed": "2026-12-12",
 "seat": "Pieterlen",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE353678596"
 },
 "CHE354308133": {
 "canton": "AG",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1716034,
+"feed": null,
 "name": "DIMY Automation and Technology GmbH",
+"probed": "2026-12-12",
 "seat": "Oberentfelden",
 "source": "zefix",
-"uid": "CHE354308133"
+"status": "no careers page",
+"uid": "CHE354308133",
+"website": "https://www.dimy-automation.ch/"
 },
 "CHE354343129": {
 "canton": "BE",
@@ -22739,9 +23772,12 @@
 "check_purpose": false,
 "ehraid": 1776267,
 "name": "Holzbau Reber GmbH",
+"probed": "2026-12-12",
 "seat": "Kirchlindach",
 "source": "zefix",
-"uid": "CHE354343129"
+"status": "no website",
+"uid": "CHE354343129",
+"website": ""
 },
 "CHE354410820": {
 "canton": "LU",
@@ -22760,32 +23796,44 @@
 },
 "CHE354933615": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1357760,
+"feed": null,
 "name": "Timber Grizzlys GmbH",
+"probed": "2026-12-12",
 "seat": "Gondiswil",
 "source": "zefix",
-"uid": "CHE354933615"
+"status": "no careers page",
+"uid": "CHE354933615",
+"website": "https://timbergrizzlys.ch/"
 },
 "CHE355115387": {
 "canton": "BE",
+"careers": "https://koch-ag.ch/karriere-offene-stellen/",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1224037,
+"feed": null,
 "name": "Koch Holzbau AG",
+"probed": "2026-12-12",
 "seat": "Niederbipp",
 "source": "zefix",
-"uid": "CHE355115387"
+"status": "ok",
+"uid": "CHE355115387",
+"website": "https://koch-ag.ch/"
 },
 "CHE355438376": {
 "canton": "AG",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1057455,
 "name": "eatec Elektro Automation GmbH",
+"probed": "2026-12-12",
 "seat": "Gontenschwil",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE355438376"
 },
 "CHE355655815": {
@@ -22794,9 +23842,12 @@
 "check_purpose": false,
 "ehraid": 1409204,
 "name": "Martin Ziltener Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Tuggen",
 "source": "zefix",
-"uid": "CHE355655815"
+"status": "no website",
+"uid": "CHE355655815",
+"website": ""
 },
 "CHE356191729": {
 "canton": "ZH",
@@ -22804,9 +23855,12 @@
 "check_purpose": false,
 "ehraid": 1698063,
 "name": "ABB Robotics Schweiz AG",
+"probed": "2026-12-12",
 "seat": "Zürich",
 "source": "zefix",
-"uid": "CHE356191729"
+"status": "no website",
+"uid": "CHE356191729",
+"website": ""
 },
 "CHE356315032": {
 "canton": "GR",
@@ -22814,19 +23868,27 @@
 "check_purpose": false,
 "ehraid": 1263407,
 "name": "Holzbau Haag Arosa GmbH",
+"probed": "2026-12-12",
 "seat": "Arosa",
 "source": "zefix",
-"uid": "CHE356315032"
+"status": "no website",
+"uid": "CHE356315032",
+"website": ""
 },
 "CHE356743770": {
 "canton": "ZH",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1308176,
+"feed": null,
 "name": "Thomas Meier Schreinerei Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Stadel",
 "source": "zefix",
-"uid": "CHE356743770"
+"status": "no careers page",
+"uid": "CHE356743770",
+"website": "https://thomas-meier.ch/"
 },
 "CHE358815676": {
 "canton": "AG",
@@ -22834,49 +23896,70 @@
 "check_purpose": false,
 "ehraid": 1544446,
 "name": "Nyfeler Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Brittnau",
 "source": "zefix",
-"uid": "CHE358815676"
+"status": "no website",
+"uid": "CHE358815676",
+"website": ""
 },
 "CHE359240169": {
 "canton": "VS",
+"careers": "",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1534862,
+"feed": null,
 "name": "Rhone Drohnen AG",
+"probed": "2026-12-12",
 "seat": "Brig-Glis",
 "source": "zefix",
-"uid": "CHE359240169"
+"status": "no careers page",
+"uid": "CHE359240169",
+"website": "https://www.rhonedrohnen.ch/"
 },
 "CHE359733992": {
 "canton": "SG",
+"careers": "https://eglizimmerei.ch/unternehmen/job",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1024029,
+"feed": null,
 "name": "Egli Zimmerei AG",
+"probed": "2026-12-12",
 "seat": "Neckertal",
 "source": "zefix",
-"uid": "CHE359733992"
+"status": "ok",
+"uid": "CHE359733992",
+"website": "https://eglizimmerei.ch/"
 },
 "CHE359873363": {
 "canton": "AG",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1674145,
+"feed": null,
 "name": "Holzbau Nussbaum AG",
+"probed": "2026-12-12",
 "seat": "Aarau",
 "source": "zefix",
-"uid": "CHE359873363"
+"status": "no careers page",
+"uid": "CHE359873363",
+"website": "https://www.holzbau-nussbaum.ch/"
 },
 "CHE359959674": {
 "canton": "VS",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1767013,
 "name": "SH Drohnen Tech GmbH",
+"probed": "2026-12-12",
 "seat": "Grächen",
 "source": "zefix",
-"uid": "CHE359959674"
+"status": "no website",
+"uid": "CHE359959674",
+"website": ""
 },
 "CHE360320616": {
 "canton": "BL",
@@ -22884,18 +23967,23 @@
 "check_purpose": false,
 "ehraid": 1613834,
 "name": "PLEON Robotix GmbH",
+"probed": "2026-12-12",
 "seat": "Allschwil",
 "source": "zefix",
-"uid": "CHE360320616"
+"status": "no website",
+"uid": "CHE360320616",
+"website": ""
 },
 "CHE360467219": {
 "canton": "ZH",
 "cat": "robotics",
-"check_purpose": true,
+"check_purpose": false,
 "ehraid": 1005770,
 "name": "Automation Partner AG",
+"probed": "2026-12-12",
 "seat": "Rheinau",
 "source": "zefix",
+"status": "off-topic",
 "uid": "CHE360467219"
 },
 "CHE360857738": {
@@ -22930,39 +24018,57 @@
 "check_purpose": false,
 "ehraid": 1544155,
 "name": "Remo Scherrer Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Lütisburg",
 "source": "zefix",
-"uid": "CHE361525380"
+"status": "no website",
+"uid": "CHE361525380",
+"website": ""
 },
 "CHE361768882": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1700002,
+"feed": null,
 "name": "Michus Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Steffisburg",
 "source": "zefix",
-"uid": "CHE361768882"
+"status": "no careers page",
+"uid": "CHE361768882",
+"website": "https://www.michus-holzbau.ch/"
 },
 "CHE361783893": {
 "canton": "BE",
+"careers": "https://www.brawand-zimmerei.ch/uber-uns/stellenangebote",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1697599,
+"feed": null,
 "name": "Brawand Zimmerei Holding AG",
+"probed": "2026-12-12",
 "seat": "Grindelwald",
 "source": "zefix",
-"uid": "CHE361783893"
+"status": "ok",
+"uid": "CHE361783893",
+"website": "https://www.brawand-zimmerei.ch/"
 },
 "CHE361789559": {
 "canton": "BE",
+"careers": "",
 "cat": "timber",
 "check_purpose": false,
 "ehraid": 1398415,
+"feed": null,
 "name": "Holzer Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Worben",
 "source": "zefix",
-"uid": "CHE361789559"
+"status": "no careers page",
+"uid": "CHE361789559",
+"website": "https://holzerholzbau.ch/"
 },
 "CHE361928513": {
 "canton": "AG",
@@ -22970,9 +24076,12 @@
 "check_purpose": false,
 "ehraid": 1755875,
 "name": "Mattana Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Brugg",
 "source": "zefix",
-"uid": "CHE361928513"
+"status": "no website",
+"uid": "CHE361928513",
+"website": ""
 },
 "CHE362143791": {
 "canton": "TG",
@@ -22980,9 +24089,12 @@
 "check_purpose": false,
 "ehraid": 1181447,
 "name": "Guadagnini Holzbau GmbH",
+"probed": "2026-12-12",
 "seat": "Bussnang",
 "source": "zefix",
-"uid": "CHE362143791"
+"status": "no website",
+"uid": "CHE362143791",
+"website": ""
 },
 "CHE362707512": {
 "canton": "ZH",
