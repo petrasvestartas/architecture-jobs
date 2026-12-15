@@ -13525,6 +13525,19 @@
 "uid": "CHE131465246",
 "website": "https://reichenholzbau.ch/"
 },
+"CHE131635838": {
+"canton": "BE",
+"cat": "timber",
+"check_purpose": false,
+"ehraid": 1781593,
+"name": "Holzbau Grünenwald",
+"probed": "2026-12-15",
+"seat": "St. Stephan",
+"source": "zefix",
+"status": "no website",
+"uid": "CHE131635838",
+"website": ""
+},
 "CHE131808613": {
 "canton": "BE",
 "careers": "https://www.amstutzzimmerei.ch/de/Ueber-uns/Jobs",
@@ -14612,6 +14625,21 @@
 "status": "no website",
 "uid": "CHE153970050",
 "website": ""
+},
+"CHE153996167": {
+"canton": "SG",
+"careers": "https://www.emde-holzbau.ch/jobs/",
+"cat": "timber",
+"check_purpose": false,
+"ehraid": 1781732,
+"feed": null,
+"name": "eMDe Holzbau AG",
+"probed": "2026-12-15",
+"seat": "Kaltbrunn",
+"source": "zefix",
+"status": "ok",
+"uid": "CHE153996167",
+"website": "https://www.emde-holzbau.ch/"
 },
 "CHE154453076": {
 "canton": "SZ",
@@ -16810,19 +16838,6 @@
 "source": "zefix",
 "status": "no website",
 "uid": "CHE203066172",
-"website": ""
-},
-"CHE203137990": {
-"canton": "SG",
-"cat": "robotics",
-"check_purpose": false,
-"ehraid": 1754172,
-"name": "Fernandes Ferreira Robotics & Industrial Services",
-"probed": "2026-12-11",
-"seat": "Rorschach",
-"source": "zefix",
-"status": "no website",
-"uid": "CHE203137990",
 "website": ""
 },
 "CHE204205016": {
@@ -24188,6 +24203,21 @@
 "status": "no website",
 "uid": "CHE363541800",
 "website": ""
+},
+"CHE363611671": {
+"canton": "BE",
+"careers": "",
+"cat": "timber",
+"check_purpose": false,
+"ehraid": 1781596,
+"feed": null,
+"name": "M. Stucki Holzbau GmbH",
+"probed": "2026-12-15",
+"seat": "Kirchberg (BE)",
+"source": "zefix",
+"status": "no careers page",
+"uid": "CHE363611671",
+"website": "https://www.stucki-holzbau.ch/"
 },
 "CHE364406145": {
 "canton": "ZH",
