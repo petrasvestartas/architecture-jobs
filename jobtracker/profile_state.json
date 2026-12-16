@@ -2220,6 +2220,21 @@
 },
 "last_seen": "2026-12-16"
 },
+"https://ch.linkedin.com/jobs/view/embedded-software-engineer-robotics-middleware-at-harmattan-ai-4503215785": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"C++",
+"Rust",
+"Python"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
+},
 "https://ch.linkedin.com/jobs/view/field-service-engineer-robotics-at-st%C3%A4ubli-4457912601": {
 "first_seen": "2026-10-29",
 "fit": {
@@ -2228,6 +2243,19 @@
 "fit": 3,
 "skills": [
 "industrial robots"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
+},
+"https://ch.linkedin.com/jobs/view/leiter-baustelle-holzbau-m-w-d-at-rocken%C2%AE-4502181220": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"timber"
 ],
 "tries": 1
 },
@@ -2303,6 +2331,20 @@
 "tries": 1
 },
 "last_seen": "2026-11-22"
+},
+"https://ch.linkedin.com/jobs/view/produktmanager-holzbau-m-w-d-at-rocken%C2%AE-4502173516": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"timber",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
 },
 "https://ch.linkedin.com/jobs/view/projektleiter-avor-holzbau-at-krattiger-holzbau-ag-krattiger-konzept-ag-4488493995": {
 "first_seen": "2026-11-07",
@@ -2399,6 +2441,21 @@
 "skills": [
 "timber",
 "structural design",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
+},
+"https://ch.linkedin.com/jobs/view/projektleiter-holzbau-m-w-d-at-rocken%C2%AE-4502172730": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"timber",
+"BIM / CAD",
 "architecture / AEC"
 ],
 "tries": 1
@@ -2742,6 +2799,23 @@
 "Python",
 "ROS / kinematics",
 "computer vision",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
+},
+"https://ch.linkedin.com/jobs/view/senior-software-development-engineer-robotics-systems-rivr-at-rivr-4503254013": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 11,
+"skills": [
+"point clouds / scanning",
+"C++",
+"Rust",
+"ROS / kinematics",
 "research"
 ],
 "tries": 1
