@@ -337,6 +337,20 @@
 },
 "last_seen": "2026-12-15"
 },
+"https://apply.workable.com/destinusgroup/j/22E8BD5194/": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"Python",
+"simulation"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
+},
 "https://apply.workable.com/destinusgroup/j/2C366B7135/": {
 "first_seen": "2026-11-13",
 "fit": {
@@ -1829,6 +1843,20 @@
 },
 "last_seen": "2026-12-07"
 },
+"https://careers.synopsys.com/job/hillsboro/senior-staff-siem-infrastructure-engineer/44408/104675545008": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 3,
+"skills": [
+"Python",
+"simulation"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
+},
 "https://careers.synopsys.com/job/hillsboro/software-engineering-senior-engineer/44408/104129576704": {
 "first_seen": "2026-12-08",
 "fit": {
@@ -1842,7 +1870,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-16"
 },
 "https://careers.synopsys.com/job/hillsboro/sr-software-engineer-pcie-evaluation-tools/44408/104129576704": {
 "first_seen": "2026-12-04",
@@ -1924,6 +1952,24 @@
 "tries": 1
 },
 "last_seen": "2026-11-26"
+},
+"https://careers.synopsys.com/job/waterloo/staff-software-engineer-19988/44408/104669752592": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 9,
+"skills": [
+"C++",
+"Python",
+"C#",
+"simulation",
+"open source / CI",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
 },
 "https://careers.tecan.com/job/M%C3%A4nnedorf-Head-of-IT-Infrastructure-Services/1459660833/": {
 "first_seen": "2026-11-25",
@@ -6042,6 +6088,21 @@
 },
 "last_seen": "2026-12-04"
 },
+"https://www.job-room.ch/job-search/3fc6d28d-cab9-4bbd-8c41-02ebae7fc079": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"timber",
+"BIM / CAD",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
+},
 "https://www.job-room.ch/job-search/40f30f88-a848-42ef-9a0d-61913b963fab": {
 "first_seen": "2026-12-09",
 "fit": {
@@ -6299,7 +6360,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-16"
 },
 "https://www.job-room.ch/job-search/757825c0-0f8d-44da-966c-7c45db02efd0": {
 "first_seen": "2026-11-27",
@@ -6798,6 +6859,20 @@
 "tries": 1
 },
 "last_seen": "2026-11-17"
+},
+"https://www.job-room.ch/job-search/d7b45523-d1f4-4bf7-96a3-485923e25fe4": {
+"first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"timber",
+"BIM / CAD"
+],
+"tries": 1
+},
+"last_seen": "2026-12-16"
 },
 "https://www.job-room.ch/job-search/db33e001-a689-424f-bce5-f3e65bbb2fe9": {
 "first_seen": "2026-12-06",
