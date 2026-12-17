@@ -2260,6 +2260,21 @@
 },
 "last_seen": "2026-12-16"
 },
+"https://ch.linkedin.com/jobs/view/embedded-software-engineer-robotics-middleware-at-harmattan-ai-4503466462": {
+"first_seen": "2026-12-17",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"C++",
+"Rust",
+"Python"
+],
+"tries": 1
+},
+"last_seen": "2026-12-17"
+},
 "https://ch.linkedin.com/jobs/view/field-service-engineer-robotics-at-st%C3%A4ubli-4457912601": {
 "first_seen": "2026-10-29",
 "fit": {
@@ -2780,7 +2795,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-17"
 },
 "https://ch.linkedin.com/jobs/view/senior-slam-software-engineer-rivr-at-rivr-4487503130": {
 "first_seen": "2026-12-01",
@@ -2798,7 +2813,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-17"
 },
 "https://ch.linkedin.com/jobs/view/senior-software-development-engineer-robotics-systems-rivr-at-rivr-4503254013": {
 "first_seen": "2026-12-16",
@@ -6989,6 +7004,21 @@
 },
 "last_seen": "2026-12-03"
 },
+"https://www.job-room.ch/job-search/eb716542-f73f-409b-8c7b-e234b6d9febd": {
+"first_seen": "2026-12-17",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"timber",
+"BIM / CAD",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-17"
+},
 "https://www.job-room.ch/job-search/ec4198b7-9951-4683-8207-ee41f6929062": {
 "first_seen": "2026-12-15",
 "fit": {
@@ -8202,7 +8232,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-17"
 },
 "https://www.jobs.ch/en/vacancies/detail/f2792851-8bab-4b3e-9888-b37623a17254/": {
 "first_seen": "2026-11-28",
