@@ -7736,18 +7736,6 @@
 "uid": "CHE108553349",
 "website": ""
 },
-"CHE108571850": {
-"canton": "BE",
-"cat": "robotics",
-"check_purpose": false,
-"ehraid": 553116,
-"name": "Industrieautomation Schlienger",
-"probed": "2026-12-09",
-"seat": "Bern",
-"source": "zefix",
-"status": "off-topic",
-"uid": "CHE108571850"
-},
 "CHE108584870": {
 "canton": "AG",
 "cat": "timber",
@@ -26279,6 +26267,19 @@
 "source": "zefix",
 "status": "no website",
 "uid": "CHE410815419",
+"website": ""
+},
+"CHE410855815": {
+"canton": "LU",
+"cat": "timber",
+"check_purpose": false,
+"ehraid": 1782234,
+"name": "Armin Suter Zimmerei GmbH",
+"probed": "2026-12-17",
+"seat": "Malters",
+"source": "zefix",
+"status": "no website",
+"uid": "CHE410855815",
 "website": ""
 },
 "CHE411865495": {
