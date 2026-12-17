@@ -1829,6 +1829,25 @@
 },
 "last_seen": "2026-12-07"
 },
+"https://careers.synopsys.com/job/canonsburg/senior-software-engineer-meshing-r-and-d/44408/104711795392": {
+"first_seen": "2026-12-17",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 17,
+"skills": [
+"geometry",
+"C++",
+"Python",
+"C#",
+"structural design",
+"graphics / GPU",
+"simulation"
+],
+"tries": 1
+},
+"last_seen": "2026-12-17"
+},
 "https://careers.synopsys.com/job/hillsboro/senior-staff-siem-infrastructure-engineer/44408/104675545008": {
 "first_seen": "2026-12-16",
 "fit": {
@@ -1872,6 +1891,21 @@
 "tries": 1
 },
 "last_seen": "2026-12-04"
+},
+"https://careers.synopsys.com/job/livermore/ls-dyna-software-verification-engineer/44408/104711795376": {
+"first_seen": "2026-12-17",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 5,
+"skills": [
+"Python",
+"structural design",
+"simulation"
+],
+"tries": 1
+},
+"last_seen": "2026-12-17"
 },
 "https://careers.synopsys.com/job/mississauga/silicon-validation-software-engineer-sr-staff/44408/101317560704": {
 "first_seen": "2026-12-02",
@@ -1941,6 +1975,24 @@
 },
 "https://careers.synopsys.com/job/waterloo/staff-software-engineer-19988/44408/104669752592": {
 "first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 9,
+"skills": [
+"C++",
+"Python",
+"C#",
+"simulation",
+"open source / CI",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-17"
+},
+"https://careers.synopsys.com/job/waterloo/staff-software-engineer-multiphysics-software-19988/44408/104669752592": {
+"first_seen": "2026-12-17",
 "fit": {
 "de": false,
 "desc": true,
