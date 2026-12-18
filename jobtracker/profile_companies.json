@@ -5103,21 +5103,6 @@
 "uid": "CHE107177858",
 "website": "https://www.roth-fenk.ch/"
 },
-"CHE107183652": {
-"canton": "BE",
-"careers": "https://sidler-ag.ch/jobs/",
-"cat": "timber",
-"check_purpose": false,
-"ehraid": 176837,
-"feed": null,
-"name": "Sidler Holzbau AG",
-"probed": "2026-12-09",
-"seat": "Pieterlen",
-"source": "zefix",
-"status": "ok",
-"uid": "CHE107183652",
-"website": "https://sidler-ag.ch/"
-},
 "CHE107186403": {
 "canton": "BE",
 "careers": "https://kappeler-holzbau.ch/unternehmen/jobs-lehrstellen/",
@@ -15069,6 +15054,18 @@
 "status": "ok",
 "uid": "CHE162642484",
 "website": "https://www.wacker-holzbau.ch/"
+},
+"CHE162806662": {
+"canton": "VC",
+"cat": "robotics",
+"check_purpose": false,
+"ehraid": 1782442,
+"name": "Schweizer Data Automation Solutions",
+"probed": "2026-12-18",
+"seat": "Sion",
+"source": "zefix",
+"status": "off-topic",
+"uid": "CHE162806662"
 },
 "CHE163166948": {
 "canton": "BL",
