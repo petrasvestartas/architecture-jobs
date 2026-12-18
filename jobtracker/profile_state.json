@@ -4017,6 +4017,26 @@
 },
 "last_seen": "2026-12-09"
 },
+"https://jobs.lever.co/gravisrobotics/f98f372f-29f1-417c-a3ec-02d02e7b6140": {
+"first_seen": "2026-12-18",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 15,
+"skills": [
+"geometry",
+"point clouds / scanning",
+"C++",
+"simulation",
+"ROS / kinematics",
+"computer vision",
+"research",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-18"
+},
 "https://jobs.lever.co/gravisrobotics/fe9d2c3e-84d6-4b0f-ad31-70176d175c5c": {
 "first_seen": "2026-10-23",
 "fit": {
@@ -5009,6 +5029,17 @@
 },
 "last_seen": "2026-12-18"
 },
+"https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-anlagenbau-soleanlagen-m-w-d-klosterlechfeld.html": {
+"first_seen": "2026-12-18",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-18"
+},
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-avor-leimwerk-m-w-d-gossau.html": {
 "first_seen": "2026-12-11",
 "fit": {
@@ -5284,6 +5315,19 @@
 },
 "https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-in-holzbau-international-m-w-d-gossau.html": {
 "first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"timber"
+],
+"tries": 1
+},
+"last_seen": "2026-12-18"
+},
+"https://www.blumer-lehmann.com/en/careers/job-vacancies/projektleiter-in-holzbau-m-w-d-gossau.html": {
+"first_seen": "2026-12-18",
 "fit": {
 "de": false,
 "desc": true,
@@ -7139,6 +7183,21 @@
 "tries": 1
 },
 "last_seen": "2026-11-26"
+},
+"https://www.jobs.ch/en/vacancies/detail/15f0bf95-22cc-4371-a73f-7b7164015bbf/": {
+"first_seen": "2026-12-18",
+"fit": {
+"de": true,
+"desc": true,
+"fit": 9,
+"skills": [
+"timber",
+"Rhino / Grasshopper",
+"BIM / CAD"
+],
+"tries": 1
+},
+"last_seen": "2026-12-18"
 },
 "https://www.jobs.ch/en/vacancies/detail/186758e9-ff06-4052-af03-93c5bb2d61a4/": {
 "first_seen": "2026-12-12",
