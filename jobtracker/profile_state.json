@@ -2156,7 +2156,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/application-engineer-m-w-d-robotics-at-st%C3%A4ubli-4490433782": {
 "first_seen": "2026-11-17",
@@ -2273,7 +2273,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/field-service-engineer-robotics-at-st%C3%A4ubli-4457912601": {
 "first_seen": "2026-10-29",
@@ -2514,7 +2514,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-m-w-d-at-rocken%C2%AE-4497386997": {
 "first_seen": "2026-12-04",
@@ -2737,7 +2737,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/robotics-software-engineer-at-mesh-robotic-construction-4494811792": {
 "first_seen": "2026-12-01",
@@ -2813,7 +2813,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/senior-software-development-engineer-robotics-systems-rivr-at-rivr-4503254013": {
 "first_seen": "2026-12-16",
@@ -2830,7 +2830,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/senior-software-engineer-c%2B%2B-at-mettler-toledo-international-inc-4501154596": {
 "first_seen": "2026-12-16",
@@ -7292,10 +7292,13 @@
 "first_seen": "2026-12-18",
 "fit": {
 "de": false,
-"desc": false,
-"fit": 0,
-"skills": [],
-"tries": 1
+"desc": true,
+"fit": 5,
+"skills": [
+"timber",
+"structural design"
+],
+"tries": 2
 },
 "last_seen": "2026-12-18"
 },
