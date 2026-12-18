@@ -1298,7 +1298,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://careers.snap.com/job?id=R0046977": {
 "first_seen": "2026-12-07",
@@ -1499,7 +1499,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://careers.snap.com/job?id=R0047565": {
 "first_seen": "2026-12-07",
@@ -2846,7 +2846,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/senior-software-engineer-robotics-platform-at-gravis-robotics-4490391711": {
 "first_seen": "2026-11-23",
@@ -2885,6 +2885,27 @@
 },
 "last_seen": "2026-11-22"
 },
+"https://ch.linkedin.com/jobs/view/senior-specialist-computational-design-at-on-4503746349": {
+"first_seen": "2026-12-18",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 24,
+"skills": [
+"computational design",
+"geometry",
+"digital fabrication",
+"industrial robots",
+"CNC / CAM",
+"Python",
+"C#",
+"Rhino / Grasshopper",
+"BIM / CAD"
+],
+"tries": 1
+},
+"last_seen": "2026-12-18"
+},
 "https://ch.linkedin.com/jobs/view/senior-structural-engineer-for-mass-timber-projects-at-jobgether-4493755603": {
 "first_seen": "2026-11-23",
 "fit": {
@@ -2917,6 +2938,24 @@
 },
 "last_seen": "2026-11-25"
 },
+"https://ch.linkedin.com/jobs/view/software-development-engineer-real-time-robot-control-rivr-at-rivr-4504141633": {
+"first_seen": "2026-12-18",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 11,
+"skills": [
+"C++",
+"Python",
+"graphics / GPU",
+"simulation",
+"ROS / kinematics",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-18"
+},
 "https://ch.linkedin.com/jobs/view/software-engineer-c%2B%2B-at-alten-4490431489": {
 "first_seen": "2026-11-17",
 "fit": {
@@ -2943,7 +2982,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-for-3d-web-platform-net-webgpu-machine-learning-at-inspacion-4488203797": {
 "first_seen": "2026-11-18",
@@ -2973,7 +3012,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-image-guidance-%E2%80%93-tracking-registration-c%2B%2B-at-cascination-4495795111": {
 "first_seen": "2026-12-04",
@@ -3228,6 +3267,24 @@
 },
 "https://flexion.ai/careers/60ac3b": {
 "first_seen": "2026-12-16",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 10,
+"skills": [
+"C++",
+"Python",
+"BIM / CAD",
+"simulation",
+"ROS / kinematics",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-18"
+},
+"https://flexion.ai/careers/60e35c": {
+"first_seen": "2026-12-18",
 "fit": {
 "de": false,
 "desc": true,
