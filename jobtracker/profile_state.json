@@ -1056,6 +1056,21 @@
 },
 "last_seen": "2026-12-10"
 },
+"https://careers.snap.com/job?id=Q426SWEB2": {
+"first_seen": "2026-12-19",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"C++",
+"Python",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-19"
+},
 "https://careers.snap.com/job?id=Q426SWEB6": {
 "first_seen": "2026-12-07",
 "fit": {
@@ -1614,6 +1629,19 @@
 "tries": 1
 },
 "last_seen": "2026-12-12"
+},
+"https://careers.snap.com/job?id=R0047731": {
+"first_seen": "2026-12-19",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 1,
+"skills": [
+"open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-19"
 },
 "https://careers.snap.com/job?id=R0047732": {
 "first_seen": "2026-12-09",
