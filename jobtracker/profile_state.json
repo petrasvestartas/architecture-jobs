@@ -2330,7 +2330,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-19"
 },
 "https://ch.linkedin.com/jobs/view/member-of-technical-staff-diffusion-world-models-robotics-at-odyssey-4496577627": {
 "first_seen": "2026-12-01",
@@ -3506,6 +3506,23 @@
 "desc": true,
 "fit": 1,
 "skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-19"
+},
+"https://jobs.ashbyhq.com/flink/835524c5-d188-4d62-a2fe-bcfef318672a": {
+"first_seen": "2026-12-19",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 10,
+"skills": [
+"geometry",
+"C++",
+"ROS / kinematics",
+"computer vision",
 "research"
 ],
 "tries": 1
