@@ -275,6 +275,20 @@
 },
 "last_seen": "2026-11-30"
 },
+"https://apply.workable.com/destinusgroup/j/1445F28549/": {
+"first_seen": "2026-12-22",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 4,
+"skills": [
+"C++",
+"simulation"
+],
+"tries": 1
+},
+"last_seen": "2026-12-22"
+},
 "https://apply.workable.com/destinusgroup/j/16BB0FECFB/": {
 "first_seen": "2026-11-30",
 "fit": {
@@ -3199,7 +3213,18 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 2
+"tries": 3
+},
+"last_seen": "2026-12-22"
+},
+"https://hexagon-robotics.onlyfy.jobs/en/job/75o2w66fahwibsd1x0u5h37vxxusvzw": {
+"first_seen": "2026-12-22",
+"fit": {
+"de": false,
+"desc": false,
+"fit": 0,
+"skills": [],
+"tries": 1
 },
 "last_seen": "2026-12-22"
 },
@@ -3234,7 +3259,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 2
+"tries": 3
 },
 "last_seen": "2026-12-22"
 },
@@ -3261,6 +3286,19 @@
 "simulation"
 ],
 "tries": 3
+},
+"last_seen": "2026-12-22"
+},
+"https://hexagon-robotics.onlyfy.jobs/en/job/wnq65s9rnelyjjaa2177lz0q4wclrsv": {
+"first_seen": "2026-12-22",
+"fit": {
+"de": false,
+"desc": false,
+"fit": 2,
+"skills": [
+"computer vision"
+],
+"tries": 1
 },
 "last_seen": "2026-12-22"
 },
@@ -5699,7 +5737,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.ethon.com/careers/forward-deployed-engineer-us": {
 "first_seen": "2026-12-09",
@@ -5713,7 +5751,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.helfer-holzbau.ch/wp-content/uploads/2026/12/job-inserat-projektleiter.pdf": {
 "first_seen": "2026-12-02",
@@ -5729,7 +5767,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.holzbau-meier.ch/firma/jobs/konstrukteur-cad-zeichner.html/462": {
 "first_seen": "2026-11-24",
@@ -8123,6 +8161,21 @@
 },
 "last_seen": "2026-12-22"
 },
+"https://www.jobs.ch/en/vacancies/detail/cb3f2b4a-0ba6-42d7-8161-08c004391f0a/": {
+"first_seen": "2026-12-22",
+"fit": {
+"de": true,
+"desc": true,
+"fit": 9,
+"skills": [
+"timber",
+"Rhino / Grasshopper",
+"BIM / CAD"
+],
+"tries": 1
+},
+"last_seen": "2026-12-22"
+},
 "https://www.jobs.ch/en/vacancies/detail/cc1cbca6-3073-4364-b0a9-e39a0dc180a8/": {
 "first_seen": "2026-11-13",
 "fit": {
@@ -8337,7 +8390,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.leimholz.ch/de/pdf/17328/preview?file=https%3A//www.leimholz.ch/sites/default/files/public/download_produkte_downloads/projektleiter-in_holzbau.pdf": {
 "first_seen": "2026-10-27",
@@ -8394,7 +8447,7 @@
 "skills": [],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/bauleiterin-generalunternehmung-80-100/": {
 "first_seen": "2026-12-07",
@@ -8405,7 +8458,7 @@
 "skills": [],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleitender-architektin-gu-80-100/": {
 "first_seen": "2026-12-07",
@@ -8418,7 +8471,7 @@
 ],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-akquisition-holzbau-80-100-gs-o/": {
 "first_seen": "2026-12-07",
@@ -8431,7 +8484,7 @@
 ],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektleiterin-akquisition-holzbau-80-100-gs-w/": {
 "first_seen": "2026-12-07",
@@ -8457,7 +8510,7 @@
 ],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/projektplanerin-generalunternehmung-80-100/": {
 "first_seen": "2026-12-11",
@@ -8468,7 +8521,7 @@
 "skills": [],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/teamleiterin-projekt-engineering-80-100-gs-o/": {
 "first_seen": "2026-12-07",
@@ -8479,7 +8532,7 @@
 "skills": [],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/teamleiterin-projektakquisition-holzbau-80-100-gs-o/": {
 "first_seen": "2026-12-07",
@@ -8492,7 +8545,7 @@
 ],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/teamleiterin-projektleitung-holzbau-80-100-gs-o/": {
 "first_seen": "2026-12-07",
@@ -8505,7 +8558,7 @@
 ],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/jobs1/beruf-und-karriere/offene-stellen/teamleiterin-projektplanung-80-100/": {
 "first_seen": "2026-12-07",
@@ -8516,7 +8569,7 @@
 "skills": [],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.renggli.swiss/de/jobs/leistungen/renggli-als/fachplaner/": {
 "first_seen": "2026-12-07",
@@ -8527,7 +8580,7 @@
 "skills": [],
 "tries": 3
 },
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-22"
 },
 "https://www.scandit.com/careers/job-description/?gh_jid=8437374": {
 "first_seen": "2026-12-03",
