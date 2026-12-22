@@ -23485,6 +23485,18 @@
 "uid": "CHE347038684",
 "website": "https://droneair.ch/"
 },
+"CHE347442861": {
+"canton": "ZH",
+"cat": "robotics",
+"check_purpose": false,
+"ehraid": 1782886,
+"name": "Stocklin Automation GmbH",
+"probed": "2026-12-22",
+"seat": "Dübendorf",
+"source": "zefix",
+"status": "off-topic",
+"uid": "CHE347442861"
+},
 "CHE347571760": {
 "canton": "AG",
 "careers": "",
