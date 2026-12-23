@@ -363,6 +363,17 @@
 },
 "last_seen": "2026-12-04"
 },
+"https://apply.workable.com/destinusgroup/j/766EF457D2/": {
+"first_seen": "2026-12-23",
+"fit": {
+"de": true,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-23"
+},
 "https://apply.workable.com/destinusgroup/j/9E75DE697F/": {
 "first_seen": "2026-12-07",
 "fit": {
@@ -400,6 +411,17 @@
 "tries": 1
 },
 "last_seen": "2026-12-16"
+},
+"https://apply.workable.com/destinusgroup/j/C3FC1926DD/": {
+"first_seen": "2026-12-23",
+"fit": {
+"de": true,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-23"
 },
 "https://apply.workable.com/destinusgroup/j/C9F5FEB6C0/": {
 "first_seen": "2026-11-19",
@@ -667,7 +689,7 @@
 ],
 "tries": 3
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://besi.kandidatenportal.eu/job/264184?referrer=Homepage": {
 "first_seen": "2026-10-27",
@@ -1951,6 +1973,22 @@
 },
 "last_seen": "2026-12-18"
 },
+"https://careers.tecan.com/job/M%C3%A4nnedorf-Application-Engineer-Labwerx/1467139333/": {
+"first_seen": "2026-12-23",
+"fit": {
+"de": true,
+"desc": true,
+"fit": 7,
+"skills": [
+"C++",
+"Python",
+"C#",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-23"
+},
 "https://careers.tecan.com/job/M%C3%A4nnedorf-Head-of-IT-Infrastructure-Services/1459660833/": {
 "first_seen": "2026-11-25",
 "fit": {
@@ -2085,7 +2123,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://ch.linkedin.com/jobs/view/application-engineer-m-w-d-robotics-at-st%C3%A4ubli-4490433782": {
 "first_seen": "2026-11-17",
@@ -2654,7 +2692,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://ch.linkedin.com/jobs/view/senior-software-engineer-c%2B%2B-at-mettler-toledo-international-inc-4501154596": {
 "first_seen": "2026-12-16",
@@ -2760,7 +2798,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-c%2B%2B-at-alten-4490431489": {
 "first_seen": "2026-11-17",
@@ -3179,7 +3217,7 @@
 "desc": false,
 "fit": 0,
 "skills": [],
-"tries": 2
+"tries": 3
 },
 "last_seen": "2026-12-23"
 },
@@ -3253,7 +3291,7 @@
 "skills": [
 "computer vision"
 ],
-"tries": 2
+"tries": 3
 },
 "last_seen": "2026-12-23"
 },
@@ -4132,7 +4170,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://my.jobalino.ch/public/job/645b47e9d818d/projektleiter-in-holzbau_5830?origin=joblist": {
 "first_seen": "2026-10-23",
@@ -4146,7 +4184,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://opench.bamboohr.com/careers/829": {
 "first_seen": "2026-11-04",
@@ -8345,6 +8383,19 @@
 },
 "last_seen": "2026-12-23"
 },
+"https://www.mettler-holzbau.ch/de/%C3%9Cber-uns/Arbeiten-und-Lernen": {
+"first_seen": "2026-12-23",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"timber"
+],
+"tries": 1
+},
+"last_seen": "2026-12-23"
+},
 "https://www.nussbaum.ch/de/offene-stellen/projektleiter-in-baumanagement-bauherrenvertretung-480.html": {
 "first_seen": "2026-11-10",
 "fit": {
@@ -8597,7 +8648,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.strueby.ch/stellen/fachplaner-tiefbau-m-w-d/": {
 "first_seen": "2026-10-23",
@@ -8611,7 +8662,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.strueby.ch/stellen/gebaeudetechnikplaner-lueftung-m-w-d/": {
 "first_seen": "2026-10-23",
@@ -8626,7 +8677,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.strueby.ch/stellen/konstrukteur-holzbau-junior-fachplaner-m-w-d/": {
 "first_seen": "2026-10-23",
@@ -8655,7 +8706,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.strueby.ch/stellen/projektentwickler-wohnbau-m-w-d/": {
 "first_seen": "2026-10-23",
@@ -8669,7 +8720,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.strueby.ch/stellen/projektleiter-bauphysik-m-w-d/": {
 "first_seen": "2026-10-23",
@@ -8683,7 +8734,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.strueby.ch/stellen/projektleiter-fassadenbau-holzbau-m-w-d/": {
 "first_seen": "2026-10-23",
@@ -8697,7 +8748,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.strueby.ch/stellen/teamleiter-hlks-m-w-d/": {
 "first_seen": "2026-11-24",
@@ -8711,7 +8762,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.strueby.ch/stellen/tu-kostenplaner-m-w-d/": {
 "first_seen": "2026-10-23",
@@ -8725,7 +8776,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.stuberholz.ch/unternehmen/team/karriere/praktikum-holzbautechniker/": {
 "first_seen": "2026-10-27",
