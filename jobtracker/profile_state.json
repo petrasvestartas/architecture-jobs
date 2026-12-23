@@ -2415,6 +2415,21 @@
 },
 "last_seen": "2026-12-17"
 },
+"https://ch.linkedin.com/jobs/view/projektleiter-holzbau-m-w-d-at-rocken%C2%AE-4504907897": {
+"first_seen": "2026-12-23",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"timber",
+"BIM / CAD",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-23"
+},
 "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-80%25-100%25-mit-perspektive-gesch%C3%A4ftsf%C3%BChrung-at-z%C3%BCri-holzbau-4500304187": {
 "first_seen": "2026-12-14",
 "fit": {
@@ -5798,7 +5813,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.holzbau-ruedi.ch/ueber-uns/offene-stellen/projektplanerin/ueber-uns/offene-stellen/projektplanerin/": {
 "first_seen": "2026-11-06",
@@ -5906,7 +5921,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "https://www.jennyscience.com/de/ueber-uns/karriere/Online-Inserate/karriere_Embedded-Software-Engineer": {
 "first_seen": "2026-10-27",
