@@ -27965,6 +27965,19 @@
 "status": "off-topic",
 "uid": "CHE452331512"
 },
+"CHE452807087": {
+"canton": "VB",
+"cat": "robotics",
+"check_purpose": false,
+"ehraid": 1783307,
+"name": "Pro Drone Filipovic",
+"probed": "2026-12-23",
+"seat": "Martigny",
+"source": "zefix",
+"status": "no website",
+"uid": "CHE452807087",
+"website": ""
+},
 "CHE452923144": {
 "canton": "AG",
 "careers": "https://holzbau-buehlmann.ch/baustellenbesuch.html",
@@ -29955,6 +29968,21 @@
 "status": "ok",
 "uid": "CHE499636114",
 "website": "https://www.lc-holzbau.ch/"
+},
+"CHE499950295": {
+"canton": "BE",
+"careers": "",
+"cat": "timber",
+"check_purpose": false,
+"ehraid": 1783239,
+"feed": null,
+"name": "Schiffmann Holzbau GmbH",
+"probed": "2026-12-23",
+"seat": "Homberg",
+"source": "zefix",
+"status": "no careers page",
+"uid": "CHE499950295",
+"website": "https://schiffmann-holzbau.ch/"
 },
 "curated:abbrobotics": {
 "careers": "https://careers.abb/global/en/search-results?keywords=robotics",
