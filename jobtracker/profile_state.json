@@ -1877,6 +1877,25 @@
 },
 "last_seen": "2026-12-08"
 },
+"https://careers.synopsys.com/job/noida/sr-software-engineer-eda-r-and-d/44408/104962214448": {
+"first_seen": "2026-12-24",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 14,
+"skills": [
+"computational design",
+"geometry",
+"C++",
+"Python",
+"BIM / CAD",
+"simulation",
+"open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-24"
+},
 "https://careers.synopsys.com/job/paris/staff-engineer-ai-geometry-and-meshing/44408/103769022688": {
 "first_seen": "2026-11-25",
 "fit": {
@@ -2299,7 +2318,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-24"
 },
 "https://ch.linkedin.com/jobs/view/member-of-technical-staff-diffusion-world-models-robotics-at-odyssey-4496577627": {
 "first_seen": "2026-12-01",
@@ -2733,7 +2752,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-24"
 },
 "https://ch.linkedin.com/jobs/view/senior-structural-engineer-for-mass-timber-projects-at-jobgether-4493755603": {
 "first_seen": "2026-11-23",
@@ -2827,6 +2846,21 @@
 "tries": 1
 },
 "last_seen": "2026-12-21"
+},
+"https://ch.linkedin.com/jobs/view/software-engineer-for-3d-web-platform-net-webgpu-machine-learning-at-inspacion-4503861812": {
+"first_seen": "2026-12-24",
+"fit": {
+"de": true,
+"desc": true,
+"fit": 8,
+"skills": [
+"Rust",
+"C#",
+"graphics / GPU"
+],
+"tries": 1
+},
+"last_seen": "2026-12-24"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-for-3d-web-platform-net-webgpu-machine-learning-at-inspacion-4504657822": {
 "first_seen": "2026-12-23",
