@@ -2438,6 +2438,20 @@
 },
 "last_seen": "2026-12-24"
 },
+"https://ch.linkedin.com/jobs/view/projektleiter-holzbau-m-w-d-at-rocken%C2%AE-4505221112": {
+"first_seen": "2026-12-24",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 7,
+"skills": [
+"timber",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-24"
+},
 "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-80%25-100%25-mit-perspektive-gesch%C3%A4ftsf%C3%BChrung-at-z%C3%BCri-holzbau-4500304187": {
 "first_seen": "2026-12-14",
 "fit": {
