@@ -96,10 +96,14 @@
 "first_seen": "2026-12-28",
 "fit": {
 "de": false,
-"desc": false,
-"fit": 0,
-"skills": [],
-"tries": 2
+"desc": true,
+"fit": 7,
+"skills": [
+"industrial robots",
+"C++",
+"open source / CI"
+],
+"tries": 3
 },
 "last_seen": "2026-12-28"
 },
@@ -122,10 +126,14 @@
 "first_seen": "2026-12-28",
 "fit": {
 "de": false,
-"desc": false,
-"fit": 0,
-"skills": [],
-"tries": 2
+"desc": true,
+"fit": 7,
+"skills": [
+"industrial robots",
+"C++",
+"open source / CI"
+],
+"tries": 3
 },
 "last_seen": "2026-12-28"
 },
@@ -295,6 +303,17 @@
 "tries": 1
 },
 "last_seen": "2026-12-06"
+},
+"https://apply.workable.com/destinusgroup/j/1C4A66AA04/": {
+"first_seen": "2026-12-28",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 0,
+"skills": [],
+"tries": 1
+},
+"last_seen": "2026-12-28"
 },
 "https://apply.workable.com/destinusgroup/j/224E595994/": {
 "first_seen": "2026-12-09",
@@ -7929,7 +7948,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "https://www.jobs.ch/en/vacancies/detail/f2792851-8bab-4b3e-9888-b37623a17254/": {
 "first_seen": "2026-11-28",
