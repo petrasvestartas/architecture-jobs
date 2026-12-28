@@ -15420,6 +15420,19 @@
 "status": "off-topic",
 "uid": "CHE172345935"
 },
+"CHE172392337": {
+"canton": "LU",
+"cat": "timber",
+"check_purpose": false,
+"ehraid": 1783644,
+"name": "TopHolzbau GmbH",
+"probed": "2026-12-28",
+"seat": "Römerswil",
+"source": "zefix",
+"status": "no website",
+"uid": "CHE172392337",
+"website": ""
+},
 "CHE172399457": {
 "canton": "SO",
 "careers": "https://www.strausak-holzbau.ch/über-uns/stellen/",
