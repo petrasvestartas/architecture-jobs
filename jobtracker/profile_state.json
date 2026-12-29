@@ -389,6 +389,22 @@
 },
 "last_seen": "2026-12-29"
 },
+"https://apply.workable.com/destinusgroup/j/7762C37F05/": {
+"first_seen": "2026-12-29",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 8,
+"skills": [
+"digital fabrication",
+"CNC / CAM",
+"BIM / CAD",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-29"
+},
 "https://apply.workable.com/destinusgroup/j/9E75DE697F/": {
 "first_seen": "2026-12-07",
 "fit": {
@@ -2456,6 +2472,22 @@
 "tries": 1
 },
 "last_seen": "2026-12-26"
+},
+"https://ch.linkedin.com/jobs/view/projektleiter-holzbau-m-w-d-at-rocken%C2%AE-4505816034": {
+"first_seen": "2026-12-29",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 11,
+"skills": [
+"timber",
+"CNC / CAM",
+"BIM / CAD",
+"architecture / AEC"
+],
+"tries": 1
+},
+"last_seen": "2026-12-29"
 },
 "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-80%25-100%25-mit-perspektive-gesch%C3%A4ftsf%C3%BChrung-at-z%C3%BCri-holzbau-4500304187": {
 "first_seen": "2026-12-14",
