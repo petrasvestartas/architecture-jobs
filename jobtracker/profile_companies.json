@@ -16673,6 +16673,18 @@
 "status": "off-topic",
 "uid": "CHE199120180"
 },
+"CHE199181342": {
+"canton": "BE",
+"cat": "robotics",
+"check_purpose": false,
+"ehraid": 1742043,
+"name": "Gueissaz Process & Automation",
+"probed": "2026-12-29",
+"seat": "Bern",
+"source": "zefix",
+"status": "off-topic",
+"uid": "CHE199181342"
+},
 "CHE199503121": {
 "canton": "BE",
 "cat": "timber",
