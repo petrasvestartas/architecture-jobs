@@ -282,6 +282,19 @@
 },
 "last_seen": "2026-12-30"
 },
+"https://apply.careers.microsoft.com/careers/job/1970393557146746": {
+"first_seen": "2026-12-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 2,
+"skills": [
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-30"
+},
 "https://apply.workable.com/destinusgroup/j/02E2C55C24/": {
 "first_seen": "2026-11-26",
 "fit": {
