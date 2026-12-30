@@ -1785,6 +1785,22 @@
 },
 "last_seen": "2026-12-30"
 },
+"https://careers.synopsys.com/job/bengaluru/senior-devops-engineer/44408/105241286016": {
+"first_seen": "2026-12-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 6,
+"skills": [
+"Python",
+"structural design",
+"simulation",
+"open source / CI"
+],
+"tries": 1
+},
+"last_seen": "2026-12-30"
+},
 "https://careers.synopsys.com/job/bengaluru/sr-staff-applications-engineer-simulation-and-debug/44408/103988909072": {
 "first_seen": "2026-11-30",
 "fit": {
@@ -1944,6 +1960,26 @@
 "tries": 1
 },
 "last_seen": "2026-12-25"
+},
+"https://careers.synopsys.com/job/paris/staff-engineer-ai-geometry-and-meshing/44408/103769022688": {
+"first_seen": "2026-12-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 19,
+"skills": [
+"computational design",
+"geometry",
+"C++",
+"Python",
+"BIM / CAD",
+"graphics / GPU",
+"simulation",
+"research"
+],
+"tries": 1
+},
+"last_seen": "2026-12-30"
 },
 "https://careers.synopsys.com/job/porto-salvo/senior-linux-infrastructure-engineer-chip-development/44408/102251697424": {
 "first_seen": "2026-12-19",
@@ -2823,7 +2859,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "https://ch.linkedin.com/jobs/view/software-engineer-for-3d-web-platform-net-webgpu-machine-learning-at-inspacion-4493746187": {
 "first_seen": "2026-11-23",
@@ -4280,6 +4316,17 @@
 "skills": [
 "BIM / CAD"
 ],
+"tries": 1
+},
+"last_seen": "2026-12-30"
+},
+"https://swissdrones.jobs.personio.de/job/2955534": {
+"first_seen": "2026-12-30",
+"fit": {
+"de": false,
+"desc": true,
+"fit": 0,
+"skills": [],
 "tries": 1
 },
 "last_seen": "2026-12-30"
