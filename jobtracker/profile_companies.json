@@ -6787,6 +6787,18 @@
 "uid": "CHE107901991",
 "website": ""
 },
+"CHE107902111": {
+"canton": "BE",
+"cat": "robotics",
+"check_purpose": false,
+"ehraid": 84957,
+"name": "Hybag Automationen AG",
+"probed": "2026-12-31",
+"seat": "Linden",
+"source": "zefix",
+"status": "off-topic",
+"uid": "CHE107902111"
+},
 "CHE107909509": {
 "canton": "SO",
 "careers": "",
@@ -15737,21 +15749,6 @@
 "uid": "CHE177742752",
 "website": ""
 },
-"CHE177793471": {
-"canton": "SG",
-"careers": "",
-"cat": "robotics",
-"check_purpose": false,
-"ehraid": 1634520,
-"feed": null,
-"name": "Drohnenboss GmbH",
-"probed": "2026-12-11",
-"seat": "Berg (SG)",
-"source": "zefix",
-"status": "no careers page",
-"uid": "CHE177793471",
-"website": "https://drohnenboss.ch/"
-},
 "CHE177800131": {
 "canton": "AG",
 "careers": "",
@@ -23832,21 +23829,6 @@
 "status": "no careers page",
 "uid": "CHE354933615",
 "website": "https://timbergrizzlys.ch/"
-},
-"CHE355115387": {
-"canton": "BE",
-"careers": "https://koch-ag.ch/karriere-offene-stellen/",
-"cat": "timber",
-"check_purpose": false,
-"ehraid": 1224037,
-"feed": null,
-"name": "Koch Holzbau AG",
-"probed": "2026-12-12",
-"seat": "Niederbipp",
-"source": "zefix",
-"status": "ok",
-"uid": "CHE355115387",
-"website": "https://koch-ag.ch/"
 },
 "CHE355438376": {
 "canton": "AG",
