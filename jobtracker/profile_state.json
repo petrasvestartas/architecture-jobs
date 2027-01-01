@@ -2116,7 +2116,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "https://ch.linkedin.com/jobs/view/automation-engineer-robotics-m-w-d-at-rocken%C2%AE-4506532253": {
 "first_seen": "2026-12-31",
@@ -2259,6 +2259,19 @@
 "tries": 1
 },
 "last_seen": "2026-12-20"
+},
+"https://ch.linkedin.com/jobs/view/flight-guidance-motion-planning-engineer-at-harmattan-ai-4506600274": {
+"first_seen": "2027-01-01",
+"fit": {
+"de": false,
+"desc": false,
+"fit": 4,
+"skills": [
+"ROS / kinematics"
+],
+"tries": 1
+},
+"last_seen": "2027-01-01"
 },
 "https://ch.linkedin.com/jobs/view/leiter-baustelle-holzbau-m-w-d-at-rocken%C2%AE-4502181220": {
 "first_seen": "2026-12-16",
@@ -2450,7 +2463,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-80%25-100%25-mit-perspektive-gesch%C3%A4ftsf%C3%BChrung-at-z%C3%BCri-holzbau-4500304187": {
 "first_seen": "2026-12-14",
@@ -2477,7 +2490,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-m-w-100%25-at-kaufmann-oberholzer-ag-4499234354": {
 "first_seen": "2026-12-07",
@@ -2597,7 +2610,7 @@
 ],
 "tries": 2
 },
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "https://ch.linkedin.com/jobs/view/robotics-software-engineer-%E2%80%93-perception-autonomy-at-kestling-4505789719": {
 "first_seen": "2027-01-01",
@@ -2685,9 +2698,9 @@
 "skills": [
 "simulation"
 ],
-"tries": 1
+"tries": 2
 },
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "https://ch.linkedin.com/jobs/view/senior-slam-software-engineer-rivr-at-rivr-4487503130": {
 "first_seen": "2026-12-01",
@@ -2705,7 +2718,7 @@
 ],
 "tries": 1
 },
-"last_seen": "2026-12-18"
+"last_seen": "2027-01-01"
 },
 "https://ch.linkedin.com/jobs/view/senior-software-development-engineer-robotics-systems-rivr-at-rivr-4503254013": {
 "first_seen": "2026-12-16",
